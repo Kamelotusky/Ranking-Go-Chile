@@ -1,0 +1,74 @@
+﻿torneo;fecha;blancas;negras;handicap;ganador;rango_blancas;rango_negras
+Liga Chilena de Go, Grupo A;2016-04-30;Avelio Sepulveda;José Fernández;0;B;4d;1k
+Liga Chilena de Go, Grupo A;2016-04-30;Avelio Sepulveda;Arturo Gómez;0;B;4d;1k
+Liga Chilena de Go, Grupo A;2016-04-30;Avelio Sepulveda;Ignacio Iglesis;0;B;4d;1d
+Liga Chilena de Go, Grupo A;2016-04-30;Avelio Sepulveda;Sebastian Montiel;0;B;4d;1k
+Liga Chilena de Go, Grupo A;2016-04-30;Ignacio Iglesis;Arturo Gómez;0;B;1d;1k
+Liga Chilena de Go, Grupo A;2016-04-30;Ignacio Iglesis;Sebastian Montiel;0;B;1d;1k
+Liga Chilena de Go, Grupo A;2016-04-30;Ignacio Iglesis;José Fernández;0;B;1d;1k
+Liga Chilena de Go, Grupo A;2016-04-30;Nicolas Schroter;Sebastian Montiel;0;B;1d;1k
+Liga Chilena de Go, Grupo A;2016-04-30;Nicolas Schroter;José Fernández;0;B;1d;1k
+Liga Chilena de Go, Grupo A;2016-04-30;Nicolas Schroter;Arturo Gómez;0;B;1d;1k
+Liga Chilena de Go, Grupo A;2016-04-30;Sebastian Montiel;Arturo Gómez;0;B;1k;1k
+Liga Chilena de Go, Grupo A;2016-04-30;Sebastian Montiel;José Fernández;0;B;1k;1k
+Liga Chilena de Go, Grupo A;2016-04-30;José Fernández;Arturo Gómez;0;B;1k;1k
+Liga Chilena de Go, Grupo B;2016-07-31;Benjamin Hellouin de Menibus;Hernán Sandoval;0;B;1k;2k
+Liga Chilena de Go, Grupo B;2016-07-31;Benjamin Hellouin de Menibus;Francisco Ceruti;0;B;1k;2k
+Liga Chilena de Go, Grupo B;2016-07-31;Benjamin Hellouin de Menibus;Jose Gomez;0;B;1k;2k
+Liga Chilena de Go, Grupo B;2016-07-31;Benjamin Hellouin de Menibus;Juan Carlos Valenzuela;0;B;1k;2k
+Liga Chilena de Go, Grupo B;2016-07-31;Benjamin Hellouin de Menibus;Darío Pérez;0;B;1k;2k
+Liga Chilena de Go, Grupo B;2016-07-31;Juan Carlos Valenzuela;Francisco Ceruti;0;B;2k;2k
+Liga Chilena de Go, Grupo B;2016-07-31;Juan Carlos Valenzuela;Jose Gomez;0;B;2k;2k
+Liga Chilena de Go, Grupo B;2016-07-31;Juan Carlos Valenzuela;Hernán Sandoval;0;B;2k;2k
+Liga Chilena de Go, Grupo B;2016-07-31;Hernán Sandoval;Jose Gomez;0;B;2k;2k
+Liga Chilena de Go, Grupo B;2016-07-31;Hernán Sandoval;Francisco Ceruti;0;B;2k;2k
+Liga Chilena de Go, Grupo B;2016-07-31;Hernán Sandoval;Darío Pérez;0;N;2k;2k
+Liga Chilena de Go, Grupo B;2016-07-31;Darío Pérez;Jose Gomez;0;B;2k;2k
+Liga Chilena de Go, Grupo C;2016-07-31;Juan Carlos Carrillo;César Riquelme;0;B;3k;3k
+Liga Chilena de Go, Grupo C;2016-07-31;Juan Carlos Carrillo;Abner Turkieltaub;0;N;3k;3k
+Liga Chilena de Go, Grupo C;2016-07-31;Juan Carlos Carrillo;Gabriel Manzur;0;B;3k;3k
+Liga Chilena de Go, Grupo C;2016-07-31;Juan Carlos Carrillo;Luis Valdebenito;0;B;3k;3k
+Liga Chilena de Go, Grupo C;2016-07-31;Juan Carlos Carrillo;Ivan Coñoman;0;B;3k;4k
+Liga Chilena de Go, Grupo C;2016-07-31;Abner Turkieltaub;Luis Valdebenito;0;B;3k;3k
+Liga Chilena de Go, Grupo C;2016-07-31;Abner Turkieltaub;César Riquelme;0;B;3k;3k
+Liga Chilena de Go, Grupo C;2016-07-31;Abner Turkieltaub;Ivan Coñoman;0;B;3k;4k
+Liga Chilena de Go, Grupo C;2016-07-31;Ivan Coñoman;Gabriel Manzur;0;B;4k;3k
+Liga Chilena de Go, Grupo C;2016-07-31;Ivan Coñoman;Luis Valdebenito;0;B;4k;3k
+Liga Chilena de Go, Grupo C;2016-07-31;Ivan Coñoman;César Riquelme;0;N;4k;3k
+Liga Chilena de Go, Grupo C;2016-07-31;Luis Valdebenito;César Riquelme;0;B;3k;3k
+Liga Chilena de Go, Grupo C;2016-07-31;Luis Valdebenito;Gabriel Manzur;0;B;3k;3k
+Liga Chilena de Go, Grupo C;2016-07-31;César Riquelme;Gabriel Manzur;0;N;3k;3k
+Liga Chilena de Go, Grupo D;2016-07-31;Nicolas Espinoza;Alex Troncoso;0;N;3k;5k
+Liga Chilena de Go, Grupo D;2016-07-31;Nicolas Espinoza;Sebastian Dossow;0;B;3k;6k
+Liga Chilena de Go, Grupo D;2016-07-31;Nicolas Espinoza;Ricardo Arellano;0;B;3k;7k
+Liga Chilena de Go, Grupo D;2016-07-31;Nicolas Espinoza;Simón Aguilera;0;B;3k;8k
+Liga Chilena de Go, Grupo D;2016-07-31;Nicolas Espinoza;Armin Barria;0;B;3k;8k
+Liga Chilena de Go, Grupo D;2016-07-31;Alex Troncoso;Ricardo Arellano;0;B;5k;7k
+Liga Chilena de Go, Grupo D;2016-07-31;Alex Troncoso;Sebastian Dossow;0;N;5k;6k
+Liga Chilena de Go, Grupo D;2016-07-31;Alex Troncoso;Simón Aguilera;0;B;5k;8k
+Liga Chilena de Go, Grupo D;2016-07-31;Sebastian Dossow;Ricardo Arellano;0;B;6k;7k
+Liga Chilena de Go, Grupo D;2016-07-31;Sebastian Dossow;Armin Barria;0;B;6k;8k
+Liga Chilena de Go, Grupo D;2016-07-31;Simón Aguilera;Ricardo Arellano;0;B;8k;7k
+Liga Chilena de Go, Grupo E;2016-07-31;Matias Salinas;Matías Cornejo;0;B;8k;9k
+Liga Chilena de Go, Grupo E;2016-07-31;Matias Salinas;Jose Cardenas;0;B;8k;13k
+Liga Chilena de Go, Grupo E;2016-07-31;Matias Salinas;Santiago Rebolledo;0;B;8k;8k
+Liga Chilena de Go, Grupo E;2016-07-31;Matias Salinas;Benjamin Mimiza;0;N;8k;10k
+Liga Chilena de Go, Grupo E;2016-07-31;Santiago Rebolledo;Alvaro Frias;0;B;8k;12k
+Liga Chilena de Go, Grupo E;2016-07-31;Santiago Rebolledo;Benjamin Mimiza;0;N;8k;10k
+Liga Chilena de Go, Grupo E;2016-07-31;Santiago Rebolledo;Jose Cardenas;0;B;8k;13k
+Liga Chilena de Go, Grupo E;2016-07-31;Jose Cardenas;Alvaro Frias;0;B;13k;12k
+Liga Chilena de Go, Grupo E;2016-07-31;Jose Cardenas;Matías Cornejo;0;B;13k;9k
+Liga Chilena de Go, Grupo E;2016-07-31;Benjamin Mimiza;Matías Cornejo;0;N;10k;9k
+Liga Chilena de Go, Grupo E;2016-07-31;Matías Cornejo;Alvaro Frias;0;N;9k;12k
+Liga Chilena de Go, Grupo F;2016-07-31;Francisco Gonzalez;Javier Schwarzmann;0;B;15k;16k
+Liga Chilena de Go, Grupo F;2016-07-31;Francisco Gonzalez;Diego Delafuente;0;B;15k;17k
+Liga Chilena de Go, Grupo F;2016-07-31;Francisco Gonzalez;Sebastian Garcia;0;B;15k;17k
+Liga Chilena de Go, Grupo F;2016-07-31;Francisco Gonzalez;Demian Schkolnik;0;B;15k;17k
+Liga Chilena de Go, Grupo F;2016-07-31;Francisco Gonzalez;Mauricio Roa;0;B;15k;18k
+Liga Chilena de Go, Grupo F;2016-07-31;Demian Schkolnik;Sebastian Garcia;0;B;17k;17k
+Liga Chilena de Go, Grupo F;2016-07-31;Demian Schkolnik;Javier Schwarzmann;0;B;17k;16k
+Liga Chilena de Go, Grupo F;2016-07-31;Demian Schkolnik;Mauricio Roa;0;B;17k;18k
+Liga Chilena de Go, Grupo F;2016-07-31;Demian Schkolnik;Diego Delafuente;0;B;17k;17k
+Liga Chilena de Go, Grupo F;2016-07-31;Sebastian Garcia;Mauricio Roa;0;B;17k;18k
+Liga Chilena de Go, Grupo F;2016-07-31;Sebastian Garcia;Javier Schwarzmann;0;B;17k;16k
+Liga Chilena de Go, Grupo F;2016-07-31;Javier Schwarzmann;Diego Delafuente;0;B;16k;17k
