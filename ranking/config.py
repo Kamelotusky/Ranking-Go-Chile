@@ -29,8 +29,8 @@ SIMILITUD_NOMBRES = 0.85        # umbral para avisar de posibles duplicados
 MOSTRAR_SOS = True              # SOS y SOSOS calculados en torneos sin tabla oficial; False los quita
 
 # --- Tamaño de las fotos (ver ranking/achicar.py) ---
-LADO_FOTO_TORNEO = 1600         # píxeles del lado más largo; una foto más grande se achica
-LADO_FOTO_JUGADOR = 800
+LADO_FOTO_TORNEO = 3200         # píxeles del lado más largo; una foto más grande se achica
+LADO_FOTO_JUGADOR = 1600
 CALIDAD_FOTO = 82               # calidad JPG al achicar, de 1 a 95
 GUARDAR_ORIGINALES = True       # copia el original en perfiles/fotos_originales/ antes de achicarlo
 
