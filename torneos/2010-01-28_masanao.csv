@@ -1,0 +1,66 @@
+﻿torneo;fecha;blancas;negras;handicap;ganador;rango_blancas;rango_negras
+Masanao;2010-01-28;Avelio Sepulveda;Ivan Coñoman;0;B;3d;6k
+Masanao;2010-01-28;Jose Gomez;Avelio Sepulveda;0;N;2k;3d
+Masanao;2010-01-28;Avelio Sepulveda;Ignacio Iglesis;0;B;3d;3k
+Masanao;2010-01-28;Osvaldo Moreno;Avelio Sepulveda;0;N;2k;3d
+Masanao;2010-01-28;Avelio Sepulveda;Alfredo Valenzuela;0;B;3d;3k
+Masanao;2010-01-28;Avelio Sepulveda;Nicolas Schroter;0;B;3d;2d
+Masanao;2010-01-28;Osvaldo Moreno;Hugo Contreras;0;B;2k;7k
+Masanao;2010-01-28;Cristobal Acosta;Osvaldo Moreno;0;N;3k;2k
+Masanao;2010-01-28;Ramon Cattan;Osvaldo Moreno;0;N;2k;2k
+Masanao;2010-01-28;Osvaldo Moreno;Rodolfo Gutierrez;0;B;2k;3k
+Masanao;2010-01-28;Osvaldo Moreno;Ignacio Iglesis;0;B;2k;3k
+Masanao;2010-01-28;Ignacio Iglesis;Fernando Vera;0;B;3k;4k
+Masanao;2010-01-28;Ignacio Iglesis;Alfredo Valenzuela;0;B;3k;3k
+Masanao;2010-01-28;Ignacio Iglesis;Cristobal Acosta;0;B;3k;3k
+Masanao;2010-01-28;Leslie Pérez;Ignacio Iglesis;0;N;4k;3k
+Masanao;2010-01-28;Kuo Fu Huang;Cristobal Acosta;0;N;8k;3k
+Masanao;2010-01-28;Cristobal Acosta;Felipe Zamora;0;B;3k;5k
+Masanao;2010-01-28;Cristobal Acosta;Fernando Vera;0;B;3k;4k
+Masanao;2010-01-28;Alfredo Valenzuela;Cristobal Acosta;0;N;3k;3k
+Masanao;2010-01-28;Alfredo Valenzuela;Rodolfo Gutierrez;0;B;3k;3k
+Masanao;2010-01-28;Rodolfo Gutierrez;Ignacio Tapia;0;B;3k;11k
+Masanao;2010-01-28;Fernando Vera;Rodolfo Gutierrez;0;N;4k;3k
+Masanao;2010-01-28;Rodolfo Gutierrez;Felipe Zamora;0;B;3k;5k
+Masanao;2010-01-28;Rodolfo Gutierrez;Leslie Pérez;0;B;3k;4k
+Masanao;2010-01-28;Ignacio Tapia;Jose Gomez;0;N;11k;2k
+Masanao;2010-01-28;Jose Gomez;Alfredo Valenzuela;0;N;2k;3k
+Masanao;2010-01-28;Maximiliano López;Jose Gomez;0;N;10k;2k
+Masanao;2010-01-28;Ramon Cattan;Jose Gomez;0;N;2k;2k
+Masanao;2010-01-28;Jose Gomez;Kuo Fu Huang;0;B;2k;8k
+Masanao;2010-01-28;Christhopher Saldias;Felipe Zamora;0;N;16k;5k
+Masanao;2010-01-28;Felipe Zamora;Luciano Lastra;0;B;5k;11k
+Masanao;2010-01-28;Ivan Coñoman;Felipe Zamora;0;N;6k;5k
+Masanao;2010-01-28;Felipe Zamora;Victor Castro;0;B;5k;9k
+Masanao;2010-01-28;Nicolas Schroter;Cristian Contreras;0;B;2d;4k
+Masanao;2010-01-28;Ivan Coñoman;Nicolas Schroter;0;N;6k;2d
+Masanao;2010-01-28;Ramon Cattan;Nicolas Schroter;0;N;2k;2d
+Masanao;2010-01-28;Nicolas Schroter;Hugo Contreras;0;B;2d;7k
+Masanao;2010-01-28;Alfredo Valenzuela;Victor Castro;0;B;3k;9k
+Masanao;2010-01-28;Gonzalo Saldias;Ivan Coñoman;0;N;23k;6k
+Masanao;2010-01-28;Luciano Lastra;Ivan Coñoman;0;N;11k;6k
+Masanao;2010-01-28;Ivan Coñoman;Christhopher Saldias;0;B;6k;16k
+Masanao;2010-01-28;Hugo Contreras;Christhopher Saldias;0;B;7k;16k
+Masanao;2010-01-28;Luciano Lastra;Hugo Contreras;0;N;11k;7k
+Masanao;2010-01-28;Hugo Contreras;Leslie Pérez;0;N;7k;4k
+Masanao;2010-01-28;Hugo Contreras;Ramon Cattan;0;B;7k;2k
+Masanao;2010-01-28;Cristian Contreras;Leslie Pérez;0;N;4k;4k
+Masanao;2010-01-28;Leslie Pérez;Ramon Cattan;0;N;4k;2k
+Masanao;2010-01-28;Leslie Pérez;Victor Castro;0;B;4k;9k
+Masanao;2010-01-28;Victor Castro;Luciano Lastra;0;N;9k;11k
+Masanao;2010-01-28;Cristian Contreras;Luciano Lastra;0;N;4k;11k
+Masanao;2010-01-28;Luciano Lastra;Fernando Vera;0;B;11k;4k
+Masanao;2010-01-28;Fernando Vera;Kuo Fu Huang;0;B;4k;8k
+Masanao;2010-01-28;Kuo Fu Huang;Ignacio Tapia;0;B;8k;11k
+Masanao;2010-01-28;Cristian Contreras;Kuo Fu Huang;0;N;4k;8k
+Masanao;2010-01-28;Kuo Fu Huang;Maximiliano López;0;B;8k;10k
+Masanao;2010-01-28;Maximiliano López;Ramon Cattan;0;N;10k;2k
+Masanao;2010-01-28;Fernando Vera;Christhopher Saldias;0;B;4k;16k
+Masanao;2010-01-28;Victor Castro;Maximiliano López;0;B;9k;10k
+Masanao;2010-01-28;Ignacio Tapia;Victor Castro;0;N;11k;9k
+Masanao;2010-01-28;Maximiliano López;Gonzalo Saldias;0;B;10k;23k
+Masanao;2010-01-28;Ignacio Tapia;Maximiliano López;0;N;11k;10k
+Masanao;2010-01-28;Gonzalo Saldias;Ignacio Tapia;0;N;23k;11k
+Masanao;2010-01-28;Christhopher Saldias;Cristian Contreras;0;N;16k;4k
+Masanao;2010-01-28;Gonzalo Saldias;Cristian Contreras;0;B;23k;4k
+Masanao;2010-01-28;Christhopher Saldias;Gonzalo Saldias;0;B;16k;23k

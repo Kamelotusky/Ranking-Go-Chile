@@ -1,0 +1,80 @@
+﻿torneo;fecha;blancas;negras;handicap;ganador;rango_blancas;rango_negras
+Masanao;2011-01-29;José Pablo González;Mauricio Solís;3;B;7k;10k
+Masanao;2011-01-29;José Pablo González;Luciano Lastra;1;B;7k;8k
+Masanao;2011-01-29;Fernando Vera;José Pablo González;3;N;4k;7k
+Masanao;2011-01-29;Cristian Contreras;José Pablo González;4;N;3k;7k
+Masanao;2011-01-29;Agustin Antonissen;José Pablo González;4;N;3k;7k
+Masanao;2011-01-29;Avelio Sepulveda;Marco Macchniavello;9;B;4d;20k
+Masanao;2011-01-29;Avelio Sepulveda;Alfredo Valenzuela;5;B;4d;2k
+Masanao;2011-01-29;Avelio Sepulveda;Nicolas Espinoza;7;B;4d;4k
+Masanao;2011-01-29;Avelio Sepulveda;Ignacio Iglesis;4;B;4d;1k
+Masanao;2011-01-29;Avelio Sepulveda;Cristian Chacon;9;B;4d;12k
+Masanao;2011-01-29;César Riquelme;Javier Acosta;8;B;2k;10k
+Masanao;2011-01-29;Ignacio Iglesis;César Riquelme;1;B;1k;2k
+Masanao;2011-01-29;César Riquelme;Mauricio Solís;8;B;2k;10k
+Masanao;2011-01-29;César Riquelme;Cristian Contreras;1;B;2k;3k
+Masanao;2011-01-29;Agustin Antonissen;Yerko Fernandez;9;B;3k;14k
+Masanao;2011-01-29;Agustin Antonissen;Álvaro Jubera;3;B;3k;6k
+Masanao;2011-01-29;Agustin Antonissen;Felipe Zamora;2;B;3k;5k
+Masanao;2011-01-29;Agustin Antonissen;Antonia Salinas;9;B;3k;25k
+Masanao;2011-01-29;Fernando Vera;Daniel Alarcón;6;N;4k;10k
+Masanao;2011-01-29;Cristian Contreras;Daniel Alarcón;7;B;3k;10k
+Masanao;2011-01-29;Luciano Lastra;Daniel Alarcón;2;N;8k;10k
+Masanao;2011-01-29;Felipe Zamora;Daniel Alarcón;5;N;5k;10k
+Masanao;2011-01-29;Álvaro Jubera;Daniel Alarcón;4;N;6k;10k
+Masanao;2011-01-29;Nicolas Schroter;Valeria Millapan;8;B;2d;7k
+Masanao;2011-01-29;Nicolas Schroter;Miguel Muñoz;6;B;2d;5k
+Masanao;2011-01-29;Nicolas Schroter;Ignacio Iglesis;2;N;2d;1k
+Masanao;2011-01-29;Nicolas Schroter;Alfredo Valenzuela;3;B;2d;2k
+Masanao;2011-01-29;Nicolas Schroter;Javier Acosta;9;B;2d;10k
+Masanao;2011-01-29;Nicolas Espinoza;Abraham Alvarez;9;B;4k;20k
+Masanao;2011-01-29;Ramon Cattan;Nicolas Espinoza;1;N;3k;4k
+Masanao;2011-01-29;Nicolas Espinoza;Cristian Chacon;8;B;4k;12k
+Masanao;2011-01-29;Ignacio Iglesis;Nicolas Espinoza;3;N;1k;4k
+Masanao;2011-01-29;Cristian Contreras;Juan Francisco Balladares;9;B;3k;20k
+Masanao;2011-01-29;Cristian Contreras;Anai Torres;9;B;3k;20k
+Masanao;2011-01-29;Ignacio Iglesis;Nelson Godoy;9;B;1k;10k
+Masanao;2011-01-29;Leslie Pérez;Javier Acosta;6;N;4k;10k
+Masanao;2011-01-29;Javier Acosta;Juan Francisco Balladares;9;B;10k;20k
+Masanao;2011-01-29;Rodolfo Gutierrez;Javier Acosta;7;N;3k;10k
+Masanao;2011-01-29;Ivan Coñoman;Mauricio Solís;5;N;5k;10k
+Masanao;2011-01-29;Osvaldo Moreno;Mauricio Solís;8;N;2k;10k
+Masanao;2011-01-29;Fernando Vera;Mauricio Solís;6;N;4k;10k
+Masanao;2011-01-29;Leslie Pérez;Felipe Zamora;1;N;4k;5k
+Masanao;2011-01-29;Rodolfo Gutierrez;Felipe Zamora;2;N;3k;5k
+Masanao;2011-01-29;Felipe Zamora;Abraham Alvarez;9;B;5k;20k
+Masanao;2011-01-29;Cristobal Acosta;Álvaro Jubera;2;N;4k;6k
+Masanao;2011-01-29;Álvaro Jubera;Anai Torres;9;B;6k;20k
+Masanao;2011-01-29;Alfredo Valenzuela;Camila Olivares;9;B;2k;20k
+Masanao;2011-01-29;Alfredo Valenzuela;Cristobal Acosta;2;B;2k;4k
+Masanao;2011-01-29;Alfredo Valenzuela;Antonia Salinas;9;B;2k;25k
+Masanao;2011-01-29;Rodolfo Gutierrez;Ivan Coñoman;2;B;3k;5k
+Masanao;2011-01-29;Rodolfo Gutierrez;Miguel Muñoz;2;B;3k;5k
+Masanao;2011-01-29;Rodolfo Gutierrez;Luciano Lastra;5;B;3k;8k
+Masanao;2011-01-29;Miguel Muñoz;Antonia Salinas;9;B;5k;25k
+Masanao;2011-01-29;Miguel Muñoz;Yerko Fernandez;9;B;5k;14k
+Masanao;2011-01-29;Miguel Muñoz;Juan Francisco Balladares;9;B;5k;20k
+Masanao;2011-01-29;Leslie Pérez;Camila Olivares;9;B;4k;20k
+Masanao;2011-01-29;Leslie Pérez;Valeria Millapan;3;B;4k;7k
+Masanao;2011-01-29;Leslie Pérez;Anai Torres;9;B;4k;20k
+Masanao;2011-01-29;Luciano Lastra;Cristian Chacon;4;B;8k;12k
+Masanao;2011-01-29;Cristobal Acosta;Luciano Lastra;4;N;4k;8k
+Masanao;2011-01-29;Ramon Cattan;Fernando Vera;1;N;3k;4k
+Masanao;2011-01-29;Cristian Chacon;Abraham Alvarez;8;B;12k;20k
+Masanao;2011-01-29;Cristian Chacon;Yerko Fernandez;2;B;12k;14k
+Masanao;2011-01-29;Camila Olivares;Antonia Salinas;5;N;20k;25k
+Masanao;2011-01-29;Osvaldo Moreno;Antonia Salinas;9;N;2k;25k
+Masanao;2011-01-29;Osvaldo Moreno;Anai Torres;9;N;2k;20k
+Masanao;2011-01-29;Nelson Godoy;Juan Francisco Balladares;9;N;10k;20k
+Masanao;2011-01-29;Ivan Coñoman;Juan Francisco Balladares;9;N;5k;20k
+Masanao;2011-01-29;Cristobal Acosta;Valeria Millapan;3;B;4k;7k
+Masanao;2011-01-29;Osvaldo Moreno;Ramon Cattan;1;B;2k;3k
+Masanao;2011-01-29;Osvaldo Moreno;Camila Olivares;9;B;2k;20k
+Masanao;2011-01-29;Ramon Cattan;Marco Macchniavello;9;B;3k;20k
+Masanao;2011-01-29;Ramon Cattan;Valeria Millapan;4;B;3k;7k
+Masanao;2011-01-29;Ivan Coñoman;Nelson Godoy;5;B;5k;10k
+Masanao;2011-01-29;Ivan Coñoman;Yerko Fernandez;9;B;5k;14k
+Masanao;2011-01-29;Valeria Millapan;Abraham Alvarez;9;B;7k;20k
+Masanao;2011-01-29;Yerko Fernandez;Marco Macchniavello;6;B;14k;20k
+Masanao;2011-01-29;Nelson Godoy;Abraham Alvarez;9;N;10k;20k
+Masanao;2011-01-29;Marco Macchniavello;Camila Olivares;0;N;20k;20k

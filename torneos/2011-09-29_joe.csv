@@ -1,0 +1,21 @@
+﻿torneo;fecha;blancas;negras;handicap;ganador;rango_blancas;rango_negras
+JOE;2011-09-29;Avelio Sepulveda;Nicolás Ubilla;0;B;4d;17k
+JOE;2011-09-29;Avelio Sepulveda;Ignacio Iglesis;0;B;4d;1k
+JOE;2011-09-29;Abner Turkieltaub;Avelio Sepulveda;0;N;5k;4d
+JOE;2011-09-29;Avelio Sepulveda;Claudio Barahona;0;B;4d;17k
+JOE;2011-09-29;Nelson Varas;Avelio Sepulveda;0;N;17k;4d
+JOE;2011-09-29;Josu Armendaris;Ignacio Iglesis;0;N;12k;1k
+JOE;2011-09-29;Nelson Varas;Ignacio Iglesis;0;N;17k;1k
+JOE;2011-09-29;Ignacio Iglesis;Abner Turkieltaub;0;B;1k;5k
+JOE;2011-09-29;Ignacio Iglesis;Alejandro Mena;0;B;1k;17k
+JOE;2011-09-29;Alejandro Mena;Abner Turkieltaub;0;N;17k;5k
+JOE;2011-09-29;Abner Turkieltaub;Claudio Barahona;0;B;5k;17k
+JOE;2011-09-29;Josu Armendaris;Abner Turkieltaub;0;N;12k;5k
+JOE;2011-09-29;Claudio Barahona;Nelson Varas;0;B;17k;17k
+JOE;2011-09-29;Claudio Barahona;Josu Armendaris;0;B;17k;12k
+JOE;2011-09-29;Nicolás Ubilla;Claudio Barahona;0;N;17k;17k
+JOE;2011-09-29;Nicolás Ubilla;Nelson Varas;0;N;17k;17k
+JOE;2011-09-29;Nelson Varas;Alejandro Mena;0;B;17k;17k
+JOE;2011-09-29;Josu Armendaris;Alejandro Mena;0;B;12k;17k
+JOE;2011-09-29;Nicolás Ubilla;Josu Armendaris;0;N;17k;12k
+JOE;2011-09-29;Alejandro Mena;Nicolás Ubilla;0;B;17k;17k
