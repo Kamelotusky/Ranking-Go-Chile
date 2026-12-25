@@ -12,24 +12,44 @@
     "nombre": "Liga Pandanet",
     "descripcion": "Es una liga de países por equipos que se juega por internet. Se conoce el resultado de cada partida."
   },
-  "internacionales_admitidos": [],
-  "por_que_internacionales": "",
+  "internacionales_admitidos": [
+    "iberoamericano",
+    "latinoamericano en cuarentena"
+  ],
+  "por_que_internacionales": "Cuentan desde el primer Congreso Latinoamericano de Go (Cancún, 2017). Desde entonces hay tablas oficiales completas, con el resultado de cada partida. Sirven para comparar a los chilenos con el resto de la región.",
   "otros_torneos": [
     {
       "id": "kpmc",
       "nombre": "KPMC",
-      "contiene": ["kpmc", "korea prime minister"],
+      "contiene": [
+        "kpmc",
+        "korea prime minister"
+      ],
       "texto": "Korea Prime Minister Cup, campeonato internacional amateur que se juega en Corea del Sur.",
-      "por_que": "",
+      "por_que": "Hay muchos errores y rangos mal declarados, que alterarían el rating.",
       "algunas_cuentan": false
     },
     {
       "id": "wagc",
       "nombre": "WAGC",
-      "contiene": ["wagc", "mundial amateur", "world amateur"],
+      "contiene": [
+        "wagc",
+        "mundial amateur",
+        "world amateur"
+      ],
       "texto": "Campeonato Mundial Amateur de Go.",
-      "por_que": "",
+      "por_que": "Hay muchos errores y rangos mal declarados, que alterarían el rating.",
       "algunas_cuentan": false
+    },
+    {
+      "id": "iberoamericano",
+      "nombre": "Campeonato Iberoamericano",
+      "contiene": [
+        "iberoamericano"
+      ],
+      "texto": "Se juega desde 1999; desde 2017, dentro del Congreso Latinoamericano de Go.",
+      "por_que": "Cuentan las ediciones desde Cancún 2017 y la de Santiago 2010. De muchas de las anteriores no se conserva la tabla oficial, y sin el resultado de cada partida no se puede calcular el rating.",
+      "algunas_cuentan": true
     }
   ],
   "manuales": [],

@@ -1,0 +1,57 @@
+﻿torneo;fecha;blancas;negras;handicap;ganador;rango_blancas;rango_negras
+Torneo Jiro Maeda;2018-08-25;Avelio Sepulveda;Agustin Antonissen;0;B;4d;2k
+Torneo Jiro Maeda;2018-08-25;Juan Carlos Valenzuela;Cristobal Acosta;0;B;2d;4k
+Torneo Jiro Maeda;2018-08-25;Carlos Segura;Ricardo Arellano;0;B;2k;6k
+Torneo Jiro Maeda;2018-08-25;Cristian Contreras;Renate Reisenegger;0;B;2k;3k
+Torneo Jiro Maeda;2018-08-25;Josue Lienqueo;Ignacio Iglesis;0;N;4k;2d
+Torneo Jiro Maeda;2018-08-25;Miguel Muñoz;Simon Cristi;0;B;3k;6k
+Torneo Jiro Maeda;2018-08-25;Ramon Cattan;Nicolas Schroter;0;N;3k;3d
+Torneo Jiro Maeda;2018-08-25;Valeria Millapan;Sebastian Dossow;0;N;6k;4k
+Torneo Jiro Maeda;2018-08-25;Valeria Adriazola;Maximiliano Sandoval;0;B;12k;16k
+Torneo Jiro Maeda;2018-08-25;Daniel Pardo;Elias Andaur;0;B;17k;20k
+Torneo Jiro Maeda;2018-08-25;Alex Mitrani;Manuel Barraza;0;N;8k;10k
+Torneo Jiro Maeda;2018-08-25;Yanicsa Cortes;Jose Cardenas;0;B;13k;11k
+Torneo Jiro Maeda;2018-08-25;Valeska Zambra;Michael Ahlers;0;N;20k;8k
+Torneo Jiro Maeda;2018-08-25;Jose Cofre;Francisco Gonzalez;0;N;20k;10k
+Torneo Jiro Maeda;2018-08-25;Juan Carlos Valenzuela;Cristian Contreras;0;B;2d;2k
+Torneo Jiro Maeda;2018-08-25;Ignacio Iglesis;Carlos Segura;0;N;2d;2k
+Torneo Jiro Maeda;2018-08-25;Agustin Antonissen;Francisco Gonzalez;0;B;2k;10k
+Torneo Jiro Maeda;2018-08-25;Nicolas Schroter;Miguel Muñoz;0;B;3d;3k
+Torneo Jiro Maeda;2018-08-25;Sebastian Dossow;Avelio Sepulveda;0;N;4k;4d
+Torneo Jiro Maeda;2018-08-25;Renate Reisenegger;Valeria Millapan;0;B;3k;6k
+Torneo Jiro Maeda;2018-08-25;Cristobal Acosta;Daniel Pardo;0;B;4k;17k
+Torneo Jiro Maeda;2018-08-25;Simon Cristi;Valeria Adriazola;0;B;6k;12k
+Torneo Jiro Maeda;2018-08-25;Ricardo Arellano;Yanicsa Cortes;0;B;6k;13k
+Torneo Jiro Maeda;2018-08-25;Michael Ahlers;Josue Lienqueo;0;N;8k;4k
+Torneo Jiro Maeda;2018-08-25;Manuel Barraza;Ramon Cattan;0;N;10k;3k
+Torneo Jiro Maeda;2018-08-25;Maximiliano Sandoval;Jose Cofre;0;B;16k;20k
+Torneo Jiro Maeda;2018-08-25;Jose Cardenas;Alex Mitrani;0;N;11k;8k
+Torneo Jiro Maeda;2018-08-25;Elias Andaur;Valeska Zambra;0;N;20k;20k
+Torneo Jiro Maeda;2018-08-25;Avelio Sepulveda;Nicolas Schroter;0;B;4d;3d
+Torneo Jiro Maeda;2018-08-25;Carlos Segura;Juan Carlos Valenzuela;0;N;2k;2d
+Torneo Jiro Maeda;2018-08-25;Ignacio Iglesis;Simon Cristi;0;B;2d;6k
+Torneo Jiro Maeda;2018-08-25;Agustin Antonissen;Ramon Cattan;0;B;2k;3k
+Torneo Jiro Maeda;2018-08-25;Sebastian Dossow;Ricardo Arellano;0;B;4k;6k
+Torneo Jiro Maeda;2018-08-25;Cristobal Acosta;Valeria Millapan;0;B;4k;6k
+Torneo Jiro Maeda;2018-08-25;Josue Lienqueo;Cristian Contreras;0;N;4k;2k
+Torneo Jiro Maeda;2018-08-25;Miguel Muñoz;Renate Reisenegger;0;N;3k;3k
+Torneo Jiro Maeda;2018-08-25;Valeria Adriazola;Alex Mitrani;0;B;12k;8k
+Torneo Jiro Maeda;2018-08-25;Francisco Gonzalez;Elias Andaur;0;B;10k;20k
+Torneo Jiro Maeda;2018-08-25;Daniel Pardo;Yanicsa Cortes;0;B;17k;13k
+Torneo Jiro Maeda;2018-08-25;Maximiliano Sandoval;Michael Ahlers;0;N;16k;8k
+Torneo Jiro Maeda;2018-08-25;Valeska Zambra;Manuel Barraza;0;N;20k;10k
+Torneo Jiro Maeda;2018-08-25;Jose Cofre;Jose Cardenas;0;N;20k;11k
+Torneo Jiro Maeda;2018-08-25;Avelio Sepulveda;Juan Carlos Valenzuela;0;B;4d;2d
+Torneo Jiro Maeda;2018-08-25;Cristian Contreras;Cristobal Acosta;0;B;2k;4k
+Torneo Jiro Maeda;2018-08-25;Nicolas Schroter;Ignacio Iglesis;0;N;3d;2d
+Torneo Jiro Maeda;2018-08-25;Sebastian Dossow;Agustin Antonissen;0;N;4k;2k
+Torneo Jiro Maeda;2018-08-25;Renate Reisenegger;Carlos Segura;0;N;3k;2k
+Torneo Jiro Maeda;2018-08-25;Ramon Cattan;Valeria Adriazola;0;B;3k;12k
+Torneo Jiro Maeda;2018-08-25;Ricardo Arellano;Daniel Pardo;0;B;6k;17k
+Torneo Jiro Maeda;2018-08-25;Michael Ahlers;Miguel Muñoz;0;N;8k;3k
+Torneo Jiro Maeda;2018-08-25;Manuel Barraza;Simon Cristi;0;N;10k;6k
+Torneo Jiro Maeda;2018-08-25;Francisco Gonzalez;Josue Lienqueo;0;N;10k;4k
+Torneo Jiro Maeda;2018-08-25;Alex Mitrani;Valeska Zambra;0;B;8k;20k
+Torneo Jiro Maeda;2018-08-25;Yanicsa Cortes;Maximiliano Sandoval;0;N;13k;16k
+Torneo Jiro Maeda;2018-08-25;Jose Cardenas;Valeria Millapan;0;N;11k;6k
+Torneo Jiro Maeda;2018-08-25;Elias Andaur;Jose Cofre;0;B;20k;20k

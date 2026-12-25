@@ -1,0 +1,610 @@
+﻿torneo;fecha;posicion;jugador;pais;puntos;mms;sos;sosos;rondas;rango
+I Campeonato Iberoamericano de Go;1999-10-09;1;Hisao Uyama;JP;7;;;;;7d
+I Campeonato Iberoamericano de Go;1999-10-09;2;Eduardo López Herrero;AR;6;;;;;6d
+I Campeonato Iberoamericano de Go;1999-10-09;3;Feng Wang;CN;6;;;;;7d
+I Campeonato Iberoamericano de Go;1999-10-09;4;Sun Kyu Kim;KR;5;;;;;7d
+I Campeonato Iberoamericano de Go;1999-10-09;5;Miguel Flusser;BR;5;;;;;5d
+I Campeonato Iberoamericano de Go;1999-10-09;6;Lim Seung Chul;KR;5;;;;;6d
+I Campeonato Iberoamericano de Go;1999-10-09;7;Fernando Aguilar;AR;5;;;;;6d
+I Campeonato Iberoamericano de Go;1999-10-09;8;Diego Ruiz;AR;5;;;;;3d
+I Campeonato Iberoamericano de Go;1999-10-09;9;Moo Yong Song;KR;5;;;;;6d
+I Campeonato Iberoamericano de Go;1999-10-09;10;Chul Soo Kim;KR;5;;;;;7d
+II Campeonato Iberoamericano de Go;2000-08-11;1;Chul Soo Kim;KR;;;;;;
+II Campeonato Iberoamericano de Go;2000-08-11;2;Fernando Aguilar;AR;;;;;;
+III Campeonato Iberoamericano de Go;2001-10-11;1;Fernando Aguilar;AR;7;;33;211;;
+III Campeonato Iberoamericano de Go;2001-10-11;2;Jung Sik Buyn;KR;6;;31;199;;
+III Campeonato Iberoamericano de Go;2001-10-11;3;Eduardo López Herrero;AR;6;;30;207;;
+III Campeonato Iberoamericano de Go;2001-10-11;4;Yang Yoon Seok;KR;5;;36;207;;
+III Campeonato Iberoamericano de Go;2001-10-11;5;Jon Hun Lee;KR;5;;32;203;;
+III Campeonato Iberoamericano de Go;2001-10-11;6;Sung Re Son;KR;5;;30;198;;
+III Campeonato Iberoamericano de Go;2001-10-11;7;Feng Wang;BR;5;;30;197;;
+III Campeonato Iberoamericano de Go;2001-10-11;8;Hisao Uyama;JP;5;;29;200;;
+III Campeonato Iberoamericano de Go;2001-10-11;9;Kiichiro Suzuki;BR;5;;29;187;;
+III Campeonato Iberoamericano de Go;2001-10-11;10;Roberto-Issac Alaluf;AR;5;;29;185;;
+III Campeonato Iberoamericano de Go;2001-10-11;11;In Hae Kim;KR;5;;28;192;;
+III Campeonato Iberoamericano de Go;2001-10-11;12;Seiichi Ikeda;JP;5;;26;181;;
+III Campeonato Iberoamericano de Go;2001-10-11;13;Miguel Flusser;BR;4;;31;196;;
+III Campeonato Iberoamericano de Go;2001-10-11;14;Diego Ruiz;AR;4;;31;188;;
+III Campeonato Iberoamericano de Go;2001-10-11;15;André Cymbalista;BR;4;;28;182;;
+III Campeonato Iberoamericano de Go;2001-10-11;16;Enrique Burzyn;AR;4;;28;179;;
+III Campeonato Iberoamericano de Go;2001-10-11;17;Jorge Noriyuki Yamamoto Kina;PE;4;;28;174;;
+III Campeonato Iberoamericano de Go;2001-10-11;18;José Chacón;MX;4;;27;183;;
+III Campeonato Iberoamericano de Go;2001-10-11;19;Carlos Sarraute;AR;4;;26;178;;
+III Campeonato Iberoamericano de Go;2001-10-11;20;Pedro Hecht;AR;4;;25;175;;
+III Campeonato Iberoamericano de Go;2001-10-11;21;Martín Miranda;AR;4;;24;181;;
+III Campeonato Iberoamericano de Go;2001-10-11;22;Jaime Ramírez;CO;4;;24;179;;
+III Campeonato Iberoamericano de Go;2001-10-11;23;Rosario Papeschi;AR;4;;24;167;;
+III Campeonato Iberoamericano de Go;2001-10-11;24;Juan Carlos Carrillo;CL;4;;23;177;;
+III Campeonato Iberoamericano de Go;2001-10-11;25;José Miguel Pasini;CL;4;;23;176;;
+III Campeonato Iberoamericano de Go;2001-10-11;26;Alexis Hernández;VE;4;;23;172;;
+III Campeonato Iberoamericano de Go;2001-10-11;27;Antonio Fernandez-Caballero;CU;3;;30;185;;
+III Campeonato Iberoamericano de Go;2001-10-11;28;Carlos Asato;AR;3;;26;171;;
+III Campeonato Iberoamericano de Go;2001-10-11;29;Iwao Katsuren;JP;3;;26;169;;
+III Campeonato Iberoamericano de Go;2001-10-11;30;Hugo Scolnik;AR;3;;26;165;;
+III Campeonato Iberoamericano de Go;2001-10-11;31;Osamu Murai;JP;3;;25;173;;
+III Campeonato Iberoamericano de Go;2001-10-11;32;Hidemitsu Oshiro;JP;3;;25;163;;
+III Campeonato Iberoamericano de Go;2001-10-11;33;Jorge Santkovsky;AR;3;;24;160;;
+III Campeonato Iberoamericano de Go;2001-10-11;34;Anibal Gomez de la Fuente;AR;3;;23;169;;
+III Campeonato Iberoamericano de Go;2001-10-11;35;Kazuo Watanabe;JP;3;;22;173;;
+III Campeonato Iberoamericano de Go;2001-10-11;36;Alvaro Enrique Rittatore Calvo;UY;3;;21;154;;
+III Campeonato Iberoamericano de Go;2001-10-11;37;Guillermo Albizuri;AR;3;;20;158;;
+III Campeonato Iberoamericano de Go;2001-10-11;38;Paul Bensen;US;3;;19;153;;
+III Campeonato Iberoamericano de Go;2001-10-11;39;Rodrigo Pizarro Ruedi;CL;3;;18;150;;
+III Campeonato Iberoamericano de Go;2001-10-11;40;Alejandro Quaglia;AR;3;;17;149;;
+III Campeonato Iberoamericano de Go;2001-10-11;41;Carlos Grimoldi;AR;2;;23;155;;
+III Campeonato Iberoamericano de Go;2001-10-11;42;Luis Sapag;AR;2;;23;155;;
+III Campeonato Iberoamericano de Go;2001-10-11;43;Lucas Galfasó;AR;2;;22;148;;
+III Campeonato Iberoamericano de Go;2001-10-11;44;Walter Ferrer;UY;2;;21;160;;
+III Campeonato Iberoamericano de Go;2001-10-11;45;Edgardo Cáceres;GT;2;;20;154;;
+III Campeonato Iberoamericano de Go;2001-10-11;46;Eugenia Ellis;UY;2;;19;139;;
+III Campeonato Iberoamericano de Go;2001-10-11;47;Nicolás Marengo;AR;2;;18;151;;
+III Campeonato Iberoamericano de Go;2001-10-11;48;Diego Páez;EC;2;;16;145;;
+III Campeonato Iberoamericano de Go;2001-10-11;49;Fernando Scolnik;AR;2;;16;144;;
+III Campeonato Iberoamericano de Go;2001-10-11;50;Carlos Vegas;PA;1;;15;141;;
+III Campeonato Iberoamericano de Go;2001-10-11;51;Rodrigo Valenzuela;CL;1;;15;130;;
+III Campeonato Iberoamericano de Go;2001-10-11;52;Eduardo Ospital;AR;0;;16;130;;
+IV Campeonato Iberoamericano de Go;2002-10-11;1;Ken Sun Hu;CO;7;;32;;16+ 5+ 9+ 2+ 3+ 4+ 8+;7d
+IV Campeonato Iberoamericano de Go;2002-10-11;2;Eduardo López Herrero;AR;6;;33;;11+ 12+ 10+ 1- 7+ 8+ 5+;6d
+IV Campeonato Iberoamericano de Go;2002-10-11;3;Yukio Hiramatsu;BR;5;;32;;22+ 6+ 19+ 4+ 1- 5- 9+;5d
+IV Campeonato Iberoamericano de Go;2002-10-11;4;Hisao Uyama;BR;5;;32;;21+ 7+ 8+ 3- 9+ 1- 13+;7d
+IV Campeonato Iberoamericano de Go;2002-10-11;5;Jorge Noriyuki Yamamoto Kina;PE;5;;32;;20+ 1- 11+ 23+ 10+ 3+ 2-;4d
+IV Campeonato Iberoamericano de Go;2002-10-11;6;Alexis Hernández;VE;5;;26;;29+ 3- 24+ 8- 11+ 14+ 10+;2d
+IV Campeonato Iberoamericano de Go;2002-10-11;7;John Harriman;US;5;;26;;26+ 4- 16+ 18+ 2- 19+ 17+;3d
+IV Campeonato Iberoamericano de Go;2002-10-11;8;Seiichi Ikeda;BR;4;;33;;24+ 15+ 4- 6+ 17+ 2- 1-;4d
+IV Campeonato Iberoamericano de Go;2002-10-11;9;Jaime Ramírez;CO;4;;31;;14+ 23+ 1- 12+ 4- 17+ 3-;4d
+IV Campeonato Iberoamericano de Go;2002-10-11;10;Federico Pareja;CO;4;;28;;18+ 17+ 2- 19+ 5- 16+ 6-;4d
+IV Campeonato Iberoamericano de Go;2002-10-11;11;Francisco Lira;CL;4;;27;;2- 28+ 5- 25+ 6- 26+ 19+;3k
+IV Campeonato Iberoamericano de Go;2002-10-11;12;Santiago Laplagne;AR;4;;24;;28+ 2- 22+ 9- 18- 24+ 16+;1d
+IV Campeonato Iberoamericano de Go;2002-10-11;13;Luis-Felipe Carrillo;CO;4;;23;;25+ 19- 21+ 17- 22+ 18+ 4-;4d
+IV Campeonato Iberoamericano de Go;2002-10-11;14;Ryosuke Komatsu;JP;4;;22;;9- 32+ 17- 15+ 23+ 6- 21+;2k
+IV Campeonato Iberoamericano de Go;2002-10-11;15;Jorge Santkovsky;AR;4;;21;;30+ 8- 18- 14- 28+ 22+ 20+;1k
+IV Campeonato Iberoamericano de Go;2002-10-11;16;Loli Puerta;VE;3;;28;;1- 20+ 7- 29+ 24+ 10- 12-;3k
+IV Campeonato Iberoamericano de Go;2002-10-11;17;Yoshinori Yoshiie;EC;3;;27;;27+ 10- 14+ 13+ 8- 9- 7-;1d
+IV Campeonato Iberoamericano de Go;2002-10-11;18;Alfredo Valenzuela;CL;3;;26;;10- 27+ 15+ 7- 12+ 13- 23-;4k
+IV Campeonato Iberoamericano de Go;2002-10-11;19;Irwin Hernández;VE;3;;26;;31+ 13+ 3- 10- 20+ 7- 11-;1k
+IV Campeonato Iberoamericano de Go;2002-10-11;20;Omar Pacheco;VE;3;;23;;5- 16- 30+ 21+ 19- 23+ 15-;8k
+IV Campeonato Iberoamericano de Go;2002-10-11;21;Yuzuru Nakada;VE;3;;23;;4- 26+ 13- 20- 29+ 27+ 14-;3k
+IV Campeonato Iberoamericano de Go;2002-10-11;22;Óscar Velázquez;CO;3;;23;;3- 29+ 12- 27+ 13- 15- 28+;3k
+IV Campeonato Iberoamericano de Go;2002-10-11;23;M. Yabrudes;VE;3;;22;;32+ 9- 25+ 5- 14- 20- 18+;2k
+IV Campeonato Iberoamericano de Go;2002-10-11;24;Susana Romero;VE;3;;22;;8- 30+ 6- 28+ 16- 12- 27+;3k
+IV Campeonato Iberoamericano de Go;2002-10-11;25;Tomás Rosario;VE;3;;18;;13- 31+ 23- 11- 27- 30+ 29+;10k
+IV Campeonato Iberoamericano de Go;2002-10-11;26;Javier Rivero;VE;3;;17;;7- 21- 27- 31+ 30+ 11- 32+;10k
+IV Campeonato Iberoamericano de Go;2002-10-11;27;Carlos Alamo;VE;2;;21;;17- 18- 26+ 22- 25+ 21- 24-;15k
+IV Campeonato Iberoamericano de Go;2002-10-11;28;Victoria Laura Peña;VE;2;;19;;12- 11- 31+ 24- 15- 32+ 22-;18k
+IV Campeonato Iberoamericano de Go;2002-10-11;29;Alfonso Barrios;VE;2;;18;;6- 22- 32+ 16- 21- 31+ 25-;10k
+IV Campeonato Iberoamericano de Go;2002-10-11;30;Aghner Flórez;VE;2;;17;;15- 24- 20- 32+ 26- 25- 31+;20k
+IV Campeonato Iberoamericano de Go;2002-10-11;31;Zyunya Takimoto;JP;1;;15;;19- 25- 28- 26- 32+ 29- 30-;25k
+IV Campeonato Iberoamericano de Go;2002-10-11;32;Félix Rodríguez;VE;0;;17;;23- 14- 29- 30- 31- 28- 26-;10k
+V Campeonato Iberoamericano de Go;2003-09-15;1;Fernando Aguilar;AR;6;;33;206;;
+V Campeonato Iberoamericano de Go;2003-09-15;2;Feng Wang;BR;6;;32;194;;
+V Campeonato Iberoamericano de Go;2003-09-15;3;Hisao Uyama;BR;5;;34;199;;
+V Campeonato Iberoamericano de Go;2003-09-15;4;Antonio Fernandez-Caballero;CU;5;;29;197;;
+V Campeonato Iberoamericano de Go;2003-09-15;5;Shigeru Noguchi;US;5;;29;189;;
+V Campeonato Iberoamericano de Go;2003-09-15;6;Yukio Hiramatsu;BR;5;;26;185;;
+V Campeonato Iberoamericano de Go;2003-09-15;7;Ricardo Quintero Zazueta;MX;5;;26;182;;
+V Campeonato Iberoamericano de Go;2003-09-15;8;Seiichi Ikeda;BR;5;;25;178;;
+V Campeonato Iberoamericano de Go;2003-09-15;9;Martín Miranda;AR;4;;29;185;;
+V Campeonato Iberoamericano de Go;2003-09-15;10;Santiago Laplagne;AR;4;;29;178;;
+V Campeonato Iberoamericano de Go;2003-09-15;11;Juan Carlos Carrillo;CL;4;;29;173;;
+V Campeonato Iberoamericano de Go;2003-09-15;12;Juan Carlos Pachón;CO;4;;27;176;;
+V Campeonato Iberoamericano de Go;2003-09-15;13;Carlos Segura;CL;4;;26;171;;
+V Campeonato Iberoamericano de Go;2003-09-15;14;Osamu Murai;BR;4;;23;172;;
+V Campeonato Iberoamericano de Go;2003-09-15;15;Alvaro Enrique Rittatore Calvo;UY;4;;23;172;;
+V Campeonato Iberoamericano de Go;2003-09-15;16;Hugo Scolnik;AR;4;;22;166;;
+V Campeonato Iberoamericano de Go;2003-09-15;17;Alejandro González;CU;3;;25;168;;
+V Campeonato Iberoamericano de Go;2003-09-15;18;Masanao Uehara;CL;3;;24;165;;
+V Campeonato Iberoamericano de Go;2003-09-15;19;Alberto Kohatsu;PE;3;;24;161;;
+V Campeonato Iberoamericano de Go;2003-09-15;20;Oswaldo Moreano;EC;3;;22;164;;
+V Campeonato Iberoamericano de Go;2003-09-15;21;Héctor Paiz Castillo;GT;3;;21;164;;
+V Campeonato Iberoamericano de Go;2003-09-15;22;André Cymbalista;BR;3;;20;161;;
+V Campeonato Iberoamericano de Go;2003-09-15;23;Yoshinori Yoshiie;EC;2;;22;164;;
+V Campeonato Iberoamericano de Go;2003-09-15;24;Óscar Velázquez;CO;2;;21;156;;
+V Campeonato Iberoamericano de Go;2003-09-15;25;Jorge Santkovsky;AR;2;;21;155;;
+V Campeonato Iberoamericano de Go;2003-09-15;26;Edgar Escobar;PA;2;;20;158;;
+V Campeonato Iberoamericano de Go;2003-09-15;27;Javier Rivero;VE;2;;17;152;;
+V Campeonato Iberoamericano de Go;2003-09-15;28;Aghner Flórez;VE;1;;19;150;;
+V Campeonato Iberoamericano de Go;2003-09-15;29;Mieko Murai;BR;0;;17;147;;
+V Campeonato Iberoamericano de Go;2003-09-15;;Ha Su Rak;CL;;;;;;
+VI Campeonato Iberoamericano de Go;2004-10-09;1;Fernando Aguilar;AR;7;;32;218;;7d
+VI Campeonato Iberoamericano de Go;2004-10-09;2;Juan-Jose Rivaud;MX;6;;32;210;;3d
+VI Campeonato Iberoamericano de Go;2004-10-09;3;Vladimiro González;MX;5;;32;203;;2d
+VI Campeonato Iberoamericano de Go;2004-10-09;4;Cristobal Bravo Marván;MX;5;;31;191;;2d
+VI Campeonato Iberoamericano de Go;2004-10-09;5;Santiago Laplagne;AR;5;;30;190;;1d
+VI Campeonato Iberoamericano de Go;2004-10-09;6;Jorge Noriyuki Yamamoto Kina;PE;5;;28;193;;4d
+VI Campeonato Iberoamericano de Go;2004-10-09;7;John Harriman;US;5;;26;186;;3d
+VI Campeonato Iberoamericano de Go;2004-10-09;8;José Chacón;MX;4;;34;197;;4d
+VI Campeonato Iberoamericano de Go;2004-10-09;9;Ricardo Quintero Zazueta;MX;4;;32;196;;4d
+VI Campeonato Iberoamericano de Go;2004-10-09;10;Jang Ki Hyun;KR;4;;28;181;;1k
+VI Campeonato Iberoamericano de Go;2004-10-09;11;Emiliano Nieto Castillejos;MX;4;;27;179;;5k
+VI Campeonato Iberoamericano de Go;2004-10-09;12;Juan Manuel Martínez;MX;4;;27;179;;1k
+VI Campeonato Iberoamericano de Go;2004-10-09;13;Héctor Paiz Castillo;GT;4;;26;181;;1d
+VI Campeonato Iberoamericano de Go;2004-10-09;14;Wayne Nelson;US;4;;25;194;;1d
+VI Campeonato Iberoamericano de Go;2004-10-09;15;Yoshinori Yoshiie;EC;4;;22;175;;3k
+VI Campeonato Iberoamericano de Go;2004-10-09;16;Mario Velasco;MX;4;;20;165;;2k
+VI Campeonato Iberoamericano de Go;2004-10-09;17;Fumio Uemura;JP;3;;27;177;;1d
+VI Campeonato Iberoamericano de Go;2004-10-09;18;Ricardo Reyes Chiquete;MX;3;;27;170;;2k
+VI Campeonato Iberoamericano de Go;2004-10-09;19;Marco Antonio Flores;MX;3;;25;172;;9k
+VI Campeonato Iberoamericano de Go;2004-10-09;20;Carlos Torres;MX;3;;24;172;;3k
+VI Campeonato Iberoamericano de Go;2004-10-09;21;Yuzuru Nakada;VE;3;;24;158;;4k
+VI Campeonato Iberoamericano de Go;2004-10-09;22;Loli Puerta;VE;3;;23;164;;4k
+VI Campeonato Iberoamericano de Go;2004-10-09;23;Tania Kadakia;US;3;;20;151;;14k
+VI Campeonato Iberoamericano de Go;2004-10-09;24;Francisco Salazar Montiel;MX;3;;19;153;;11k
+VI Campeonato Iberoamericano de Go;2004-10-09;25;Stefano Garbin;VE;3;;17;151;;14k
+VI Campeonato Iberoamericano de Go;2004-10-09;26;Edgardo Cáceres;GT;2;;22;165;;2k
+VI Campeonato Iberoamericano de Go;2004-10-09;27;Israel Rodríguez;MX;2;;22;149;;11k
+VI Campeonato Iberoamericano de Go;2004-10-09;28;Rubén Darío Hernández;MX;2;;21;148;;10k
+VI Campeonato Iberoamericano de Go;2004-10-09;29;José Daniel Romero;GT;2;;20;140;;10k
+VI Campeonato Iberoamericano de Go;2004-10-09;30;Karin R. Arroyo;GT;2;;15;138;;14k
+VI Campeonato Iberoamericano de Go;2004-10-09;31;Aghner Flórez;VE;1;;15;144;;15k
+VII Campeonato Iberoamericano de Go;2005-10-07;1;Fernando Aguilar;AR;7;;33;209;;7d
+VII Campeonato Iberoamericano de Go;2005-10-07;2;Martín Miranda;AR;6;;34;196;;3d
+VII Campeonato Iberoamericano de Go;2005-10-07;3;Feng Wang;BR;6;;32;198;;7d
+VII Campeonato Iberoamericano de Go;2005-10-07;4;Gabriel Benmergui;AR;6;;31;191;;4d
+VII Campeonato Iberoamericano de Go;2005-10-07;5;Emilio Gutiérrez;MX;5;;31;198;;2k
+VII Campeonato Iberoamericano de Go;2005-10-07;6;Shigeru Noguchi;US;5;;31;187;;4d
+VII Campeonato Iberoamericano de Go;2005-10-07;7;Miguel Flusser;BR;5;;30;193;;5d
+VII Campeonato Iberoamericano de Go;2005-10-07;8;Santiago Tabares;AR;5;;30;190;;1d
+VII Campeonato Iberoamericano de Go;2005-10-07;9;Anibal Gomez de la Fuente;AR;5;;29;197;;3d
+VII Campeonato Iberoamericano de Go;2005-10-07;10;Gaspar Herrera;CL;5;;27;198;;1d
+VIII Campeonato Iberoamericano de Go;2006-10-13;1;Fernando Aguilar;AR;7;;35;209;22+ 6+ 4+ 2+ 9+ 3+ 5+;7d
+VIII Campeonato Iberoamericano de Go;2006-10-13;2;Chang-Joo Nam;EC;6;;33;195;17+ 23+ 5+ 1- 21+ 10+ 6+;4d
+VIII Campeonato Iberoamericano de Go;2006-10-13;3;Vicente Hu;CO;6;;32;196;31+ 16+ 11+ 8+ 7+ 1- 15+;7d
+VIII Campeonato Iberoamericano de Go;2006-10-13;4;Eun Seok Chang Lee;EC;5;;31;190;9+ 19+ 1- 37+ 5- 14+ 17+;2d
+VIII Campeonato Iberoamericano de Go;2006-10-13;5;Juan Carlos Pachón;CO;5;;31;189;38+ 34+ 2- 20+ 4+ 7+ 1-;2d
+VIII Campeonato Iberoamericano de Go;2006-10-13;6;Soni Shin;EC;5;;29;192;40+ 1- 31+ 18+ 12+ 13+ 2-;1d
+VIII Campeonato Iberoamericano de Go;2006-10-13;7;Francisco Castelblanco;CO;5;;29;189;24+ 20+ 13+ 29+ 3- 5- 11+;3d
+VIII Campeonato Iberoamericano de Go;2006-10-13;8;Jaime Ramírez;CO;5;;28;185;18+ 14+ 25+ 3- 10- 35+ 12+;5d
+VIII Campeonato Iberoamericano de Go;2006-10-13;9;Eduardo Areco;PY;5;;27;196;4- 40+ 14+ 11+ 1- 23+ 22+;1d
+VIII Campeonato Iberoamericano de Go;2006-10-13;10;Pierre Boulestreau;FR;5;;27;187;16- 33+ 26+ 25+ 8+ 2- 13+;3d
+VIII Campeonato Iberoamericano de Go;2006-10-13;11;Fernando Manrique;CO;4;;29;179;28+ 26+ 3- 9- 31+ 19+ 7-;4d
+VIII Campeonato Iberoamericano de Go;2006-10-13;12;Boris Rodríguez;CO;4;;28;180;27+ 25- 15+ 19+ 6- 18+ 8-;2d
+VIII Campeonato Iberoamericano de Go;2006-10-13;13;Diego Rodríguez;CO;4;;28;176;29+ 30+ 7- 17+ 27+ 6- 10-;3d
+VIII Campeonato Iberoamericano de Go;2006-10-13;14;Julio Melchert;VE;4;;28;173;32+ 8- 9- 28+ 20+ 4- 25+;1k
+VIII Campeonato Iberoamericano de Go;2006-10-13;15;Santiago Quijano-Novoa;CO;4;;27;178;19- 28+ 12- 26+ 29+ 16+ 3-;2d
+VIII Campeonato Iberoamericano de Go;2006-10-13;16;Carlos Acuña;CO;4;;27;176;10+ 3- 21+ 27- 36+ 15- 24+;1d
+VIII Campeonato Iberoamericano de Go;2006-10-13;17;Yoshinori Yoshiie;EC;4;;26;176;2- 32+ 30+ 13- 34+ 27+ 4-;1d
+VIII Campeonato Iberoamericano de Go;2006-10-13;18;Fabián González;CO;4;;25;175;8- 36+ 23+ 6- 30+ 12- 26+;1d
+VIII Campeonato Iberoamericano de Go;2006-10-13;19;Sung Hee Lee;EC;4;;24;182;15+ 4- 37+ 12- 24+ 11- 33+;3k
+VIII Campeonato Iberoamericano de Go;2006-10-13;20;Angélica Monsalve;CO;4;;23;176;35+ 7- 24+ 5- 14- 41+ 23+;3k
+VIII Campeonato Iberoamericano de Go;2006-10-13;21;Oswaldo Moreano;EC;4;;22;175;33- 35+ 16- 22+ 2- 34+ 27+;1d
+VIII Campeonato Iberoamericano de Go;2006-10-13;22;Mateo Song;EC;3;;26;161;1- 24- 39+ 21- 38+ 29+ 9-;2d
+VIII Campeonato Iberoamericano de Go;2006-10-13;23;Omar Pacheco;VE;3;;25;170;41+ 2- 18- 35+ 25+ 9- 20-;1k
+VIII Campeonato Iberoamericano de Go;2006-10-13;24;Luis Alfonso Rojas;CO;3;;25;165;7- 22+ 20- 39+ 19- 30+ 16-;4k
+VIII Campeonato Iberoamericano de Go;2006-10-13;25;Oscar Alvaro Fajardo;CO;3;;24;173;42+ 12+ 8- 10- 23- 28+ 14-;4k
+VIII Campeonato Iberoamericano de Go;2006-10-13;26;Camilo Acuña;CO;3;;24;163;39+ 11- 10- 15- 37+ 31+ 18-;1k
+VIII Campeonato Iberoamericano de Go;2006-10-13;27;Luis Cajiao;CR;3;;23;170;12- 41+ 34+ 16+ 13- 17- 21-;1d
+VIII Campeonato Iberoamericano de Go;2006-10-13;28;Loli Puerta;VE;3;;22;170;11- 15- 32+ 14- 33+ 25- 35+;4k
+VIII Campeonato Iberoamericano de Go;2006-10-13;29;Mateo Rojas;CO;3;;21;171;13- 38+ 33+ 7- 15- 22- 40+;1k
+VIII Campeonato Iberoamericano de Go;2006-10-13;30;Sergio Quevedo;EC;3;;21;166;36+ 13- 17- 33+ 18- 24- 37+;2k
+VIII Campeonato Iberoamericano de Go;2006-10-13;31;Barak Neeman;CR;3;;21;166;3- 42+ 6- 41+ 11- 26- 36+;3k
+VIII Campeonato Iberoamericano de Go;2006-10-13;32;Carlos Panqueva;CO;3;;18;155;14- 17- 28- 36- 40+ 39+ 34+;5k
+VIII Campeonato Iberoamericano de Go;2006-10-13;33;Marco Hernández;MX;2;;23;159;21+ 10- 29- 30- 28- 40+ 19-;8k
+VIII Campeonato Iberoamericano de Go;2006-10-13;34;Óscar Rodríguez;CO;2;;22;161;37+ 5- 27- 40+ 17- 21- 32-;6k
+VIII Campeonato Iberoamericano de Go;2006-10-13;35;Luis García Valenzuela;MX;2;;21;151;20- 21- 38+ 23- 42+ 8- 28-;8k
+VIII Campeonato Iberoamericano de Go;2006-10-13;36;Israel Rodríguez;MX;2;;20;150;30- 18- 40- 32+ 16- 38+ 31-;7k
+VIII Campeonato Iberoamericano de Go;2006-10-13;37;Edgardo Cáceres;GT;2;;19;152;34- 39+ 19- 4- 26- 42+ 30-;3k
+VIII Campeonato Iberoamericano de Go;2006-10-13;38;Ricardo Gómez;CO;2;;16;151;5- 29- 35- 42+ 22- 36- 41+;11k
+VIII Campeonato Iberoamericano de Go;2006-10-13;39;Enrique Saravia;CO;2;;15;144;26- 37- 22- 24- 41+ 32- 42+;13k
+VIII Campeonato Iberoamericano de Go;2006-10-13;40;Juan Carlos Borda;CO;1;;22;160;6- 9- 36+ 34- 32- 33- 29-;7k
+VIII Campeonato Iberoamericano de Go;2006-10-13;41;Cielo Yepes;CO;1;;17;138;23- 27- 42+ 31- 39- 20- 38-;8k
+VIII Campeonato Iberoamericano de Go;2006-10-13;42;Rafael Purroy;VE;0;;15;133;25- 31- 41- 38- 35- 37- 39-;25k
+IX Campeonato Iberoamericano de Go;2007-10-12;1;Fernando Aguilar;AR;7;;32;206;35+ 17+ 39+ 4+ 6+ 2+ 8+;7d
+IX Campeonato Iberoamericano de Go;2007-10-12;2;Chang-Joo Nam;EC;6;;33;204;40+ 32+ 28+ 3+ 5+ 1- 7+;6d
+IX Campeonato Iberoamericano de Go;2007-10-12;3;Jong Young Min;EC;6;;33;204;21+ 20+ 7+ 2- 26+ 11+ 9+;6d
+IX Campeonato Iberoamericano de Go;2007-10-12;4;Vladimiro González;MX;6;;33;197;37+ 27+ 9+ 1- 13+ 10+ 18+;4d
+IX Campeonato Iberoamericano de Go;2007-10-12;5;Hisao Uyama;BR;5;;33;201;23+ 16+ 14+ 12+ 2- 7- 22+;7d
+IX Campeonato Iberoamericano de Go;2007-10-12;6;Yukio Hiramatsu;BR;5;;32;195;41+ 26+ 15+ 10+ 1- 8- 25+;6d
+IX Campeonato Iberoamericano de Go;2007-10-12;7;Antonio Fernandez-Caballero;CU;5;;31;198;52+ 36+ 3- 19+ 12+ 5+ 2-;5d
+IX Campeonato Iberoamericano de Go;2007-10-12;8;Mitsuyuki Shintaku;BR;5;;31;195;30+ 15- 43+ 18+ 16+ 6+ 1-;5d
+IX Campeonato Iberoamericano de Go;2007-10-12;9;Aarón Alvarado;PE;5;;31;193;25+ 46+ 4- 33+ 14+ 15+ 3-;3d
+IX Campeonato Iberoamericano de Go;2007-10-12;10;Jaime Ramírez;CO;5;;30;196;44+ 34+ 11+ 6- 21+ 4- 19+;5d
+IX Campeonato Iberoamericano de Go;2007-10-12;11;Eun Seok Chang Lee;EC;5;;30;190;38+ 31+ 10- 22+ 17+ 3- 21+;4d
+IX Campeonato Iberoamericano de Go;2007-10-12;12;Soni Shin;EC;5;;29;190;42+ 19+ 13+ 5- 7- 45+ 16+;3d
+IX Campeonato Iberoamericano de Go;2007-10-12;13;Cristobal Bravo Marván;MX;5;;28;182;24+ 29+ 12- 60+ 4- 28+ 15+;4d
+IX Campeonato Iberoamericano de Go;2007-10-12;14;Vicente Hu;CO;5;;27;193;45+ 33+ 5- 24+ 9- 32+ 17+;6d
+IX Campeonato Iberoamericano de Go;2007-10-12;15;Carlos Acuña;CO;4;;30;195;50+ 8+ 6- 25+ 20+ 9- 13-;1d
+IX Campeonato Iberoamericano de Go;2007-10-12;16;Avelio Sepúlveda;CL;4;;29;187;48+ 5- 35+ 23+ 8- 24+ 12-;3d
+IX Campeonato Iberoamericano de Go;2007-10-12;17;Shigeru Noguchi;US;4;;29;181;18+ 1- 61+ 28+ 11- 38+ 14-;3d
+IX Campeonato Iberoamericano de Go;2007-10-12;18;Francisco Castelblanco;CO;4;;28;180;17- 44+ 54+ 8- 31+ 20+ 4-;4d
+IX Campeonato Iberoamericano de Go;2007-10-12;19;Jordi Gené;ES;4;;27;184;55+ 12- 32+ 7- 30+ 33+ 10-;2k
+IX Campeonato Iberoamericano de Go;2007-10-12;20;Alexis Hernández;VE;4;;27;182;22+ 3- 53+ 27+ 15- 18- 39+;2d
+IX Campeonato Iberoamericano de Go;2007-10-12;21;Yuichi Sato;JP;4;;27;181;3- 55+ 42+ 37+ 10- 35+ 11-;2d
+IX Campeonato Iberoamericano de Go;2007-10-12;22;Jorge Noriyuki Yamamoto Kina;PE;4;;26;185;20- 57+ 36+ 11- 29+ 23+ 5-;4d
+IX Campeonato Iberoamericano de Go;2007-10-12;23;Omar Pacheco;VE;4;;26;175;5- 48+ 29+ 16- 44+ 22- 34+;1d
+IX Campeonato Iberoamericano de Go;2007-10-12;24;Luis Cajiao;CR;4;;26;171;13- 47+ 40+ 14- 36+ 16- 41+;2d
+IX Campeonato Iberoamericano de Go;2007-10-12;25;Oswaldo Moreano;EC;4;;25;182;9- 45+ 57+ 15- 41+ 26+ 6-;2d
+IX Campeonato Iberoamericano de Go;2007-10-12;26;Mateo Song;EC;4;;25;177;59+ 6- 46+ 34+ 3- 25- 36+;1d
+IX Campeonato Iberoamericano de Go;2007-10-12;27;Rafael Song;EC;4;;24;174;58+ 4- 31+ 20- 32- 43+ 37+;1d
+IX Campeonato Iberoamericano de Go;2007-10-12;28;Julián Sherr;DE;4;;24;170;62+ 54+ 2- 17- 40+ 13- 35+;3d
+IX Campeonato Iberoamericano de Go;2007-10-12;29;Sergio Quevedo;EC;4;;23;172;51+ 13- 23- 50+ 22- 40+ 32+;1k
+IX Campeonato Iberoamericano de Go;2007-10-12;30;Yoshinori Yoshiie;EC;4;;23;170;8- 51+ 34- 43+ 19- 42+ 38+;1d
+IX Campeonato Iberoamericano de Go;2007-10-12;31;Sung Hee Lee;EC;4;;22;172;49+ 11- 27- 57+ 18- 44+ 33+;1d
+IX Campeonato Iberoamericano de Go;2007-10-12;32;Diego Albuja;EC;3;;28;172;47+ 2- 19- 51+ 27+ 14- 29-;1d
+IX Campeonato Iberoamericano de Go;2007-10-12;33;Juan Carlos Pachón;CO;3;;26;169;56+ 14- 38+ 9- 37+ 19- 31-;2d
+IX Campeonato Iberoamericano de Go;2007-10-12;34;Ignacio Facello;UY;3;;26;165;43+ 10- 30+ 26- 38- 48+ 23-;1d
+IX Campeonato Iberoamericano de Go;2007-10-12;35;Diego Guerrero;VE;3;;25;172;1- 60+ 16- 49+ 42+ 21- 28-;4k
+IX Campeonato Iberoamericano de Go;2007-10-12;36;Héctor Paiz Castillo;GT;3;;24;166;53+ 7- 22- 46+ 24- 49+ 26-;1d
+IX Campeonato Iberoamericano de Go;2007-10-12;37;Andrés Aguilar;EC;3;;24;166;4- 56+ 41+ 21- 33- 52+ 27-;1k
+IX Campeonato Iberoamericano de Go;2007-10-12;38;Alexandre Andersen;BR;3;;23;172;11- 62+ 33- 39+ 34+ 17- 30-;1d
+IX Campeonato Iberoamericano de Go;2007-10-12;39;Fernando Montesinos;EC;3;;23;162;57- 50+ 1- 38- 47+ 46+ 20-;3k
+IX Campeonato Iberoamericano de Go;2007-10-12;40;José Luis Urbina;NI;3;;23;161;2- 59+ 24- 54+ 28- 29- 51+;4k
+IX Campeonato Iberoamericano de Go;2007-10-12;41;Juan Burgos;CO;3;;22;168;6- 49+ 37- 52+ 25- 50+ 24-;1d
+IX Campeonato Iberoamericano de Go;2007-10-12;42;Thomas Gaebler;FI;3;;22;156;12- 58+ 21- 47+ 35- 30- 56+;4k
+IX Campeonato Iberoamericano de Go;2007-10-12;43;Diego Vaca;EC;3;;21;160;34- 52+ 8- 30- 53+ 27- 58+;12k
+IX Campeonato Iberoamericano de Go;2007-10-12;44;Rodrigo Carpio-Cordero;EC;3;;21;159;10- 18- 58+ 61+ 23- 31- 55+;4k
+IX Campeonato Iberoamericano de Go;2007-10-12;45;Israel Rodríguez;MX;3;;20;160;14- 25- 51- 59+ 57+ 12- 52+;4k
+IX Campeonato Iberoamericano de Go;2007-10-12;46;Andrés Martín Castro;EC;3;;19;153;60+ 9- 26- 36- 62+ 39- 53+;3k
+IX Campeonato Iberoamericano de Go;2007-10-12;47;Sebastián Almeida;EC;3;;18;155;32- 24- 55+ 42- 39- 59+ 49+;4k
+IX Campeonato Iberoamericano de Go;2007-10-12;48;Marco Hernández;MX;3;;17;159;16- 23- 49- 58+ 61+ 34- 50+;7k
+IX Campeonato Iberoamericano de Go;2007-10-12;49;Daniel Gutiérrez;VE;2;;21;148;31- 41- 48+ 35- 51+ 36- 47-;5k
+IX Campeonato Iberoamericano de Go;2007-10-12;50;León Aguilar;AR;2;;21;147;15- 39- 56+ 29- 54+ 41- 48-;12k
+IX Campeonato Iberoamericano de Go;2007-10-12;51;Ricardo Lee;EC;2;;20;155;29- 30- 45+ 32- 49- 61+ 40-;5k
+IX Campeonato Iberoamericano de Go;2007-10-12;52;Esteban Pólit;EC;2;;19;153;7- 43- 59+ 41- 60+ 37- 45-;3k
+IX Campeonato Iberoamericano de Go;2007-10-12;53;Luis García;MX;2;;18;140;36- 61- 20- 56+ 43- 54+ 46-;10k
+IX Campeonato Iberoamericano de Go;2007-10-12;54;Victoria Laura Peña;VE;2;;17;153;61+ 28- 18- 40- 50- 53- 57+;8k
+IX Campeonato Iberoamericano de Go;2007-10-12;55;Carlos Vegas;PA;2;;17;144;19- 21- 47- 62- 58+ 60+ 44-;5k
+IX Campeonato Iberoamericano de Go;2007-10-12;56;Jorge Arroba;EC;2;;15;151;33- 37- 50- 53- 59+ 57+ 42-;7k
+IX Campeonato Iberoamericano de Go;2007-10-12;57;Fernando Bernal;EC;1;;22;148;39+ 22- 25- 31- 45- 56- 54-;8k
+IX Campeonato Iberoamericano de Go;2007-10-12;58;Ana Abad;EC;1;;19;137;27- 42- 44- 48- 55- 62+ 43-;12k
+IX Campeonato Iberoamericano de Go;2007-10-12;59;Rafael Purroy;VE;1;;18;137;26- 40- 52- 45- 56- 47- 60+;15k
+IX Campeonato Iberoamericano de Go;2007-10-12;60;Mateo Espinoza;EC;1;;17;141;46- 35- 62+ 13- 52- 55- 59-;20k
+IX Campeonato Iberoamericano de Go;2007-10-12;61;Enrique Bo;EC;1;;17;137;54- 53+ 17- 44- 48- 51- 62-!;1k
+IX Campeonato Iberoamericano de Go;2007-10-12;62;Bolívar Moreano;EC;1;;15;136;28- 38- 60- 55+ 46- 58- 61-!;7k
+X Campeonato Iberoamericano de Go;2008-09-19;1;Diego Ruiz;AR;6;;37;205;22+ 16+ 4+ 5+ 2+ 6+ 3-;5d
+X Campeonato Iberoamericano de Go;2008-09-19;2;Fernando Aguilar;AR;6;;31;202;29+ 18+ 32+ 3+ 1- 15+ 6+;7d
+X Campeonato Iberoamericano de Go;2008-09-19;3;Hisao Uyama;BR;6;;31;197;12+ 11+ 25+ 2- 33+ 19+ 1+;7d
+X Campeonato Iberoamericano de Go;2008-09-19;4;Andrés Comito;AR;6;;30;208;13+ 24+ 1- 15+ 17+ 8+ 12+;3d
+X Campeonato Iberoamericano de Go;2008-09-19;5;Mitsuyuki Shintaku;BR;6;;29;207;23+ 19+ 14+ 1- 13+ 24+ 7+;5d
+X Campeonato Iberoamericano de Go;2008-09-19;6;Yukio Hiramatsu;BR;5;;35;204;27+ 10+ 9+ 7+ 11+ 1- 2-;6d
+X Campeonato Iberoamericano de Go;2008-09-19;7;Santiago Tabares;AR;5;;30;196;31+ 26+ 8+ 6- 25+ 10+ 5-;3d
+X Campeonato Iberoamericano de Go;2008-09-19;8;Toshio Yonagi;JP;5;;30;182;34+ 33+ 7- 18+ 9+ 4- 14+;4d
+X Campeonato Iberoamericano de Go;2008-09-19;9;Rim Byeong Doo;AR;5;;29;185;28+ 20+ 6- 21+ 8- 22+ 16+;3d
+X Campeonato Iberoamericano de Go;2008-09-19;10;Diego Guerrero;VE;5;;27;187;35+ 6- 29+ 16+ 12+ 7- 26+;1d
+X Campeonato Iberoamericano de Go;2008-09-19;11;Omar Pacheco;VE;5;;25;190;44+ 3- 37+ 23+ 6- 17+ 13+;2d
+X Campeonato Iberoamericano de Go;2008-09-19;12;Héctor Rebagliatti;AR;4;;30;179;3- 36+ 19+ 27+ 10- 30+ 4-;3k
+X Campeonato Iberoamericano de Go;2008-09-19;13;Jaime Guiamet;AR;4;;29;181;4- 40+ 31+ 14+ 5- 23+ 11-;2k
+X Campeonato Iberoamericano de Go;2008-09-19;14;Setsuhiro Oka;BR;4;;28;189;37+ 15+ 5- 13- 20+ 25+ 8-;5d
+X Campeonato Iberoamericano de Go;2008-09-19;15;Alberto Romero Lamas;AR;4;;28;175;42+ 14- 28+ 4- 21+ 2- 29+;1d
+X Campeonato Iberoamericano de Go;2008-09-19;16;Matías Capeletto;AR;4;;26;180;40+ 1- 39+ 10- 28+ 27+ 9-;1d
+X Campeonato Iberoamericano de Go;2008-09-19;17;Carlos Asato;AR;4;;26;175;18- 32+ 38+ 26+ 4- 11- 28+;4d
+X Campeonato Iberoamericano de Go;2008-09-19;18;Carlos Almirón;AR;4;;26;168;17+ 2- 43+ 8- 19- 41+ 27+;1d
+X Campeonato Iberoamericano de Go;2008-09-19;19;Rosario Papeschi;AR;4;;26;161;0+ 5- 12- 30+ 18+ 3- 31+;1d
+X Campeonato Iberoamericano de Go;2008-09-19;20;Roberto Ben;AR;4;;24;175;30+ 9- 23- 34+ 14- 33+ 25+;3k
+X Campeonato Iberoamericano de Go;2008-09-19;21;Yoshinori Yoshiie;EC;4;;23;186;25- 30+ 24+ 9- 15- 38+ 23+;1d
+X Campeonato Iberoamericano de Go;2008-09-19;22;Ignacio Facello;UY;4;;23;162;1- 0+ 27- 36+ 26+ 9- 24+;1d
+X Campeonato Iberoamericano de Go;2008-09-19;23;Jorge Santkovsky;AR;3;;29;169;5- 35+ 20+ 11- 31+ 13- 21-;1d
+X Campeonato Iberoamericano de Go;2008-09-19;24;Ángel Gutiérrez;VE;3;;28;160;41+ 4- 21- 35+ 32+ 5- 22-;3k
+X Campeonato Iberoamericano de Go;2008-09-19;25;Santiago Vega;AR;3;;27;172;21+ 39+ 3- 41+ 7- 14- 20-;2d
+X Campeonato Iberoamericano de Go;2008-09-19;26;Sebastián Arnaiz;AR;3;;26;166;38+ 7- 33+ 17- 22- 36+ 10-;3k
+X Campeonato Iberoamericano de Go;2008-09-19;27;Alejandro Jarovisky;UY;3;;25;176;6- 44+ 22+ 12- 34+ 16- 18-;4k
+X Campeonato Iberoamericano de Go;2008-09-19;28;Joaquín Alejandro Pérez Fuentes;AR;3;;24;170;9- 41+ 15- 29+ 16- 37+ 17-;5k
+X Campeonato Iberoamericano de Go;2008-09-19;29;Amanda Navas;VE;3;;23;165;2- 45+ 10- 28- 42+ 32+ 15-;6k
+X Campeonato Iberoamericano de Go;2008-09-19;30;Adriana Damiani;AR;3;;23;154;20- 21- 42+ 19- 35+ 12- 40+;6k
+X Campeonato Iberoamericano de Go;2008-09-19;31;Daniel Gutiérrez;VE;3;;22;172;7- 42+ 13- 37+ 23- 39+ 19-;1k
+X Campeonato Iberoamericano de Go;2008-09-19;32;Pedro Pineda;VE;3;;22;160;43+ 17- 2- 38+ 24- 29- 41+;6k
+X Campeonato Iberoamericano de Go;2008-09-19;33;Facundo Corvalán;AR;3;;21;166;45+ 8- 26- 39+ 3- 20- 44+;1k
+X Campeonato Iberoamericano de Go;2008-09-19;34;Andrés Lambruschini;AR;3;;18;154;8- 38- 45+ 20- 27- 43+ 37+;4k
+X Campeonato Iberoamericano de Go;2008-09-19;35;Juan Lambruschini;AR;3;;17;162;10- 23- 44+ 24- 30- 45+ 39+;6k
+X Campeonato Iberoamericano de Go;2008-09-19;36;Tomás Rosario;VE;3;;17;139;39- 12- 40+ 22- 0+ 26- 38+;8k
+X Campeonato Iberoamericano de Go;2008-09-19;37;Carlos Morel Gómez La Roque;VE;2;;22;149;14- 43+ 11- 31- 40+ 28- 34-;6k
+X Campeonato Iberoamericano de Go;2008-09-19;38;Denis Valera;AR;2;;22;146;26- 34+ 17- 32- 43+ 21- 36-;8k
+X Campeonato Iberoamericano de Go;2008-09-19;39;Carlos Grimoldi;AR;2;;20;148;36+ 25- 16- 33- 44+ 31- 35-;6k
+X Campeonato Iberoamericano de Go;2008-09-19;40;Carlos Feinstein;AR;2;;18;133;16- 13- 36- 42+ 37- 0+ 30-;7k
+X Campeonato Iberoamericano de Go;2008-09-19;41;Alejo Aispuro;AR;2;;16;144;24- 28- 0+ 25- 45+ 18- 32-;11k
+X Campeonato Iberoamericano de Go;2008-09-19;42;León Aguilar;AR;2;;16;132;15- 31- 30- 40- 29- 44+ 0+;7k
+X Campeonato Iberoamericano de Go;2008-09-19;43;Francisco Alí Brouchoud;AR;2;;14;127;32- 37- 18- 0+ 38- 34- 45+;15k
+X Campeonato Iberoamericano de Go;2008-09-19;44;José María Onega Murray;AR;1;;18;141;11- 27- 35- 45+ 39- 42- 33-;9k
+X Campeonato Iberoamericano de Go;2008-09-19;45;Rafael Purroy;VE;0;;17;127;33- 29- 34- 44- 41- 35- 43-;15k
+XI Campeonato Iberoamericano de Go;2009-10-08;1;Hisao Uyama;BR;6;;22;127;16+ 15+ 14+ 5+ 2+ 7+;6d
+XI Campeonato Iberoamericano de Go;2009-10-08;2;N. Akira;JP;5;;25;124;20+ 18+ 3+ 4+ 1- 8+;4d
+XI Campeonato Iberoamericano de Go;2009-10-08;3;K. Shizuo;JP;5;;22;128;17+ 19+ 2- 6+ 12+ 4+;6d
+XI Campeonato Iberoamericano de Go;2009-10-08;4;Mitsuyuki Shintaku;BR;4;;25;126;11+ 7+ 9+ 2- 13+ 3-;6d
+XI Campeonato Iberoamericano de Go;2009-10-08;5;T. Kazuhiko;JP;4;;23;122;8+ 13+ 12+ 1- 7- 18+;4d
+XI Campeonato Iberoamericano de Go;2009-10-08;6;Yukio Hiramatsu;BR;4;;22;111;10+ 9- 21+ 3- 20+ 14+;6d
+XI Campeonato Iberoamericano de Go;2009-10-08;7;J. Martínez;ES;4;;21;122;31+ 4- 17+ 11+ 5+ 1-;2d
+XI Campeonato Iberoamericano de Go;2009-10-08;8;Luis Cajiao;CR;4;;21;122;5- 25+ 18+ 16+ 9+ 2-;2d
+XI Campeonato Iberoamericano de Go;2009-10-08;9;A. Mori;JP;4;;21;121;25+ 6+ 4- 10+ 8- 15+;2d
+XI Campeonato Iberoamericano de Go;2009-10-08;10;P. Verosil;PH;4;;18;114;6- 26+ 23+ 9- 16+ 13+;1k
+XI Campeonato Iberoamericano de Go;2009-10-08;11;John Harriman;US;4;;17;115;4- 27+ 24+ 7- 23+ 12+;2d
+XI Campeonato Iberoamericano de Go;2009-10-08;12;S. Hosono;JP;3;;20;112;27+ 24+ 5- 15+ 3- 11-;4d
+XI Campeonato Iberoamericano de Go;2009-10-08;13;Rafael Song;EC;3;;20;111;21+ 5- 29+ 14+ 4- 10-;1k
+XI Campeonato Iberoamericano de Go;2009-10-08;14;O. Susumu;JP;3;;20;107;28+ 23+ 1- 13- 22+ 6-;3d
+XI Campeonato Iberoamericano de Go;2009-10-08;15;N. Tadashi;JP;3;;19;113;32+ 1- 19+ 12- 17+ 9-;1d
+XI Campeonato Iberoamericano de Go;2009-10-08;16;Yoshinori Yoshiie;EC;3;;19;105;1- 32+ 20+ 8- 10- 26+;1d
+XI Campeonato Iberoamericano de Go;2009-10-08;17;Paul Bensen;US;3;;19;104;3- 22+ 7- 19+ 15- 30+;3k
+XI Campeonato Iberoamericano de Go;2009-10-08;18;Israel Rodríguez;MX;3;;18;112;30+ 2- 8- 27+ 24+ 5-;4k
+XI Campeonato Iberoamericano de Go;2009-10-08;19;Mario Aguero;CR;3;;17;97;26+ 3- 15- 17- 28+ 29+;1k
+XI Campeonato Iberoamericano de Go;2009-10-08;20;Barak Neeman;CR;3;;16;112;2- 31+ 16- 28+ 6- 24+;3k
+XI Campeonato Iberoamericano de Go;2009-10-08;21;Daniel Antonio Vargas Campos;CR;3;;14;101;13- 28+ 6- 22- 31+ 23+;8k
+XI Campeonato Iberoamericano de Go;2009-10-08;22;A. Cajiao;CR;3;;13;103;24- 17- 31+ 21+ 14- 25+;9k
+XI Campeonato Iberoamericano de Go;2009-10-08;23;E. Boza;CR;2;;18;96;29+ 14- 10- 25+ 11- 21-;5k
+XI Campeonato Iberoamericano de Go;2009-10-08;24;Y. Sozaburo;JP;2;;18;95;22+ 12- 11- 29+ 18- 20-;1k
+XI Campeonato Iberoamericano de Go;2009-10-08;25;Edgardo Cáceres;GT;2;;16;99;9- 8- 26+ 23- 30+ 22-;7k
+XI Campeonato Iberoamericano de Go;2009-10-08;26;Luis García;MX;2;;14;97;19- 10- 25- 32+ 27+ 16-;8k
+XI Campeonato Iberoamericano de Go;2009-10-08;27;Tania Kadakia;US;2;;13;95;12- 11- 30+ 18- 26- 32+;5k
+XI Campeonato Iberoamericano de Go;2009-10-08;28;D. Quesada;CR;2;;12;97;14- 21- 32+ 20- 19- 31+;3k
+XI Campeonato Iberoamericano de Go;2009-10-08;29;R. Acuña;CR;2;;11;99;23- 30+ 13- 24- 32+ 19-;3k
+XI Campeonato Iberoamericano de Go;2009-10-08;30;J. Vargas;CR;1;;12;93;18- 29- 27- 31+ 25- 17-;10k
+XI Campeonato Iberoamericano de Go;2009-10-08;31;Ana D. Cáceres;GT;0;;16;88;7- 20- 22- 30- 21- 28-;10k
+XI Campeonato Iberoamericano de Go;2009-10-08;32;J. Wong;CR;0;;14;88;15- 16- 28- 26- 29- 27-;7k
+XIII Campeonato Iberoamericano de Go;2011-10-08;1;Vladimiro González;MX;6;;22;128;;5d
+XIII Campeonato Iberoamericano de Go;2011-10-08;2;Abraham Florencia;MX;5;;26;124;;3d
+XIII Campeonato Iberoamericano de Go;2011-10-08;3;Emil García;MX;5;;22;125;;5d
+XIII Campeonato Iberoamericano de Go;2011-10-08;4;Diego Rodríguez;CO;5;;21;123;;4d
+XIII Campeonato Iberoamericano de Go;2011-10-08;5;Ricardo Quintero Zazueta;MX;5;;20;126;;5d
+XIII Campeonato Iberoamericano de Go;2011-10-08;6;Guillermo D'Olivo;MX;5;;20;123;;1k
+XIII Campeonato Iberoamericano de Go;2011-10-08;7;Sebastián Ríos De Icaza;MX;4;;25;116;;3k
+XIII Campeonato Iberoamericano de Go;2011-10-08;8;Ignacio Facello;UY;4;;23;119;;1d
+XIII Campeonato Iberoamericano de Go;2011-10-08;9;Pablo Andrés Espinel;CO;4;;22;118;;4d
+XIII Campeonato Iberoamericano de Go;2011-10-08;10;Bayan Towfiq;US;4;;22;112;;1d
+XIII Campeonato Iberoamericano de Go;2011-10-08;11;Mario Alberto Mercado Sánchez;MX;4;;21;119;;1k
+XIII Campeonato Iberoamericano de Go;2011-10-08;12;John Harriman;US;4;;20;119;;2d
+XIII Campeonato Iberoamericano de Go;2011-10-08;13;Carlos Acuña;CO;4;;20;117;;3d
+XIII Campeonato Iberoamericano de Go;2011-10-08;14;Juan Burgos;CO;4;;20;114;;3d
+XIII Campeonato Iberoamericano de Go;2011-10-08;15;Daniel Ritter;MX;4;;20;113;;1d
+XIII Campeonato Iberoamericano de Go;2011-10-08;16;Luis Turcio;MX;4;;20;113;;1k
+XIII Campeonato Iberoamericano de Go;2011-10-08;17;César López;MX;4;;20;112;;3k
+XIII Campeonato Iberoamericano de Go;2011-10-08;18;Santiago Espinosa;CO;4;;20;109;;
+XIII Campeonato Iberoamericano de Go;2011-10-08;19;Christian Delgado;CO;3;;22;109;;
+XIII Campeonato Iberoamericano de Go;2011-10-08;20;Osamu Murai;BR;3;;21;108;;1d
+XIII Campeonato Iberoamericano de Go;2011-10-08;21;Julio Martínez;ES;3;;20;107;;1d
+XIII Campeonato Iberoamericano de Go;2011-10-08;22;Gwenaelle Lefeuvre;FR;3;;20;104;;
+XIII Campeonato Iberoamericano de Go;2011-10-08;23;Alberto Solís;MX;3;;19;111;;
+XIII Campeonato Iberoamericano de Go;2011-10-08;24;Ester Monroy;MX;3;;19;111;;1k
+XIII Campeonato Iberoamericano de Go;2011-10-08;25;Yoshinori Yoshiie;EC;3;;19;110;;1d
+XIII Campeonato Iberoamericano de Go;2011-10-08;26;Niels Berne;NL;3;;18;110;;8k
+XIII Campeonato Iberoamericano de Go;2011-10-08;27;Claudio Mera;CO;3;;18;109;;5k
+XIII Campeonato Iberoamericano de Go;2011-10-08;28;Tania Kadakia;US;3;;18;103;;5k
+XIII Campeonato Iberoamericano de Go;2011-10-08;29;Marcos Turcio;MX;3;;18;100;;3k
+XIII Campeonato Iberoamericano de Go;2011-10-08;30;Alejandro Curiel;MX;3;;17;109;;1d
+XIII Campeonato Iberoamericano de Go;2011-10-08;31;Nirmal Khalsa;MX;3;;17;104;;4k
+XIII Campeonato Iberoamericano de Go;2011-10-08;32;Lilian Zavala;MX;3;;15;108;;9k
+XIII Campeonato Iberoamericano de Go;2011-10-08;33;Pablo A. Tapia Silva;MX;3;;14;96;;7k
+XIII Campeonato Iberoamericano de Go;2011-10-08;34;Paul Segura;MX;3;;12;92;;
+XIII Campeonato Iberoamericano de Go;2011-10-08;35;Marco Hernández;MX;2;;17;110;;3k
+XIII Campeonato Iberoamericano de Go;2011-10-08;36;Daniel Gómez de León;MX;2;;17;102;;4k
+XIII Campeonato Iberoamericano de Go;2011-10-08;37;Ricardo Bello;MX;2;;16;103;;10k
+XIII Campeonato Iberoamericano de Go;2011-10-08;38;Martín Podetti;AR;2;;16;101;;
+XIII Campeonato Iberoamericano de Go;2011-10-08;39;Roxana Gallo;MX;2;;16;100;;10k
+XIII Campeonato Iberoamericano de Go;2011-10-08;40;Mieko Murai;BR;2;;16;100;;10k
+XIII Campeonato Iberoamericano de Go;2011-10-08;41;Thalestris Solano;MX;2;;15;101;;14k
+XIII Campeonato Iberoamericano de Go;2011-10-08;42;Dante Hernández;MX;2;;14;103;;14k
+XIII Campeonato Iberoamericano de Go;2011-10-08;43;Julio Olivas;MX;2;;13;97;;
+XIII Campeonato Iberoamericano de Go;2011-10-08;44;Adam George;MX;2;;12;90;;15k
+XIII Campeonato Iberoamericano de Go;2011-10-08;45;Vicente Cortez;MX;1;;16;83;;14k
+XIII Campeonato Iberoamericano de Go;2011-10-08;46;Omar Zavala Romero;MX;1;;14;94;;15k
+XIII Campeonato Iberoamericano de Go;2011-10-08;47;Patricio Martínez;MX;1;;13;95;;10k
+XIII Campeonato Iberoamericano de Go;2011-10-08;48;Guillermo Castant;MX;1;;13;91;;15k
+XIII Campeonato Iberoamericano de Go;2011-10-08;49;Fernando Álvarez;MX;1;;12;91;;14k
+XIII Campeonato Iberoamericano de Go;2011-10-08;50;David Quezada;MX;0;;11;90;;20k
+XIII Campeonato Iberoamericano de Go;2011-10-08;51;Rodrigo Torres;MX;0;;6;48;;
+XIII Campeonato Iberoamericano de Go;2011-10-08;52;Jorge Martínez;MX;0;;4;52;;
+XIV Campeonato Iberoamericano de Go;2012-10-12;1;Hisao Uyama;BR;7;;33;213;22+ 8+ 14+ 2+ 6+ 4+ 3+;6d
+XIV Campeonato Iberoamericano de Go;2012-10-12;2;Vicente Hu;CO;6;;31;202;25+ 24+ 4+ 1- 12+ 10+ 9+;6d
+XIV Campeonato Iberoamericano de Go;2012-10-12;3;Yukio Hiramatsu;BR;5;;34;201;19+ 11+ 7- 18+ 8+ 5+ 1-;6d
+XIV Campeonato Iberoamericano de Go;2012-10-12;4;Jaime Ramírez;CO;5;;33;198;23+ 18+ 2- 11+ 7+ 1- 16+;4d
+XIV Campeonato Iberoamericano de Go;2012-10-12;5;Francisco Castelblanco;CO;5;;31;202;15+ 12+ 9+ 6- 13+ 3- 11+;5d
+XIV Campeonato Iberoamericano de Go;2012-10-12;6;Carlos González Zelaya;MX;5;;31;196;31+ 20+ 10+ 5+ 1- 9- 15+;5d
+XIV Campeonato Iberoamericano de Go;2012-10-12;7;Juan Burgos;CO;5;;31;195;21+ 16+ 3+ 9- 4- 20+ 13+;4d
+XIV Campeonato Iberoamericano de Go;2012-10-12;8;Fernando Manrique;CO;5;;29;194;33+ 1- 23+ 20+ 3- 17+ 10+;3d
+XIV Campeonato Iberoamericano de Go;2012-10-12;9;Santiago Espinosa;CO;5;;29;186;27+ 36+ 5- 7+ 25+ 6+ 2-;3d
+XIV Campeonato Iberoamericano de Go;2012-10-12;10;Diego Rodríguez;CO;4;;31;192;26+ 13+ 6- 16+ 14+ 2- 8-;4d
+XIV Campeonato Iberoamericano de Go;2012-10-12;11;Pablo Andrés Espinel;CO;4;;28;187;17+ 3- 34+ 4- 30+ 12+ 5-;3d
+XIV Campeonato Iberoamericano de Go;2012-10-12;12;Oscar Alvaro Fajardo;CO;4;;28;177;28+ 5- 26+ 21+ 2- 11- 27+;2d
+XIV Campeonato Iberoamericano de Go;2012-10-12;13;Juan Samper;CO;4;;27;190;32+ 10- 24+ 15+ 5- 18+ 7-;2d
+XIV Campeonato Iberoamericano de Go;2012-10-12;14;Carlos Acuña;CO;4;;26;179;34+ 29+ 1- 22+ 10- 16- 26+;3d
+XIV Campeonato Iberoamericano de Go;2012-10-12;15;Felipe Moreno Rengifo;CO;4;;25;186;5- 32+ 33+ 13- 19+ 22+ 6-;2k
+XIV Campeonato Iberoamericano de Go;2012-10-12;16;Eric Pacheco;VE;4;;25;181;37+ 7- 36+ 10- 23+ 14+ 4-;2d
+XIV Campeonato Iberoamericano de Go;2012-10-12;17;Carlos Albeiro Díaz;CO;4;;25;180;11- 19+ 22- 32+ 21+ 8- 24+;5k
+XIV Campeonato Iberoamericano de Go;2012-10-12;18;Juan Ramírez;CO;4;;25;178;38+ 4- 27+ 3- 26+ 13- 25+;2d
+XIV Campeonato Iberoamericano de Go;2012-10-12;19;Leonardo Bravo;CO;4;;24;172;3- 17- 35+ 24+ 15- 29+ 23+;1k
+XIV Campeonato Iberoamericano de Go;2012-10-12;20;Julio Melchert;VE;4;;24;171;35+ 6- 29+ 8- 31+ 7- 34+;2d
+XIV Campeonato Iberoamericano de Go;2012-10-12;21;Luis G. Quevedo;CO;4;;23;174;7- 35+ 28+ 12- 17- 32+ 22+;2k
+XIV Campeonato Iberoamericano de Go;2012-10-12;22;Lucas Tobón;CO;3;;29;170;1- 30+ 17+ 14- 27+ 15- 21-;1k
+XIV Campeonato Iberoamericano de Go;2012-10-12;23;Oswaldo de la Fuente;CL;3;;25;166;4- 38+ 8- 36+ 16- 28+ 19-;2k
+XIV Campeonato Iberoamericano de Go;2012-10-12;24;Philip Huang;TW;3;;25;160;30+ 2- 13- 19- 37+ 34+ 17-;3d
+XIV Campeonato Iberoamericano de Go;2012-10-12;25;Christian Delgado;CO;3;;23;164;2- 33- 37+ 38+ 9- 31+ 18-;2k
+XIV Campeonato Iberoamericano de Go;2012-10-12;26;Fabio Moreno;CO;3;;23;163;10- 37+ 12- 34+ 18- 30+ 14-;3k
+XIV Campeonato Iberoamericano de Go;2012-10-12;27;Marco Hernández;MX;3;;21;165;9- 40+ 18- 28+ 22- 35+ 12-;5k
+XIV Campeonato Iberoamericano de Go;2012-10-12;28;Óscar Alexander Ospina;CO;3;;20;161;12- 31+ 21- 27- 35+ 23- 33+;6k
+XIV Campeonato Iberoamericano de Go;2012-10-12;29;Yoshinori Yoshiie;EC;3;;19;150;39+ 14- 20- 31- 36+ 19- 32+;1d
+XIV Campeonato Iberoamericano de Go;2012-10-12;30;Richard Mullens;GB;3;;17;165;24- 22- 40+ 33+ 11- 26- 31+;5k
+XIV Campeonato Iberoamericano de Go;2012-10-12;31;Andrés París;CO;2;;23;151;6- 28- 38+ 29+ 20- 25- 30-;2k
+XIV Campeonato Iberoamericano de Go;2012-10-12;32;Luis García Valenzuela;MX;2;;22;154;13- 15- 39+ 17- 33+ 21- 29-;6k
+XIV Campeonato Iberoamericano de Go;2012-10-12;33;Loli Puerta;VE;2;;22;153;8- 25+ 15- 30- 32- 37+ 28-;5k
+XIV Campeonato Iberoamericano de Go;2012-10-12;34;Alexander Arboleda;CO;2;;19;154;14- 39+ 11- 26- 40+ 24- 20-;4k
+XIV Campeonato Iberoamericano de Go;2012-10-12;35;Ramón Núñez;VE;2;;19;140;20- 21- 19- 39+ 28- 27- 40+;7k
+XIV Campeonato Iberoamericano de Go;2012-10-12;36;Andrés Uribe (Colombia);CO;2;;18;143;40+ 9- 16- 23- 29- 38- 39+;4k
+XIV Campeonato Iberoamericano de Go;2012-10-12;37;Gabriel Mondragón;CO;2;;17;150;16- 26- 25- 40+ 24- 33- 38+;10k
+XIV Campeonato Iberoamericano de Go;2012-10-12;38;Óscar Urrego;CO;2;;17;144;18- 23- 31- 25- 39+ 36+ 37-;10k
+XIV Campeonato Iberoamericano de Go;2012-10-12;39;Raúl Quintero;CO;1;;13;129;29- 34- 32- 35- 38- 40+ 36-;20k
+XIV Campeonato Iberoamericano de Go;2012-10-12;40;Daniel Esteban Delgado;CO;0;;15;124;36- 27- 30- 37- 34- 39- 35-;18k
+XV Campeonato Iberoamericano de Go;2013-10-11;1;Feng Wang;BR;7;;;;;7d
+XV Campeonato Iberoamericano de Go;2013-10-11;2;Hisao Uyama;BR;6;;;;;7d
+XV Campeonato Iberoamericano de Go;2013-10-11;3;Jorge Sasaki;BR;5;;;;;4d
+XV Campeonato Iberoamericano de Go;2013-10-11;4;Yoshihisa Murao;BR;5;;;;;4d
+XV Campeonato Iberoamericano de Go;2013-10-11;5;Mitsuyuki Shintaku;BR;5;;;;;3d
+XV Campeonato Iberoamericano de Go;2013-10-11;6;Nicolas Schroter;CL;5;;;;;1d
+XV Campeonato Iberoamericano de Go;2013-10-11;7;Ronaldo Yasuki Matayoshi;BR;5;;;;;3d
+XV Campeonato Iberoamericano de Go;2013-10-11;8;Diego Rodríguez;CO;5;;;;;5d
+XV Campeonato Iberoamericano de Go;2013-10-11;9;Thiago Sinji Shimada Ramos;BR;5;;;;;3d
+XV Campeonato Iberoamericano de Go;2013-10-11;10;Paulo Song;BR;5;;;;;3d
+XV Campeonato Iberoamericano de Go;2013-10-11;11;Francisco Castelblanco;CO;4;;;;;5d
+XV Campeonato Iberoamericano de Go;2013-10-11;12;Bruno Borchartt;BR;4;;;;;3d
+XV Campeonato Iberoamericano de Go;2013-10-11;13;Gozo Oba;BR;4;;;;;1d
+XV Campeonato Iberoamericano de Go;2013-10-11;14;Yukio Hiramatsu;BR;4;;;;;3d
+XV Campeonato Iberoamericano de Go;2013-10-11;15;Tsutomu Fujita;BR;4;;;;;2d
+XV Campeonato Iberoamericano de Go;2013-10-11;16;Itsuo Fujita;BR;4;;;;;2d
+XV Campeonato Iberoamericano de Go;2013-10-11;17;Setsuo Oka;BR;4;;;;;1d
+XV Campeonato Iberoamericano de Go;2013-10-11;18;Daniel Ishikawa;BR;4;;;;;1k
+XV Campeonato Iberoamericano de Go;2013-10-11;19;Juan David Ramírez Jiménez;CO;4;;;;;3d
+XV Campeonato Iberoamericano de Go;2013-10-11;20;Itoshi Izawa;BR;4;;;;;3d
+XV Campeonato Iberoamericano de Go;2013-10-11;21;Gerd Fonrobert;BR;4;;;;;1d
+XV Campeonato Iberoamericano de Go;2013-10-11;22;Juan Carlos Carrillo;CL;4;;;;;3k
+XV Campeonato Iberoamericano de Go;2013-10-11;23;Osvaldo Moreno;CL;3;;;;;2k
+XV Campeonato Iberoamericano de Go;2013-10-11;24;Massayassu Kihara;BR;3;;;;;1k
+XV Campeonato Iberoamericano de Go;2013-10-11;25;Ari Montesinos;EC;3;;;;;3k
+XV Campeonato Iberoamericano de Go;2013-10-11;26;Shuhei Okano;BR;3;;;;;1d
+XV Campeonato Iberoamericano de Go;2013-10-11;27;Yoshinori Yoshiie;EC;3;;;;;1k
+XV Campeonato Iberoamericano de Go;2013-10-11;28;Abner Turkieltaub;CL;3;;;;;3k
+XV Campeonato Iberoamericano de Go;2013-10-11;29;Leonardo Sameshima Taba;BR;3;;;;;3k
+XV Campeonato Iberoamericano de Go;2013-10-11;30;Felipe Herman van Riemsdijk;BR;3;;;;;1d
+XV Campeonato Iberoamericano de Go;2013-10-11;31;Luiz Eduardo Torres Sato;BR;3;;;;;5k
+XV Campeonato Iberoamericano de Go;2013-10-11;32;Loli Puerta;VE;3;;;;;3k
+XV Campeonato Iberoamericano de Go;2013-10-11;33;Yoshito Yoshitake;BR;3;;;;;3k
+XV Campeonato Iberoamericano de Go;2013-10-11;34;Alfredo Jaramillo;CL;3;;;;;5k
+XV Campeonato Iberoamericano de Go;2013-10-11;35;Jun Yoon;BR;3;;;;;3d
+XV Campeonato Iberoamericano de Go;2013-10-11;36;Takashi Komiyama;BR;2;;;;;1k
+XV Campeonato Iberoamericano de Go;2013-10-11;37;Rolg Hsieh;BR;2;;;;;3k
+XV Campeonato Iberoamericano de Go;2013-10-11;38;Artur Jorge Diegues Gomes;BR;2;;;;;1k
+XV Campeonato Iberoamericano de Go;2013-10-11;39;Francisco d'Albuquerque;AR;2;;;;;7k
+XV Campeonato Iberoamericano de Go;2013-10-11;40;Murilo Fernandes de Oliveira;BR;2;;;;;8k
+XV Campeonato Iberoamericano de Go;2013-10-11;41;Isao Yamashita;BR;2;;;;;4k
+XV Campeonato Iberoamericano de Go;2013-10-11;42;Diego Correa Tristán;CL;1;;;;;13k
+XV Campeonato Iberoamericano de Go;2013-10-11;43;Alberto Haruo Kitano;BR;1;;;;;4k
+XV Campeonato Iberoamericano de Go;2013-10-11;44;Guilherme Juliano Alves de Souza;BR;1;;;;;9k
+XV Campeonato Iberoamericano de Go;2013-10-11;45;Edivan José Gonçalves Jr.;BR;1;;;;;1k
+XVI Campeonato Iberoamericano de Go;2014-10-10;1;Fernando Aguilar;AR;7;;33;225;13+ 7+ 4+ 11+ 12+ 2+ 5+;6d
+XVI Campeonato Iberoamericano de Go;2014-10-10;2;Hisao Uyama;BR;6;;35;207;3+ 6+ 32+ 12+ 5+ 1- 7+;6d
+XVI Campeonato Iberoamericano de Go;2014-10-10;3;Luciano Salerno;AR;6;;28;198;2- 22+ 18+ 39+ 14+ 11+ 15+;1d
+XVI Campeonato Iberoamericano de Go;2014-10-10;4;Santiago Tabares;AR;5;;34;197;8+ 9+ 1- 17+ 16+ 5- 19+;3d
+XVI Campeonato Iberoamericano de Go;2014-10-10;5;Edisson Vásquez;EC;5;;31;209;25+ 10+ 39+ 29+ 2- 4+ 1-;1d
+XVI Campeonato Iberoamericano de Go;2014-10-10;6;Mitsuyuki Shintaku;BR;5;;31;199;28+ 2- 10+ 33+ 9+ 7- 13+;5d
+XVI Campeonato Iberoamericano de Go;2014-10-10;7;Yoshihisa Murao;BR;5;;31;197;17+ 1- 47+ 27+ 8+ 6+ 2-;6d
+XVI Campeonato Iberoamericano de Go;2014-10-10;8;Felipe Moreno Rengifo;CO;5;;29;195;4- 18+ 24+ 15+ 7- 26+ 14+;1d
+XVI Campeonato Iberoamericano de Go;2014-10-10;9;John Harriman;US;5;;28;191;27+ 4- 34+ 13+ 6- 17+ 20+;2d
+XVI Campeonato Iberoamericano de Go;2014-10-10;10;César Matsuda;PE;5;;27;194;23+ 5- 6- 32+ 25+ 28+ 11+;2d
+XVI Campeonato Iberoamericano de Go;2014-10-10;11;Juan Carlos Pachón;CO;4;;33;189;21+ 14+ 29+ 1- 20+ 3- 10-;3d
+XVI Campeonato Iberoamericano de Go;2014-10-10;12;Luis Muoh;EC;4;;31;200;16+ 26+ 15+ 2- 1- 13- 31+;6d
+XVI Campeonato Iberoamericano de Go;2014-10-10;13;Héctor Paiz Castillo;GT;4;;30;196;1- 30+ 19+ 9- 39+ 12+ 6-;1d
+XVI Campeonato Iberoamericano de Go;2014-10-10;14;Ki Sup Cho;EC;4;;29;185;37+ 11- 22+ 26+ 3- 16+ 8-;1k
+XVI Campeonato Iberoamericano de Go;2014-10-10;15;Brian Guillen;EC;4;;27;168;45+ 23+ 12- 8- 27+ 37+ 3-;1k
+XVI Campeonato Iberoamericano de Go;2014-10-10;16;Oswaldo Moreano;EC;4;;26;194;12- 24+ 25+ 30+ 4- 14- 28+;1d
+XVI Campeonato Iberoamericano de Go;2014-10-10;17;Omar Pacheco;VE;4;;26;176;7- 36+ 42+ 4- 31+ 9- 33+;1d
+XVI Campeonato Iberoamericano de Go;2014-10-10;18;Mateo Muñoz;EC;4;;25;169;44+ 8- 3- 34+ 26- 38+ 25+;2k
+XVI Campeonato Iberoamericano de Go;2014-10-10;19;Michael Cockburn;GB;4;;24;179;38+ 25- 13- 40+ 29+ 21+ 4-;1k
+XVI Campeonato Iberoamericano de Go;2014-10-10;20;Álvaro Tirado;VE;4;;24;171;26- 42+ 35+ 31+ 11- 24+ 9-;1d
+XVI Campeonato Iberoamericano de Go;2014-10-10;21;Yoshinori Yoshiie;EC;4;;23;166;11- 29- 38+ 36+ 35+ 19- 27+;1d
+XVI Campeonato Iberoamericano de Go;2014-10-10;22;John Castaño;EC;4;;23;166;41+ 3- 14- 25- 43+ 35+ 32+;6k
+XVI Campeonato Iberoamericano de Go;2014-10-10;23;Rafael Song;KR;4;;22;165;10- 15- 44+ 41+ 28- 36+ 26+;1d
+XVI Campeonato Iberoamericano de Go;2014-10-10;24;Devin Fraze;US;4;;22;156;47+ 16- 8- 43+ 30+ 20- 37+;3k
+XVI Campeonato Iberoamericano de Go;2014-10-10;25;Diego Albuja;EC;3;;29;179;5- 19+ 16- 22+ 10- 30+ 18-;1d
+XVI Campeonato Iberoamericano de Go;2014-10-10;26;Osamu Murai;BR;3;;27;180;20+ 12- 40+ 14- 18+ 8- 23-;3d
+XVI Campeonato Iberoamericano de Go;2014-10-10;27;Vinicio Sánchez;EC;3;;26;177;9- 31+ 36+ 7- 15- 39+ 21-;1d
+XVI Campeonato Iberoamericano de Go;2014-10-10;28;Andrés Aguilar;EC;3;;26;168;6- 35+ 30- 42+ 23+ 10- 16-;1d
+XVI Campeonato Iberoamericano de Go;2014-10-10;29;Fernando Montesinos;EC;3;;25;172;34+ 21+ 11- 5- 19- 33- 42+;4k
+XVI Campeonato Iberoamericano de Go;2014-10-10;30;Loli Puerta;VE;3;;23;175;32+ 13- 28+ 16- 24- 25- 40+;3k
+XVI Campeonato Iberoamericano de Go;2014-10-10;31;Rodrigo Carpio-Cordero;EC;3;;22;167;33+ 27- 46+ 20- 17- 34+ 12-;7k
+XVI Campeonato Iberoamericano de Go;2014-10-10;32;Esteban Pólit;EC;3;;22;162;30- 0+ 2- 10- 44+ 40+ 22-;6k
+XVI Campeonato Iberoamericano de Go;2014-10-10;33;Tania Kadakia;US;3;;22;161;31- 41+ 43+ 6- 37- 29+ 17-;5k
+XVI Campeonato Iberoamericano de Go;2014-10-10;34;José Aguilar;EC;3;;20;155;29- 44+ 9- 18- 42+ 31- 46+;9k
+XVI Campeonato Iberoamericano de Go;2014-10-10;35;Francisco d'Albuquerque;AR;3;;20;154;40+ 28- 20- 46+ 21- 22- 41+;3k
+XVI Campeonato Iberoamericano de Go;2014-10-10;36;Robert Gilman;US;3;;20;146;46+ 17- 27- 21- 45+ 23- 43+;5k
+XVI Campeonato Iberoamericano de Go;2014-10-10;37;Alberto Kohatsu;PE;3;;19;160;14- 39- 0+ 44+ 33+ 15- 24-;2d
+XVI Campeonato Iberoamericano de Go;2014-10-10;38;Joaquín Proaño;EC;3;;18;154;19- 40- 21- 0+ 41+ 18- 39+;6k
+XVI Campeonato Iberoamericano de Go;2014-10-10;39;Siddhartha Ávila;MX;2;;26;170;43+ 37+ 5- 3- 13- 27- 38-;3k
+XVI Campeonato Iberoamericano de Go;2014-10-10;40;Jorge Regalado;EC;2;;20;152;35- 38+ 26- 19- 46+ 32- 30-;6k
+XVI Campeonato Iberoamericano de Go;2014-10-10;41;Agustín Madrid;EC;2;;20;135;22- 33- 45+ 23- 38- 47+ 35-;5k
+XVI Campeonato Iberoamericano de Go;2014-10-10;42;Mieko Murai;BR;2;;19;150;0+ 20- 17- 28- 34- 45+ 29-;3k
+XVI Campeonato Iberoamericano de Go;2014-10-10;43;Adrián Oliva;EC;2;;18;148;39- 47+ 33- 24- 22- 46+ 36-;5k
+XVI Campeonato Iberoamericano de Go;2014-10-10;44;Sara Perea;EC;2;;18;141;18- 34- 23- 37- 32- 0+ 47+;8k
+XVI Campeonato Iberoamericano de Go;2014-10-10;45;Mateo Mena;EC;2;;13;137;15- 46- 41- 47+ 36- 42- 0+;7k
+XVI Campeonato Iberoamericano de Go;2014-10-10;46;Boris Beltrán;EC;1;;18;133;36- 45+ 31- 35- 40- 43- 34-;8k
+XVI Campeonato Iberoamericano de Go;2014-10-10;47;Arien Cabrera;EC;1;;17;138;24- 43- 7- 45- 0+ 41- 44-;10k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Hisao Uyama;BR;;;;;;7d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Fernando Aguilar;AR;;;;;;7d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Santiago Álvarez;CU;;;;;;5d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Carlos Perez;CU;;;;;;5d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Yukio Hiramatsu;BR;;;;;;6d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Francisco Castelblanco;CO;;;;;;6d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Mitsuyuki Shintaku;BR;;;;;;6d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Haroldo Brown;AR;;;;;;3k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Orlando Mederos Trujillo;CU;;;;;;5d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;José Manuel Zayas Saracho;CU;;;;;;4d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;John Harriman;US;;;;;;2d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Yordan Cruz;CU;;;;;;3d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Michael Cockburn;GB;;;;;;1k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Gozo Oba;BR;;;;;;2d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Francisco d'Albuquerque;AR;;;;;;1k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Royer Arnauto Trillo;CU;;;;;;4d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Carlos Manuel Tronco;CU;;;;;;1k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Ian Fuentes Muela;CU;;;;;;4d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Sergio Seara Sáenz;CU;;;;;;3d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Osamu Murai;BR;;;;;;1d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Víctor Casanova Delgado;CU;;;;;;2k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Brandal Henao;CO;;;;;;1d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Serguemi Amaro Romero;CU;;;;;;3d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Fremiot de la Torre;CU;;;;;;3d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Nelson Lara;CU;;;;;;2k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Csaba Deák;BR;;;;;;7k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Robert Gilman;US;;;;;;5k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Boris Vázquez Mendosa;CU;;;;;;1d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Yosmel Gil Padrón;CU;;;;;;3d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Lázaro Bueno;CU;;;;;;11k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Yoshinori Yoshiie;EC;;;;;;1d
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Yarinel Martínez;CU;;;;;;4k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Daniel Díaz Placencia;CU;;;;;;2k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Carlos Manuel Alfonso Basabe;CU;;;;;;6k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Tania Kadakia;US;;;;;;5k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Mieko Murai;BR;;;;;;11k
+XVII Campeonato Iberoamericano de Go;2015-10-09;;Camilo Estrade;FR;;;;;;10k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;1;Fernando Aguilar;AR;6;;24;136;;7d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;2;Hisao Uyama;BR;5;;25;139;;7d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;3;Juan Carlos Carrillo;CL;5;;20;124;;1d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;4;Diego Guerrero;VE;5;;20;117;;1d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;5;Lorenz Trippel;CH;4;;26;130;;3d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;6;Juan Samper;CO;4;;24;126;;3d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;7;Diego Rodríguez;CO;4;;23;128;;4d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;8;Felipe Moreno Rengifo;CO;4;;22;123;;2d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;9;Carlos Acuña;CO;4;;21;117;;3d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;10;Francisco d'Albuquerque;AR;4;;20;119;;1d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;11;Álvaro Tirado;VE;4;;19;119;;2d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;12;Julio Melchert;VE;4;;19;117;;1d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;13;Ayrton Reyes;VE;4;;19;111;;2k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;14;Brandal Henao;CO;3;;22;114;;2d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;15;Mitsuyuki Shintaku;BR;3;;21;121;;5d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;16;Juan Carlos Pachón;CO;3;;20;117;;3d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;17;Irwin Hernández;VE;3;;20;108;;3k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;18;Omar Pacheco;VE;3;;19;121;;1d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;19;Osamu Murai;BR;3;;19;107;;3d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;20;Oswaldo Moreano;EC;3;;18;112;;1d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;21;Yoshinori Yoshiie;EC;3;;18;108;;1d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;22;Miguel Reyes;VE;3;;18;102;;1k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;23;Abel Pérez Rico;VE;3;;17;101;;10k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;24;Loli Puerta;VE;3;;17;98;;4k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;25;Germán Matos;VE;3;;15;96;;6k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;26;Keinny Cristobal;VE;3;;10;96;;3k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;27;Daniel Gutiérrez;VE;2;;18;113;;1d
+XVIII Campeonato Iberoamericano de Go;2016-10-07;28;Tomás Rosario;VE;2;;18;101;;4k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;29;Abel José Pérez Wilke;VE;2;;18;97;;4k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;30;Carlos Carrero;VE;2;;17;99;;10k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;31;Yenderwin Palomino;VE;2;;17;96;;12k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;32;Jesús Sánchez;VE;2;;15;100;;6k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;33;Gerson Febres;VE;2;;15;93;;12k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;34;Ramón Núñez;VE;2;;13;91;;6k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;35;Ángel Rengifo;VE;2;;12;96;;14k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;36;Jesús Gómez;VE;2;;12;95;;10k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;37;Mieko Murai;BR;2;;10;90;;8k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;38;Eduardo Mendoza (Venezuela);VE;1;;16;93;;10k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;39;Aghner Flórez;VE;1;;11;76;;12k
+XVIII Campeonato Iberoamericano de Go;2016-10-07;40;Rafael Purroy;VE;0;;12;73;;30k
