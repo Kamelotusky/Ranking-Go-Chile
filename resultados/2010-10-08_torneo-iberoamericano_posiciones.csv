@@ -1,44 +1,44 @@
-﻿torneo;fecha;posicion;jugador;pais
-Torneo Iberoamericano;2010-10-08;1;Fernando Aguilar;AR
-Torneo Iberoamericano;2010-10-08;2;Benjamín Papazoglou;FR
-Torneo Iberoamericano;2010-10-08;3;Youngha Rho;CO
-Torneo Iberoamericano;2010-10-08;4;Hisao Uyama;BR
-Torneo Iberoamericano;2010-10-08;5;Santiago Tabares;AR
-Torneo Iberoamericano;2010-10-08;6;Avelio Sepulveda;CL
-Torneo Iberoamericano;2010-10-08;7;Osamu Murai;BR
-Torneo Iberoamericano;2010-10-08;8;Mitsuyuki Shintaku;BR
-Torneo Iberoamericano;2010-10-08;9;Ignacio Facello;UY
-Torneo Iberoamericano;2010-10-08;10;Gozo Oba;BR
-Torneo Iberoamericano;2010-10-08;11;Nicolas Schroter;CL
-Torneo Iberoamericano;2010-10-08;12;Alfredo Valenzuela;CL
-Torneo Iberoamericano;2010-10-08;13;Ramon Cattan;CL
-Torneo Iberoamericano;2010-10-08;14;Cristian Contreras;CL
-Torneo Iberoamericano;2010-10-08;15;Ignacio Iglesis;CL
-Torneo Iberoamericano;2010-10-08;16;Sebastian Montiel;CL
-Torneo Iberoamericano;2010-10-08;17;César Riquelme;CL
-Torneo Iberoamericano;2010-10-08;18;Andrés Aguilar;EC
-Torneo Iberoamericano;2010-10-08;19;Agustin Antonissen;CL
-Torneo Iberoamericano;2010-10-08;20;Fernando Vera;CL
-Torneo Iberoamericano;2010-10-08;21;Leslie Pérez;CL
-Torneo Iberoamericano;2010-10-08;22;Miguel Muñoz;CL
-Torneo Iberoamericano;2010-10-08;23;Rafael Morales;CL
-Torneo Iberoamericano;2010-10-08;24;Nolbert Rojas;CL
-Torneo Iberoamericano;2010-10-08;25;Gonzalo Flores;CL
-Torneo Iberoamericano;2010-10-08;26;Yoshinori Yoshiie;EC
-Torneo Iberoamericano;2010-10-08;27;Cristobal Acosta;CL
-Torneo Iberoamericano;2010-10-08;28;Ricardo Arellano;CL
-Torneo Iberoamericano;2010-10-08;29;Thomas Gaebler;FI
-Torneo Iberoamericano;2010-10-08;30;Darío Pérez;CL
-Torneo Iberoamericano;2010-10-08;31;Luis Álvarez;CL
-Torneo Iberoamericano;2010-10-08;32;Roberto Pizarro;CL
-Torneo Iberoamericano;2010-10-08;33;León Aguilar;AR
-Torneo Iberoamericano;2010-10-08;34;Felipe Zamora;CL
-Torneo Iberoamericano;2010-10-08;35;Álvaro Jubera;CL
-Torneo Iberoamericano;2010-10-08;36;Valeria Millapan;CL
-Torneo Iberoamericano;2010-10-08;37;Luciano Lastra;CL
-Torneo Iberoamericano;2010-10-08;38;Marco Hernández;MX
-Torneo Iberoamericano;2010-10-08;39;Nicolas Espinoza;CL
-Torneo Iberoamericano;2010-10-08;40;Esteban Sanchez;CL
-Torneo Iberoamericano;2010-10-08;41;Javier Acosta;CL
-Torneo Iberoamericano;2010-10-08;42;Mieko Murai;BR
-Torneo Iberoamericano;2010-10-08;43;Lilian Pérez;CL
+﻿torneo;fecha;posicion;jugador;pais;puntos;mms;sos;sosos;rondas
+Torneo Iberoamericano;2010-10-08;1;Fernando Aguilar;AR;7;;32;220;24+ 12+ 11+ 2+ 5+ 4+ 6+
+Torneo Iberoamericano;2010-10-08;2;Benjamín Papazoglou;FR;6;;31;210;37+ 23+ 7+ 1- 8+ 11+ 4+
+Torneo Iberoamericano;2010-10-08;3;Youngha Rho;CO;6;;28;204;16+ 35+ 4- 12+ 13+ 5+ 19+
+Torneo Iberoamericano;2010-10-08;4;Hisao Uyama;BR;5;;36;197;17+ 22+ 3+ 6+ 15+ 1- 2-
+Torneo Iberoamericano;2010-10-08;5;Santiago Tabares;AR;5;;33;184;27+ 31+ 9+ 10+ 1- 3- 15+
+Torneo Iberoamericano;2010-10-08;6;Avelio Sepulveda;CL;5;;32;199;28+ 38+ 8+ 4- 7+ 9+ 1-
+Torneo Iberoamericano;2010-10-08;7;Osamu Murai;BR;5;;30;194;13+ 21+ 2- 14+ 6- 12+ 30+
+Torneo Iberoamericano;2010-10-08;8;Mitsuyuki Shintaku;BR;5;;29;197;25+ 15+ 6- 23+ 2- 20+ 11+
+Torneo Iberoamericano;2010-10-08;9;Ignacio Facello;UY;5;;28;192;36+ 19+ 5- 17+ 16+ 6- 14+
+Torneo Iberoamericano;2010-10-08;10;Gozo Oba;BR;5;;25;190;39+ 14+ 34+ 5- 11- 23+ 13+
+Torneo Iberoamericano;2010-10-08;11;Nicolas Schroter;CL;4;;34;187;18+ 29+ 1- 19+ 10+ 2- 8-
+Torneo Iberoamericano;2010-10-08;12;Alfredo Valenzuela;CL;4;;30;179;33+ 1- 18+ 3- 25+ 7- 37+
+Torneo Iberoamericano;2010-10-08;13;Ramon Cattan;CL;4;;29;180;7- 0+ 25+ 26+ 3- 21+ 10-
+Torneo Iberoamericano;2010-10-08;14;Cristian Contreras;CL;4;;28;170;20+ 10- 40+ 7- 29+ 18+ 9-
+Torneo Iberoamericano;2010-10-08;15;Ignacio Iglesis;CL;4;;26;186;26+ 8- 38+ 29+ 4- 32+ 5-
+Torneo Iberoamericano;2010-10-08;16;Sebastian Montiel;CL;4;;26;179;3- 27+ 31+ 35+ 9- 19- 23+
+Torneo Iberoamericano;2010-10-08;17;César Riquelme;CL;4;;26;178;4- 32+ 24+ 9- 20- 29+ 26+
+Torneo Iberoamericano;2010-10-08;18;Andrés Aguilar;EC;4;;24;187;11- 28+ 12- 22+ 35+ 14- 24+
+Torneo Iberoamericano;2010-10-08;19;Agustin Antonissen;CL;4;;24;162;0+ 9- 36+ 11- 27+ 16+ 3-
+Torneo Iberoamericano;2010-10-08;20;Fernando Vera;CL;4;;23;172;14- 37+ 35- 34+ 17+ 8- 27+
+Torneo Iberoamericano;2010-10-08;21;Leslie Pérez;CL;4;;22;170;41+ 7- 23- 36+ 33+ 13- 32+
+Torneo Iberoamericano;2010-10-08;22;Miguel Muñoz;CL;4;;22;167;32+ 4- 26- 18- 42+ 28+ 33+
+Torneo Iberoamericano;2010-10-08;23;Rafael Morales;CL;3;;28;174;42+ 2- 21+ 8- 26+ 10- 16-
+Torneo Iberoamericano;2010-10-08;24;Nolbert Rojas;CL;3;;24;164;1- 43+ 17- 33- 36+ 25+ 18-
+Torneo Iberoamericano;2010-10-08;25;Gonzalo Flores;CL;3;;23;174;8- 30+ 13- 39+ 12- 24- 38+
+Torneo Iberoamericano;2010-10-08;25;Yoshinori Yoshiie;EC;3;;23;174;15- 41+ 22+ 13- 23- 35+ 17-
+Torneo Iberoamericano;2010-10-08;27;Cristobal Acosta;CL;3;;23;167;5- 16- 42+ 31+ 19- 38+ 20-
+Torneo Iberoamericano;2010-10-08;28;Ricardo Arellano;CL;3;;23;162;6- 18- 41+ 30- 34+ 22- 35+
+Torneo Iberoamericano;2010-10-08;29;Thomas Gaebler;FI;3;;22;170;30+ 11- 39+ 15- 14- 17- 43+
+Torneo Iberoamericano;2010-10-08;30;Darío Pérez;CL;3;;22;164;29- 25- 0+ 28+ 32- 31+ 7-
+Torneo Iberoamericano;2010-10-08;31;Luis Álvarez;CL;3;;22;163;34+ 5- 16- 27- 41+ 30- 36+
+Torneo Iberoamericano;2010-10-08;32;Roberto Pizarro;CL;3;;22;154;22- 17- 43+ 38+ 30+ 15- 21-
+Torneo Iberoamericano;2010-10-08;33;León Aguilar;AR;3;;21;156;12- 39- 37+ 24+ 21- 40+ 22-
+Torneo Iberoamericano;2010-10-08;34;Felipe Zamora;CL;3;;19;144;31- 42+ 10- 20- 28- 43+ 40+
+Torneo Iberoamericano;2010-10-08;35;Álvaro Jubera;CL;2;;26;165;40+ 3- 20+ 16- 18- 26- 28-
+Torneo Iberoamericano;2010-10-08;36;Valeria Millapan;CL;2;;23;157;9- 40+ 19- 21- 24- 39+ 31-
+Torneo Iberoamericano;2010-10-08;37;Luciano Lastra;CL;2;;21;165;2- 20- 33- 0+ 38- 42+ 12-
+Torneo Iberoamericano;2010-10-08;38;Marco Hernández;MX;2;;21;162;43+ 6- 15- 32- 37+ 27- 25-
+Torneo Iberoamericano;2010-10-08;39;Nicolas Espinoza;CL;2;;19;151;10- 33+ 29- 25- 40- 36- 0+
+Torneo Iberoamericano;2010-10-08;40;Esteban Sanchez;CL;2;;18;153;35- 36- 14- 41+ 39+ 33- 34-
+Torneo Iberoamericano;2010-10-08;41;Javier Acosta;CL;2;;17;143;21- 26- 28- 40- 31- 0+ 42+
+Torneo Iberoamericano;2010-10-08;42;Mieko Murai;BR;1;;18;145;23- 34- 27- 43+ 22- 37- 41-
+Torneo Iberoamericano;2010-10-08;43;Lilian Pérez;CL;1;;15;141;38- 24- 32- 42- 0+ 34- 29-
