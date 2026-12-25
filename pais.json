@@ -52,6 +52,22 @@
       "algunas_cuentan": true
     }
   ],
-  "manuales": [],
+  "manuales": [
+    {
+      "archivo": "Manual usuario.pdf",
+      "titulo": "Manual de usuario",
+      "para": "Para quienes visitan la página: qué se puede ver y cómo encontrarlo."
+    },
+    {
+      "archivo": "Guia para organizadores.pdf",
+      "titulo": "Guía para organizadores",
+      "para": "Para quienes organizan torneos: qué anotar y enviar para que cuenten. Trae una planilla para imprimir."
+    },
+    {
+      "archivo": "Manual administrador.pdf",
+      "titulo": "Manual de administrador",
+      "para": "Para quien mantiene el ranking: cómo cargar torneos y publicar la página."
+    }
+  ],
   "patron_privado": ""
 }
