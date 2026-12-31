@@ -119,7 +119,8 @@ Van junto a `pais.json` y son opcionales:
 
 - `compartir.png`: aparece en WhatsApp y redes. Conviene que mida 1200 x 630 píxeles. Necesita `"direccion"` en
   `pais.json`, con la dirección completa de la página.
-- `icono.png`: el de la pestaña del navegador y el de la barra de arriba. Cuadrado, de 192 píxeles o más.
+- `icono.png`: el de la pestaña del navegador. Cuadrado, de 192 píxeles o más.
+- `logo.png`: el de la barra de arriba, cuadrado. Si falta, se usa `icono.png`.
 
 ## Perfiles y fotos
 

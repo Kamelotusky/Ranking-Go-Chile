@@ -138,11 +138,11 @@ class Sistema(unittest.TestCase):
         self.assertNotIn("{{", pagina().split("const D =")[0])
         datos = json.loads((self.dir / "pais.json").read_text(encoding="utf-8"))
         self.escribir("pais.json", json.dumps({**datos, "direccion": "https://x.github.io/r"}))
-        for x in ("compartir.png", "icono.png"):
+        for x in ("compartir.png", "icono.png", "logo.png"):
             shutil.copy(RAIZ / x, self.dir)
         self.correr("actualizar")
         self.assertIn('content="https://x.github.io/r/compartir.png?v=', pagina())
-        self.assertIn('<strong><img src="icono.png?v=', pagina())
+        self.assertIn('<strong><img src="logo.png?v=', pagina())
         self.assertIn('rel="icon" type="image/png" href="icono.png?v=', pagina())
         self.assertTrue((self.dir / "publicar/compartir.png").exists() and (self.dir / "publicar/icono.png").exists())
 

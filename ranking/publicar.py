@@ -15,12 +15,14 @@ from .storage import escribir
 
 IMAGEN = "compartir.png"        # la que aparece al compartir el enlace (WhatsApp, redes): 1200 x 630 píxeles
 ICONO = "icono.png"             # el de la pestaña del navegador: cuadrado, de 192 píxeles o más
-PROPIOS = {IMAGEN, ICONO, "index.html", "ranking.csv", "fotos", "manuales", ".nojekyll"}
+LOGO = "logo.png"               # el de la barra de arriba; si falta, se usa el ícono
+IMAGENES = (IMAGEN, ICONO, LOGO)
+PROPIOS = {*IMAGENES, "index.html", "ranking.csv", "fotos", "manuales", ".nojekyll"}
 
 
 def leer_imagenes(carpeta: Path) -> dict[str, bytes]:
     """Las imágenes del sitio que existan. Son opcionales."""
-    imagenes = {n: (carpeta / n).read_bytes() for n in (IMAGEN, ICONO) if (carpeta / n).is_file()}
+    imagenes = {n: (carpeta / n).read_bytes() for n in IMAGENES if (carpeta / n).is_file()}
     for nombre, datos in imagenes.items():
         if not datos.startswith(b"\x89PNG\r\n\x1a\n"):
             raise ErrorRanking(f"{nombre} no es una imagen PNG")
@@ -33,8 +35,9 @@ def url(imagenes: dict[str, bytes], nombre: str) -> str:
 
 
 def logo(imagenes: dict[str, bytes]) -> str:
-    """El ícono, a la izquierda del nombre en la barra de arriba."""
-    return f'<img src="{url(imagenes, ICONO)}" alt="" width="28" height="28">' if ICONO in imagenes else ""
+    """La imagen a la izquierda del nombre, en la barra de arriba."""
+    nombre = LOGO if LOGO in imagenes else ICONO
+    return f'<img src="{url(imagenes, nombre)}" alt="" width="36" height="36">' if nombre in imagenes else ""
 
 
 def etiquetas(imagenes: dict[str, bytes]) -> str:
@@ -72,7 +75,7 @@ def preparar(carpeta: Path, html: str, ranking_csv: str, perfiles: dict[str, Per
     m.guardar(manuales, destino / "manuales")
     escribir(destino / "ranking.csv", ranking_csv, bom=True)
     escribir(destino / ".nojekyll", "")
-    for nombre in (IMAGEN, ICONO):
+    for nombre in IMAGENES:
         if datos := (imagenes or {}).get(nombre):
             (destino / nombre).write_bytes(datos)
         else:
