@@ -133,6 +133,12 @@ class Sistema(unittest.TestCase):
         self.assertEqual(filas[0][-2:], ["incertidumbre", "provisional"])
         self.assertEqual({x[2]: x[-1] for x in filas[1:]}, {"Ana Paz": "no", "Luis Rey": "no", "Eva Sol": "si"})
 
+    def test_jugadoras(self):
+        self.escribir("torneos/a.csv", CAB + "T;2025-01-10;Ana Paz;Luis Rey;0;B;1k;1k\n")
+        self.escribir("jugadoras.csv", "jugador\nana paz\nNadie Aquí\n")
+        self.assertIn("'Nadie Aquí' no está registrada", self.correr("actualizar"))
+        self.assertEqual({j["nombre"]: j["mujer"] for j in self.datos()["jugadores"]}, {"Ana Paz": True, "Luis Rey": False})
+
     def test_compartir(self):
         pagina = lambda: (self.dir / "publicar/index.html").read_text(encoding="utf-8")
         self.correr("actualizar")

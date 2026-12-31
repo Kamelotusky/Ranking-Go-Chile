@@ -226,7 +226,7 @@ def a_html(reg: Registro, perfiles: dict[str, Perfil] | None = None,
         "actualizado": reg.torneos[-1].nombre if reg.torneos else "",
         "fecha": reg.torneos[-1].fecha.isoformat() if reg.torneos else "",
         "jugadores": [{"id": clave[i], "pos": n, "nombre": reg.jugadores[i].nombre,
-                       "pais": reg.jugadores[i].pais or c.PAIS, "margen": margen.get(i, 0),
+                       "pais": reg.jugadores[i].pais or c.PAIS, "margen": margen.get(i, 0), "mujer": reg.jugadores[i].mujer,
                        **_perfil(perfiles.get(i)), "rangoInicial":
                        rating_a_rango(pasos[i][0].antes), "pasos": [{**vars(p), "margen": margen_paso.get((i, p.torneo_id))} for p in pasos[i]]}
                       for n, i in enumerate(orden, 1)],

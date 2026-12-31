@@ -7,9 +7,9 @@
 {{COMPARTIR}}
 <style>
 :root{color-scheme:light;--plano:#f9f9f9;--sup:#fff;--tinta:#191919;--tinta2:#666;--linea:#e7e7e7;--foco:#eef4fc;
---s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--ok:#1d7a3e;--mal:#b3261e}
+--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--ok:#1d7a3e;--mal:#b3261e;--rosa:#e0489b}
 @media (prefers-color-scheme:dark){:root{color-scheme:dark;--plano:#0b0b0b;--sup:#191919;--tinta:#efefef;--tinta2:#9c9c9c;--linea:#303030;--foco:#202a36;
---s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--ok:#5cc985;--mal:#f08178}}
+--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--ok:#5cc985;--mal:#f08178;--rosa:#ff7dbf}}
 *{box-sizing:border-box}[hidden]{display:none!important}
 body{margin:0;background:var(--plano);color:var(--tinta);font:15px/1.45 system-ui,"Segoe UI",sans-serif}
 main{max-width:1640px;margin:0 auto;padding:24px 20px 48px}
@@ -25,7 +25,7 @@ h2{font-size:16px;margin:0 0 4px}
 #pJug{grid-area:jug}#pTor{grid-area:tor}#vistaTorneo,#vistaJugadores{grid-area:centro;min-width:0}
 .panel{background:var(--sup);border:1px solid var(--linea);border-radius:10px;padding:14px}
 #filtros{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0 0 6px}#filtros label{display:flex;align-items:center;gap:7px;cursor:pointer}#filtros input{width:16px;height:16px;margin:0;accent-color:var(--s1)}
-.pais{color:var(--tinta2);font-weight:400;font-size:12px;margin-left:2px}
+.mujer{color:var(--rosa);font-weight:700;font-size:1.25em;line-height:.8;white-space:nowrap}.pais{color:var(--tinta2);font-weight:400;font-size:12px;margin-left:2px}
 input{width:100%;font:inherit;color:inherit;background:var(--plano);border:1px solid var(--linea);border-radius:7px;padding:8px 10px;margin-bottom:8px}
 #lista,#torneos{list-style:none;margin:0;padding:0;max-height:640px;overflow:auto;scrollbar-gutter:stable}
 #torneos button,#cabt{display:grid;overflow-wrap:break-word;grid-template-columns:minmax(0,1fr) 34px;gap:6px;width:100%;font:inherit;color:inherit;text-align:left;background:none;border:0;border-radius:6px;padding:7px 6px;cursor:pointer}
@@ -185,7 +185,9 @@ const nombrePais = c => { if (c === PAIS) return NOMBRE; if (c === "XX") return 
 // En las descargas, la sigla del país va después del nombre de cada extranjero: "Kim (KR)"
 const nombreConPais = f => { const c = f.pais || PAIS; return c === PAIS ? f.nombre : `${f.nombre.replace(` (${c})`, "").replace(` (${nombrePais(c)})`, "")} (${siglaPais(c)})`; };
 const siglaPais = c => c === "XX" ? "?" : c;
-function conPais(nombre, pais) { const e = el("span", "", nombre); if (pais !== PAIS) { const p = el("span", "pais", siglaPais(pais)); p.title = nombrePais(pais); e.append(" ", p); } return e; }
+// El símbolo va junto al nombre. Quiénes son jugadoras sale de jugadoras.csv
+function simbolo(id) { if (!J.get(id)?.mujer) return ""; const s = el("span", "mujer", "\u00a0\u2640\uFE0E"); s.title = "Jugadora"; s.setAttribute("role", "img"); s.setAttribute("aria-label", "Jugadora"); return s; }
+function conPais(nombre, pais, id) { const e = el("span", "", nombre); e.append(simbolo(id)); if (pais !== PAIS) { const p = el("span", "pais", siglaPais(pais)); p.title = nombrePais(pais); e.append(" ", p); } return e; }
 // Activo: jugó (no basta un ajuste) desde la fecha límite
 const filtros = {nacionales: true, activos: true};
 const ultimaFecha = j => j.pasos.filter(p => !p.ajuste).at(-1).fecha;
@@ -204,7 +206,7 @@ function lista() {
     if (!coincide) continue;
     const b = el("button"), u = j.pasos.at(-1), li = el("li");
     b.type = "button"; b.dataset.id = j.id; b.setAttribute("aria-pressed", elegidos.has(j.id));
-    b.append(el("span", "n num", pos), conPais(j.nombre, j.pais), el("span", "num n", jugados(j)), el("span", "num", u.rango), el("span", "num", u.despues));
+    b.append(el("span", "n num", pos), conPais(j.nombre, j.pais, j.id), el("span", "num n", jugados(j)), el("span", "num", u.rango), el("span", "num", u.despues));
     b.onclick = () => { alternar(j.id); ul.querySelector(`[data-id="${CSS.escape(j.id)}"]`)?.focus(); };
     li.append(b); ul.append(li);
   }
@@ -216,7 +218,7 @@ function perfiles() {
   caja.replaceChildren(...con.map(j => {
     const p = el("div", "perfil"), t = el("div"), h = el("h2");
     if (j.foto) { const f = el("img"); f.src = j.foto; f.alt = "Foto de " + j.nombre; f.onerror = () => f.remove(); p.append(f); }
-    h.append(conPais(j.nombre, j.pais)); t.append(h);
+    h.append(conPais(j.nombre, j.pais, j.id)); t.append(h);
     if (j.club) t.append(el("p", "club", j.club));
     if (j.descripcion && elegidos.size === 1) t.append(el("p", "", j.descripcion));
     p.append(t); return p;
@@ -228,7 +230,7 @@ function fichas() {
     const m = j.pasos.reduce((x, p) => p.despues > x.despues ? p : x);
     const cp = j.pasos.filter(p => p.posicion), mp = cp.length && cp.reduce((x, p) => p.posicion < x.posicion || (p.posicion === x.posicion && p.participantes > x.participantes) ? p : x);
     const g = j.pasos.reduce((x, p) => x + p.victorias, 0), n = j.pasos.reduce((x, p) => x + p.partidas, 0);
-    h.append(clave(color(id)), conPais(j.nombre, j.pais), ir(rutaJugador(id), "Ver página del jugador"));
+    h.append(clave(color(id)), conPais(j.nombre, j.pais, j.id), ir(rutaJugador(id), "Ver página del jugador"));
     s.append(h, el("p", "", `${cuenta(jugados(j), "torneo", "torneos")}${deLigas(j) ? ` y ${cuenta(deLigas(j), "liga", "ligas")}` : ""}${mp ? `; mejor posición: ${puesto(mp)} (${mp.torneo})` : ""}. Empezó en ${a.antes} (${j.rangoInicial}), hoy ${z.despues} (${z.rango}): ${signo(z.despues - a.antes)}. Incertidumbre: \u00b1${j.margen}. Mejor rating: ${m.despues}. Ganó ${g} de ${n} partidas.`));
     const r = el("div", "rodar"), t = el("table"), th = el("tr");
     [["Fecha"], ["Torneo"], ["Posición"], ["Ganadas", 1], ["Antes", 1], ["Después", 1], ["Variación", 1], ["Rango"], ["Nota"]].forEach(([x, d]) => th.append(el("th", d ? "num" : "", x)));
@@ -316,7 +318,7 @@ function posiciones(t, nombre, porRonda = false) {
   tabla.append(cab);
   t.filas.forEach((f, i) => {
     const tr = el("tr"), nom = el("td");
-    nom.append(J.has(f.id) ? nombre(f) : f.nombre);
+    nom.append(J.has(f.id) ? nombre(f) : f.nombre, simbolo(f.id));
     if (f.pais !== PAIS) { const p = el("span", "pais", siglaPais(f.pais)); p.title = nombrePais(f.pais); nom.append(" ", p); }
     tr.append(el("td", "num", i + 1), el("td", "", f.pos ? f.pos + ".º" : "\u2013"), nom, el("td", "", f.rango), ...pt.celdas(f));
     if (porRonda) { const ps = partidas(f); for (let k = 0; k < n; k++) { const td = el("td", "centro"); if (ps[k]) td.append(chipPartida(t, ps[k])); tr.append(td); } }
@@ -420,7 +422,7 @@ function duelo(a, b) { const ps = (partidasDe.get(a.id) || []).filter(p => p.riv
 function entreEllos() {
   const js = [...elegidos.keys()].map(id => J.get(id)), caja_ = $("entreEllos"); caja_.hidden = js.length < 2; caja_.replaceChildren(); if (js.length < 2) return;
   caja_.append(el("h2", "", "Partidas entre ellos"));
-  const nombre = j => { const s = el("span"); s.append(clave(color(j.id)), j.nombre); return s; };
+  const nombre = j => { const s = el("span"); s.append(clave(color(j.id)), j.nombre, simbolo(j.id)); return s; };
   if (js.length > 2) {
     const filas = []; js.forEach((a, i) => js.slice(i + 1).forEach(b => { const m = duelo(a, b); filas.push([nombre(a), nombre(b), m.ps.length ? `${m.g} \u2013 ${m.ps.length - m.g - m.e}` + (m.e ? ` (${cuenta(m.e, "empate", "empates")})` : "") : "No han jugado"]); }));
     caja_.append(tabla([["Jugador"], ["Rival"], ["Resultado"]], filas)); return;
@@ -510,7 +512,7 @@ for (const t of D.torneos) for (const f of t.filas) for (const [n, g, h] of f.ju
   partidasDe.get(f.id).push({t, yo: f, rival: t.filas[n - 1], g, h});
 }
 const resultado = g => g === 1 ? "Ganó" : g ? "Empató" : "Perdió";
-const persona = f => { const s = el("span"); s.append(J.has(f.id) ? ir(rutaJugador(f.id), f.nombre) : f.nombre); if (f.pais !== PAIS) { const p = el("span", "pais", siglaPais(f.pais)); p.title = nombrePais(f.pais); s.append(" ", p); } return s; };
+const persona = f => { const s = el("span"); s.append(J.has(f.id) ? ir(rutaJugador(f.id), f.nombre) : f.nombre, simbolo(f.id)); if (f.pais !== PAIS) { const p = el("span", "pais", siglaPais(f.pais)); p.title = nombrePais(f.pais); s.append(" ", p); } return s; };
 const fuerza = f => f.entrada == null ? f.rango : `${rango(f.entrada)}, ${f.entrada}`;
 
 function casillas(alCambiar) {
@@ -579,7 +581,7 @@ function paginaJugadores(pag) {
 function paginaJugador(pag, j) {
   const c = cifras(j), juegos = partidasDe.get(j.id) || [], z = j.pasos.at(-1), texto = el("div"), perfil = el("div", "perfil");
   if (j.foto) { const f = el("img"); f.src = j.foto; f.alt = "Foto de " + j.nombre; f.onerror = () => f.remove(); perfil.append(f); }
-  const h = titulo(""); h.append(conPais(j.nombre, j.pais)); texto.append(h);
+  const h = titulo(""); h.append(conPais(j.nombre, j.pais, j.id)); texto.append(h);
   if (j.club) texto.append(el("p", "club", j.club)); if (j.descripcion) texto.append(el("p", "", j.descripcion)); perfil.append(texto);
   // Nivel actual y distancia a los rangos vecinos
   const n = Math.floor((c.rating + 50) / 100), piso = n * 100 - 50, nivel = el("div", "nivel"), pista = el("div", "pista"), lleno = el("i");
@@ -1098,7 +1100,7 @@ const nacionalActivo = j => j.pais === PAIS && ultimaFecha(j) >= D.activosDesde;
 const miles = n => String(n).replace(/\B(?=(\d{3})+$)/g, ".");
 function retrato(j) {
   const a = ir(rutaJugador(j.id), ""), f = el("img"); a.className = ""; f.src = j.foto; f.alt = ""; f.loading = "lazy"; f.onerror = () => a.remove();
-  a.append(f, el("b", "", j.nombre), el("span", "", j.pasos.at(-1).rango + (j.pais === PAIS ? "" : " \u00b7 " + siglaPais(j.pais)))); return a;
+  const n = el("b", "", j.nombre); n.append(simbolo(j.id)); a.append(f, n, el("span", "", j.pasos.at(-1).rango + (j.pais === PAIS ? "" : " \u00b7 " + siglaPais(j.pais)))); return a;
 }
 const conFoto = () => D.jugadores.filter(j => j.foto);
 const mas = (ruta, texto) => { const p = el("p", "mas"); p.append(ir(ruta, texto)); return p; };

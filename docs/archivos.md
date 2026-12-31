@@ -109,6 +109,7 @@ Liga de Clubes;2027-01-01;2027-12-31;Liga de Clubes 2027;fechas
 ## Correcciones
 
 - **`paises.csv`** (`jugador;pais`): solo extranjeros, con el código de dos letras. Usa `?` si no sabes cuál es.
+- **`jugadoras.csv`** (`jugador`): un nombre por línea. Agrega el símbolo ♀ junto a su nombre; no cambia nada más.
 - **`ajustes.csv`** (`jugador;rango;fecha;motivo`): cambia un nivel desde esa fecha. Con la fecha vacía, corrige el
   nivel desde su debut. El motivo se muestra en la página.
 - **`distintos.csv`** (`jugador;otro`): dos nombres parecidos que son personas distintas. Así no se vuelve a avisar.
