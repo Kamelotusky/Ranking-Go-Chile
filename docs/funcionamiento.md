@@ -32,7 +32,8 @@ Cada rango son 100 puntos: 10k = 1100, 1k = 2000, 1d = 2100. El mínimo es −90
 - **Ascensos:** quien declara 2 o más rangos sobre el mejor que había declarado parte desde ese rango nuevo.
 - **Hándicap:** a Negras se le suman 100 × (H − 0,5) puntos para calcular lo esperado.
 - **Incertidumbre (±):** en la ficha y en Comparar, informa qué tan preciso es cada rating y no lo cambia. Parte alta,
-  disminuye con las partidas y crece con el tiempo.
+  disminuye con las partidas y crece con el tiempo. `ranking.csv` la incluye, junto a `provisional`: «si» en quienes
+  tienen menos de 12 partidas.
 - **Todos los torneos pesan igual.** Esto y el debut en 10k son decisiones de este sistema, no de la EGF.
 
 Los números están en `ranking/config.py`. Si los cambias, cambia también el texto de Info, en `ranking/plantilla.html`

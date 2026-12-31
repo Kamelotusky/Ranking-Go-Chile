@@ -73,3 +73,8 @@ def calcular(reg: Registro) -> tuple[dict[str, int], dict[tuple[str, str], int]]
         v = c.INCERTIDUMBRE_DEBUT ** 2 if abs(r - salida[jid]) > 0.01 else _con_tiempo(v, visto[jid], fin)
         resultado[jid] = _puntos(v, r)
     return resultado, pasos
+
+
+def es_provisional(partidas: int) -> bool:
+    """Solo para ranking.csv: tiene pocas partidas y su rating todavía puede cambiar mucho."""
+    return partidas < c.PARTIDAS_PROVISIONAL

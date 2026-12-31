@@ -18,7 +18,7 @@ h1{font-size:24px;margin:0}h1:focus{outline:none}
 #menu strong{padding:12px 0}#menu strong img{width:36px;height:36px;margin:-9px 10px -9px 0;vertical-align:middle}#menu nav{display:flex;gap:18px}#menu nav a{color:var(--tinta2);text-decoration:none;padding:12px 0 10px;border-bottom:2px solid transparent}
 #menu nav a:hover{color:var(--tinta)}#menu nav a[aria-current]{color:var(--tinta);font-weight:600;border-color:var(--s1)}
 .otros{position:relative;display:flex}.otros button{font:inherit;color:var(--tinta2);background:none;border:0;border-bottom:2px solid transparent;padding:12px 0 10px;cursor:pointer}.otros button:hover{color:var(--tinta)}.otros button::after{content:"";display:inline-block;width:6px;height:6px;margin:0 2px 3px 8px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}.otros.activo button{color:var(--tinta);font-weight:600;border-color:var(--s1)}
-#submenu:not([hidden]){position:absolute;z-index:6;top:calc(100% + 2px);left:-12px;min-width:150px;display:grid;padding:6px;background:var(--sup);border:1px solid var(--linea);border-radius:10px;box-shadow:0 4px 14px #0002}#menu nav #submenu a{padding:9px 12px;border:0;border-radius:7px}#menu nav #submenu a:hover,#menu nav #submenu a:focus-visible{background:var(--foco)}
+.submenu:not([hidden]){position:absolute;z-index:6;top:calc(100% + 2px);left:-12px;min-width:150px;display:grid;padding:6px;background:var(--sup);border:1px solid var(--linea);border-radius:10px;box-shadow:0 4px 14px #0002}#menu nav .submenu a{padding:9px 12px;border:0;border-radius:7px}#menu nav .submenu a:hover,#menu nav .submenu a:focus-visible{background:var(--foco)}
 h2{font-size:16px;margin:0 0 4px}
 .sub{color:var(--tinta2);margin:2px 0 18px}
 .grilla{display:grid;grid-template:"jug centro tor" auto/340px minmax(0,1fr) 264px;gap:16px;align-items:start}
@@ -107,12 +107,12 @@ tr.elegible:hover td{background:var(--plano)}.partidas td{background:var(--plano
 #abrirMenu{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-left:auto;padding:8px 12px 8px 16px;font:inherit;font-weight:600;color:var(--tinta);background:none;border:1px solid var(--linea);border-radius:10px;cursor:pointer}#abrirMenu svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}#abrirMenu path+path,#abrirMenu[aria-expanded=true] path:first-child{display:none}#abrirMenu[aria-expanded=true] path+path{display:inline}
 #menu nav{display:none}#menu nav.abierto{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 8px;position:absolute;top:100%;left:0;right:0;padding:8px 12px 12px;background:var(--sup);border-bottom:1px solid var(--linea);box-shadow:0 10px 18px #0002;max-height:calc(100dvh - 62px);overflow:auto}
 #menu nav a,.otros button{display:flex;align-items:center;width:100%;min-height:44px;padding:8px 12px;border:0;border-radius:8px;text-align:left;color:var(--tinta)}#menu nav a[aria-current],.otros.activo button{background:var(--foco)}
-.otros{order:1;grid-column:1/-1;display:block;border-top:1px solid var(--linea);margin-top:6px;padding-top:6px}#submenu:not([hidden]){position:static;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 8px;padding:0;border:0;box-shadow:none;background:none}#menu nav #submenu a{padding:8px 12px 8px 24px}}
+.otros{order:1;grid-column:1/-1;display:block;border-top:1px solid var(--linea);margin-top:4px;padding-top:4px}.submenu:not([hidden]){position:static;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 8px;padding:0;border:0;box-shadow:none;background:none}#menu nav .submenu a{padding:8px 12px 8px 24px}}
 @media (max-width:559px){.rivales tr>td:first-child{white-space:normal}.rivales th:last-child{font-size:0}}
 </style>
 </head>
 <body>
-<header id="menu"><div><strong>{{ICONO}}{{TITULO}}</strong><button type="button" id="abrirMenu" aria-expanded="false" aria-controls="navegacion"><span>Menú</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><path d="M6 6l12 12M18 6L6 18"/></svg></button><nav id="navegacion" aria-label="Principal"><a href="#/">Inicio</a><a href="#/jugadores">Jugadores</a><a href="#/comparar">Comparar</a><a href="#/calculadora">Calculadora</a><a href="#/torneos">Torneos</a><a href="#/ligas">Ligas</a><span class="otros" id="otros"><button type="button" aria-expanded="false" aria-controls="submenu">Otros torneos</button><span id="submenu" hidden></span></span><a href="#/galeria">Galería</a><a href="#/info">Info</a></nav></div></header>
+<header id="menu"><div><strong>{{ICONO}}{{TITULO}}</strong><button type="button" id="abrirMenu" aria-expanded="false" aria-controls="navegacion"><span>Menú</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/><path d="M6 6l12 12M18 6L6 18"/></svg></button><nav id="navegacion" aria-label="Principal"><a href="#/">Inicio</a><a href="#/jugadores">Jugadores</a><span class="otros"><button type="button" aria-expanded="false" aria-controls="submenuHerramientas">Herramientas</button><span class="submenu" id="submenuHerramientas" hidden><a href="#/comparar">Comparar</a><a href="#/calculadora">Calculadora</a></span></span><a href="#/torneos">Torneos</a><a href="#/ligas">Ligas</a><span class="otros" id="otros"><button type="button" aria-expanded="false" aria-controls="submenuOtros">Otros torneos</button><span class="submenu" id="submenuOtros" hidden></span></span><a href="#/galeria">Galería</a><a href="#/info">Info</a></nav></div></header>
 <main>
 <div id="inicio">
 <h1 tabindex="-1">Progreso y torneos</h1>
@@ -1074,19 +1074,21 @@ function paginaOtros(pag) {
   pag.append(caja("", titulo("Otros torneos"), el("p", "sub", "Se muestran como información. No cuentan para el ranking" + (D.clases.some(c => c.algunas) ? ", salvo las ediciones que lo indican." : "."))),
     caja("accesos", ...otrosTorneos().map(([c, n, texto]) => acceso("#/" + c, nombreOtro(c), `${texto ? texto + ". " : ""}${cuenta(n, c === "9x9" ? "torneo" : "edición", c === "9x9" ? "torneos" : "ediciones")}`))));
 }
-// Menú desplegable; sin datos de un tipo, su enlace no aparece
+// Menús desplegables. En «Otros torneos», un tipo sin datos no aparece
 {
-  const otros = $("otros"), b = otros.querySelector("button"), sub = $("submenu"), hay = otrosTorneos();
-  for (const [c] of hay) { const a = el("a", "", nombreOtro(c)); a.href = "#/" + c; sub.append(a); }
-  if (!hay.length) otros.remove();
+  const hay = otrosTorneos(); for (const [c] of hay) { const a = el("a", "", nombreOtro(c)); a.href = "#/" + c; $("submenuOtros").append(a); }
+  if (!hay.length) $("otros").remove();
+}
+for (const grupo of document.querySelectorAll("#menu .otros")) {
+  const b = grupo.querySelector("button"), sub = grupo.querySelector(".submenu");
   const abrir = si => { sub.hidden = !si; b.setAttribute("aria-expanded", si); if (si) { sub.style.left = ""; const x = sub.getBoundingClientRect().right - document.documentElement.clientWidth + 8; if (x > 0) sub.style.left = `${-12 - x}px`; } };
   b.onclick = () => abrir(sub.hidden);
   sub.onclick = () => abrir(false);
-  otros.addEventListener("focusout", e => { if (e.relatedTarget && !otros.contains(e.relatedTarget)) abrir(false); });
-  addEventListener("pointerdown", e => { if (!otros.contains(e.target)) abrir(false); });
-  otros.onkeydown = e => {
+  grupo.addEventListener("focusout", e => { if (e.relatedTarget && !grupo.contains(e.relatedTarget)) abrir(false); });
+  addEventListener("pointerdown", e => { if (!grupo.contains(e.target)) abrir(false); });
+  grupo.onkeydown = e => {
     const as = [...sub.querySelectorAll("a")], k = as.indexOf(document.activeElement);
-    if (e.key === "Escape" && !sub.hidden) { abrir(false); b.focus(); }
+    if (e.key === "Escape" && !sub.hidden) { abrir(false); b.focus(); e.stopPropagation(); }
     else if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); abrir(true); (as[k + (e.key === "ArrowDown" ? 1 : -1)] || as[e.key === "ArrowDown" ? 0 : as.length - 1]).focus(); }
   };
 }
@@ -1127,8 +1129,8 @@ function paginaPortada(pag) {
   if (!D.torneos.length) { presenta.append(el("p", "", "Todavía no hay torneos. Cuando se cargue el primero, aquí aparecerán el ranking y los resultados.")); pag.append(presenta); return; }
   const activos = D.jugadores.filter(nacionalActivo), fotos = conFoto(), partidas = suma(D.torneos, jugadas);
   presenta.append(el("p", "", `Todos los jugadores y partidas de los torneos y ligas que cuentan para el ranking, desde ${D.torneos.at(-1).fecha.slice(0, 4)}. Actualizado hasta el ${dia(D.fecha)}.`), buscador());
-  const accesos = caja("accesos portadas", acceso("#/jugadores", "Jugadores", "Ranking completo"), acceso("#/comparar", "Comparar", "Progreso de hasta 4 jugadores"), acceso("#/calculadora", "Calculadora", "Cuánto cambia tu rating"), acceso("#/torneos", "Torneos", "Resultados y palmarés"), acceso("#/ligas", "Ligas", [...L.values()].some(l => l.equipos) ? "Nacionales y " + EQUIPOS : "Resultados y tablas"),
-    ...(otrosTorneos().length ? [acceso("#/otros", "Otros torneos", otrosTorneos().map(x => nombreOtro(x[0])).join(", ").replace(/, ([^,]*)$/, " y $1"))] : []), ...(fotos.length || D.torneos.some(t => t.fotos.length) ? [acceso("#/galeria", "Galería", "Fotos de torneos y jugadores")] : []));
+  const accesos = caja("accesos portadas", acceso("#/jugadores", "Jugadores", "Ranking completo"), acceso("#/comparar", "Comparar", "Progreso de hasta 4 jugadores"), acceso("#/torneos", "Torneos", "Resultados y palmarés"), acceso("#/ligas", "Ligas", [...L.values()].some(l => l.equipos) ? "Nacionales y " + EQUIPOS : "Resultados y tablas"),
+    ...(fotos.length || D.torneos.some(t => t.fotos.length) ? [acceso("#/galeria", "Galería", "Fotos de torneos y jugadores")] : []));
   const top = panel(`Los 10 mejores ${GENTE} activos`, tabla([["#", 1], ["Jugador"], ["Club", 0, "opc"], ["Rango"], ["Rating", 1]], activos.slice(0, 10).map((j, k) => [k + 1, persona(j), j.club || "\u2013", j.pasos.at(-1).rango, j.pasos.at(-1).despues])), mas("#/jugadores", "Ver el ranking completo"),
     el("p", "nota", `Activos: jugaron en los ${D.mesesActivo} meses previos al último torneo.`));
   // Fotos: jugadores del país que jugaron más recientemente
@@ -1326,6 +1328,7 @@ function mostrarRuta() {
   const activa = portada ? "#/" : inicio ? "#/comparar" : seccion.startsWith("jugador") ? "#/jugadores" : seccion.startsWith("liga") || (seccion === "torneo" && T.get(dato)?.liga) ? "#/ligas" : seccion.startsWith("torneo") ? "#/torneos" : "#/" + seccion;
   document.querySelectorAll("#menu a").forEach(a => a.getAttribute("href") === activa ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   $("otros")?.classList.toggle("activo", ["#/9x9", "#/otros", ...D.clases.map(c => "#/" + c.id)].includes(activa));
+  $("submenuHerramientas").parentNode.classList.toggle("activo", ["#/comparar", "#/calculadora"].includes(activa));
   if (!primera) (inicio ? $("inicio") : pag).querySelector("h1").focus({preventScroll: true});
   scrollTo(0, porEnlace || primera ? 0 : altura.get(rutaActual) || 0); porEnlace = false;
 }

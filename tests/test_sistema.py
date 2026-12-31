@@ -129,6 +129,9 @@ class Sistema(unittest.TestCase):
         self.escribir("torneos/b.csv", CAB + "T14;2027-12-20;Eva Sol;Luis Rey;0;B;1k;1k\n")
         self.correr("actualizar")
         self.assertGreater(margen()["Ana Paz"], antes["Ana Paz"])
+        filas = [x.split(";") for x in (self.dir / "publicar/ranking.csv").read_text(encoding="utf-8-sig").splitlines()]
+        self.assertEqual(filas[0][-2:], ["incertidumbre", "provisional"])
+        self.assertEqual({x[2]: x[-1] for x in filas[1:]}, {"Ana Paz": "no", "Luis Rey": "no", "Eva Sol": "si"})
 
     def test_compartir(self):
         pagina = lambda: (self.dir / "publicar/index.html").read_text(encoding="utf-8")
