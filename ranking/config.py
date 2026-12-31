@@ -28,7 +28,7 @@ HANDICAP_MAXIMO = 9
 SIMILITUD_NOMBRES = 0.85        # umbral para avisar de posibles duplicados
 MOSTRAR_SOS = True              # SOS y SOSOS calculados en torneos sin tabla oficial; False los quita
 
-# --- Margen (±): solo informa, no cambia ningún rating (ver ranking/confianza.py) ---
+# --- Incertidumbre (±): solo informa, no cambia ningún rating (ver ranking/confianza.py) ---
 INCERTIDUMBRE_DEBUT = 1.1       # elegida porque mejor predice las 5.917 partidas de 2009-2026
 INCERTIDUMBRE_ANUAL = 0.3       # cuánto crece por año; entre 0,1 y 0,5 predicen casi igual, así que es aproximado
 CONFIANZA = 1.0                 # una desviación, como la AGA: 2 de cada 3 casos (1.96 sería 95 %)
@@ -48,7 +48,7 @@ POR_DEFECTO = {
     "otros_torneos": [], "manuales": [], "patron_privado": "", "direccion": "",
 }
 RESERVADAS = {"comparar", "galeria", "jugadores", "jugador", "torneos", "torneo", "ligas", "liga",
-              "9x9", "otros", "info"}
+              "9x9", "otros", "info", "calculadora"}
 
 
 def cargar(carpeta: Path) -> None:
