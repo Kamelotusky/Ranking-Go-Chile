@@ -27,20 +27,28 @@ def leer_imagenes(carpeta: Path) -> dict[str, bytes]:
     return imagenes
 
 
+def url(imagenes: dict[str, bytes], nombre: str) -> str:
+    """Si cambia la imagen, cambia su dirección: así el navegador no muestra la anterior."""
+    return f"{nombre}?v={hashlib.sha256(imagenes[nombre]).hexdigest()[:8]}"
+
+
+def logo(imagenes: dict[str, bytes]) -> str:
+    """El ícono, a la izquierda del nombre en la barra de arriba."""
+    return f'<img src="{url(imagenes, ICONO)}" alt="" width="28" height="28">' if ICONO in imagenes else ""
+
+
 def etiquetas(imagenes: dict[str, bytes]) -> str:
     """Ícono de la pestaña y lo que leen WhatsApp y las redes, que necesitan la dirección completa del sitio."""
-    def url(nombre: str) -> str:        # si cambia la imagen, cambia su dirección
-        return f"{nombre}?v={hashlib.sha256(imagenes[nombre]).hexdigest()[:8]}"
     texto = f"Jugadores, torneos y ligas de Go de {c.NOMBRE_PAIS}: rating, resultados y progreso."
     lineas = [f'<meta name="description" content="{h.escape(texto)}">']
     if ICONO in imagenes:
-        lineas += [f'<link rel="icon" type="image/png" href="{url(ICONO)}">', f'<link rel="apple-touch-icon" href="{url(ICONO)}">']
+        lineas += [f'<link rel="icon" type="image/png" href="{url(imagenes, ICONO)}">', f'<link rel="apple-touch-icon" href="{url(imagenes, ICONO)}">']
     pares = [("og:type", "website"), ("og:locale", "es"), ("og:title", c.TITULO), ("og:description", texto)]
     if c.DIRECCION:
         pares.append(("og:url", c.DIRECCION))
         if IMAGEN in imagenes:
             ancho, alto = struct.unpack(">II", imagenes[IMAGEN][16:24])
-            pares += [("og:image", c.DIRECCION + url(IMAGEN)), ("og:image:type", "image/png"), ("og:image:width", str(ancho)),
+            pares += [("og:image", c.DIRECCION + url(imagenes, IMAGEN)), ("og:image:type", "image/png"), ("og:image:width", str(ancho)),
                       ("og:image:height", str(alto)), ("og:image:alt", c.TITULO)]
             lineas.append('<meta name="twitter:card" content="summary_large_image">')
     return "\n".join(lineas + [f'<meta property="{k}" content="{h.escape(v)}">' for k, v in pares])

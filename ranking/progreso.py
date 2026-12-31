@@ -243,4 +243,5 @@ def a_html(reg: Registro, perfiles: dict[str, Perfil] | None = None,
     texto = json.dumps(datos, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     pagina = PLANTILLA.read_text(encoding="utf-8").replace("{{TITULO}}", html.escape(c.TITULO))
     pagina = pagina.replace("{{COMPARTIR}}", publicar.etiquetas(imagenes or {}), 1)
+    pagina = pagina.replace("{{ICONO}}", publicar.logo(imagenes or {}), 1)
     return pagina.replace("/*DATOS*/null", texto, 1)
