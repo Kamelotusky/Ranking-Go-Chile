@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{TITULO}}</title>
+{{COMPARTIR}}
 <style>
 :root{color-scheme:light;--plano:#f9f9f9;--sup:#fff;--tinta:#191919;--tinta2:#666;--linea:#e7e7e7;--foco:#eef4fc;
 --s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--ok:#1d7a3e;--mal:#b3261e}
@@ -69,7 +70,7 @@ tr.temporada td{background:var(--plano)}.fichas{display:flex;flex-wrap:wrap;gap:
 select{font:inherit;color:inherit;background:var(--plano);border:1px solid var(--linea);border-radius:7px;padding:7px 8px}
 th button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}th button:hover,th[aria-sort] button{color:var(--tinta)}th[aria-sort] button{font-weight:600}
 tr.elegible:hover td{background:var(--plano)}.partidas td{background:var(--plano);white-space:normal;padding:8px 10px}.partidas ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:4px 20px}
-.partidas b{display:inline-block;min-width:62px}.partidas .p b{font-weight:400;color:var(--tinta2)}
+.partidas b{display:inline-block;min-width:62px}.partidas ul.encuentros{grid-template-columns:minmax(0,1fr)}.encuentros li{display:flex}.encuentros b{flex:none}.partidas .p b{font-weight:400;color:var(--tinta2)}
 .columnas{display:flex;align-items:flex-end;gap:2px;height:170px;border-bottom:1px solid var(--linea)}.columnas>*{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:12px;color:var(--tinta2);text-decoration:none}
 .columnas i{display:block;width:100%;max-width:34px;background:var(--s1);border-radius:4px 4px 0 0}.columnas>:hover i,.columnas>:focus-visible i{opacity:.7}.columnas>button{font:inherit;background:none;border:0;padding:0;cursor:pointer}.columnas.filtrada>:not(.sel) i{opacity:.3}.columnas.filtrada>:not(.sel):hover i{opacity:.6}
 .pies{display:flex;gap:2px;font-size:12px;color:var(--tinta2);margin-top:4px}.pies span{flex:1 1 0;min-width:0;text-align:center;white-space:nowrap}
@@ -96,6 +97,8 @@ tr.elegible:hover td{background:var(--plano)}.partidas td{background:var(--plano
 @media (max-width:1500px){.grilla{grid-template-columns:316px minmax(0,1fr) 224px;gap:12px}table{font-size:13px}.panel{padding:12px}.juego{min-width:31px}}
 @media (max-width:1180px){.grilla{grid-template:"jug centro" auto "tor centro" 1fr/316px minmax(0,1fr)}#lista{max-height:420px}#torneos{max-height:330px}}
 @media (max-width:820px){.grilla{grid-template:"jug" auto "centro" auto "tor" auto/minmax(0,1fr)}#lista,#torneos{max-height:260px}}
+.duelo{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:6px 18px;align-items:center;margin:4px 0 12px}.duelo>:last-child{text-align:right}.duelo b{font-size:28px;font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums}.duelo span{overflow-wrap:anywhere}
+@media (max-width:559px){.rivales tr>td:first-child{white-space:normal}.rivales th:last-child{font-size:0}}
 </style>
 </head>
 <body>
@@ -125,7 +128,9 @@ tr.elegible:hover td{background:var(--plano)}.partidas td{background:var(--plano
 <section class="panel"><h2>Rating después de cada torneo</h2>
 <div id="leyenda"></div>
 <div class="marco" id="marco"></div>
+<p class="nota" id="notaMargen"></p>
 </section>
+<section class="panel" id="entreEllos" hidden></section>
 <div class="derecha" id="fichas"></div>
 </div>
 </div>
@@ -214,7 +219,7 @@ function fichas() {
     const cp = j.pasos.filter(p => p.posicion), mp = cp.length && cp.reduce((x, p) => p.posicion < x.posicion || (p.posicion === x.posicion && p.participantes > x.participantes) ? p : x);
     const g = j.pasos.reduce((x, p) => x + p.victorias, 0), n = j.pasos.reduce((x, p) => x + p.partidas, 0);
     h.append(clave(color(id)), conPais(j.nombre, j.pais), ir(rutaJugador(id), "Ver página del jugador"));
-    s.append(h, el("p", "", `${cuenta(jugados(j), "torneo", "torneos")}${deLigas(j) ? ` y ${cuenta(deLigas(j), "liga", "ligas")}` : ""}${mp ? `; mejor posición: ${puesto(mp)} (${mp.torneo})` : ""}. Empezó en ${a.antes} (${j.rangoInicial}), hoy ${z.despues} (${z.rango}): ${signo(z.despues - a.antes)}. Mejor rating: ${m.despues}. Ganó ${g} de ${n} partidas.`));
+    s.append(h, el("p", "", `${cuenta(jugados(j), "torneo", "torneos")}${deLigas(j) ? ` y ${cuenta(deLigas(j), "liga", "ligas")}` : ""}${mp ? `; mejor posición: ${puesto(mp)} (${mp.torneo})` : ""}. Empezó en ${a.antes} (${j.rangoInicial}), hoy ${z.despues} (${z.rango}): ${signo(z.despues - a.antes)}. Margen aproximado: \u00b1${j.margen}. Mejor rating: ${m.despues}. Ganó ${g} de ${n} partidas.`));
     const r = el("div", "rodar"), t = el("table"), th = el("tr");
     [["Fecha"], ["Torneo"], ["Posición"], ["Ganadas", 1], ["Antes", 1], ["Después", 1], ["Variación", 1], ["Rango"], ["Nota"]].forEach(([x, d]) => th.append(el("th", d ? "num" : "", x)));
     t.append(th);
@@ -316,18 +321,18 @@ function posiciones(t, nombre, porRonda = false) {
     + (oficial ? "" : " Este torneo no tiene posiciones cargadas: se ordena por partidas ganadas."))];
 }
 // Gráfico de rating dentro de "marco"; devuelve la función que lo dibuja
-function crearGrafico(marco, color) {
-let esc = null, cursor = -1, ids = [];
+function crearGrafico(marco, color, maxBandas = 0) {      // hasta cuántos jugadores se sombrea el margen (±) de cada rating
+let esc = null, cursor = -1, ids = [], banda = false;
 const svg = document.createElementNS(NS, "svg"), g = el("div", "globo");
 svg.setAttribute("role", "img"); svg.setAttribute("tabindex", "0"); svg.setAttribute("aria-label", "Evolución del rating. Los mismos datos están en las tablas siguientes.");
 marco.replaceChildren(svg, g);
 function sv(tag, attrs, texto) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (texto != null) e.textContent = texto; svg.append(e); return e; }
 function dibujarGrafico(nuevos = ids) {
-  ids = nuevos; svg.replaceChildren(); ocultar();
+  ids = nuevos; banda = ids.length <= maxBandas; svg.replaceChildren(); ocultar();
   const W = svg.clientWidth || 700, H = 400;
   svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
   if (!ids.length) { sv("text", {x: W / 2, y: H / 2, "text-anchor": "middle"}, "Elige un jugador de la lista para ver su progreso."); esc = null; return; }
-  const pts = ids.flatMap(i => J.get(i).pasos), vs = pts.map(p => p.despues);
+  const pts = ids.flatMap(i => J.get(i).pasos), vs = pts.flatMap(p => banda && p.margen ? [p.despues - p.margen, p.despues + p.margen] : [p.despues]);
   let t0 = Math.min(...pts.map(p => p.t)), t1 = Math.max(...pts.map(p => p.t));
   const D1 = 864e5; if (t1 - t0 < 60 * D1) { const m = (t0 + t1) / 2; t0 = m - 30 * D1; t1 = m + 30 * D1; }
   let lo = Math.min(...vs), hi = Math.max(...vs); const aire = Math.max((hi - lo) * .12, 25); lo -= aire; hi += aire;
@@ -348,6 +353,12 @@ function dibujarGrafico(nuevos = ids) {
   }
   const guia = sv("line", {y1: T, y2: H - B, stroke: "var(--tinta2)", visibility: "hidden"});
   const fines = [];
+  if (banda) for (const id of ids) {              // antes que las líneas, para no taparlas
+    const ps = J.get(id).pasos;
+    const m = ps.filter(p => p.margen), lado = s => m.map(p => x(p.t) + "," + y(p.despues + s * p.margen));
+      if (m.length > 1) sv("polygon", {points: [...lado(1), ...lado(-1).reverse()].join(" "), fill: color(id), "fill-opacity": .14});
+      else if (m.length) sv("line", {x1: x(m[0].t), x2: x(m[0].t), y1: y(m[0].despues + m[0].margen), y2: y(m[0].despues - m[0].margen), stroke: color(id), "stroke-opacity": .25, "stroke-width": 8});
+  }
   for (const id of ids) {
     const ps = J.get(id).pasos;
     sv("polyline", {points: ps.map(p => x(p.t) + "," + y(p.despues)).join(" "), fill: "none", stroke: color(id), "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round"});
@@ -369,7 +380,7 @@ function mostrar(k) {
   const ref = jug.find(o => o.p && o.p.t === t).p;
   g.append(el("div", "t", `${dia(ref.fecha)} · ${ref.torneo}`));
   for (const {id, p} of jug.filter(o => o.p).sort((a, b) => b.p.despues - a.p.despues)) {
-    const f = el("div"); f.append(clave(color(id)), el("strong", "", `${p.despues} (${p.rango})`),
+    const f = el("div"); f.append(clave(color(id)), el("strong", "", `${p.despues} (${p.rango})`), banda && p.margen ? ` \u00b1${p.margen}` : "",
       ` ${J.get(id).nombre}, ` + (p.t === t ? signo(p.despues - p.antes) + (p.posicion ? `, ${p.posicion}.º` : "") + (p.nota ? ` (${p.nota})` : "") : "no jugó"));
     g.append(f);
   }
@@ -394,8 +405,37 @@ function leyenda() {
     b.append(clave(color(id)), n + "  ×"); b.onclick = () => alternar(id); return b;
   }));
 }
-function dibujar() { lista(); listaTorneos(); tablaTorneo(); if (torneo) return; perfiles(); leyenda(); grafico([...elegidos.keys()]); fichas(); }
-const grafico = crearGrafico($("marco"), color);
+// Partidas entre los jugadores elegidos: marcador y, si son dos, cada encuentro
+function duelo(a, b) { const ps = (partidasDe.get(a.id) || []).filter(p => p.rival.id === b.id); return {ps, g: ps.filter(p => p.g === 1).length, e: ps.filter(p => p.g === .5).length}; }
+function entreEllos() {
+  const js = [...elegidos.keys()].map(id => J.get(id)), caja_ = $("entreEllos"); caja_.hidden = js.length < 2; caja_.replaceChildren(); if (js.length < 2) return;
+  caja_.append(el("h2", "", "Partidas entre ellos"));
+  const nombre = j => { const s = el("span"); s.append(clave(color(j.id)), j.nombre); return s; };
+  if (js.length > 2) {
+    const filas = []; js.forEach((a, i) => js.slice(i + 1).forEach(b => { const m = duelo(a, b); filas.push([nombre(a), nombre(b), m.ps.length ? `${m.g} \u2013 ${m.ps.length - m.g - m.e}` + (m.e ? ` (${cuenta(m.e, "empate", "empates")})` : "") : "No han jugado"]); }));
+    caja_.append(tabla([["Jugador"], ["Rival"], ["Resultado"]], filas)); return;
+  }
+  const [a, b] = js, m = duelo(a, b);
+  if (!m.ps.length) { caja_.append(el("p", "nota", "No tienen partidas entre ellos en los torneos y ligas que cuentan.")); return; }
+  caja_.append(caja("duelo", nombre(a), el("b", "", `${m.g} \u2013 ${m.ps.length - m.g - m.e}`), nombre(b)),
+    tabla([["Fecha"], ["Evento"], ["Ganó"], ["Hándicap", 1, "opc"]], m.ps.map(p => [dia(p.t.fecha), evento(p.t), p.g === 1 ? nombre(a) : p.g ? "Empate" : nombre(b), p.h || "\u2013"])),
+    ...(m.e ? [el("p", "nota", `Además, ${cuenta(m.e, "empate", "empates")}.`)] : []));
+}
+const evento = t => { const s = caja("", ir(rutaTorneo(t.id), t.nombre)); s.style.whiteSpace = "normal"; return s; };
+// Con dos jugadores: si la diferencia de rating es clara frente a los márgenes de ambos
+function notaMargen() {
+  const js = [...elegidos.keys()].map(id => J.get(id)), n = $("notaMargen"); n.hidden = !js.length || js.length > 2;
+  if (n.hidden) return;
+  let texto = "La banda es el margen aproximado: en unos 2 de cada 3 casos, el nivel real está dentro de ella.";
+  if (js.length === 2) {
+    const [a, b] = js.sort((x, y) => cifras(y).rating - cifras(x).rating), dif = cifras(a).rating - cifras(b).rating, m = Math.round(Math.hypot(a.margen, b.margen) / 5) * 5;
+    texto = (dif ? `${a.nombre} tiene ${cuenta(dif, "punto", "puntos")} más que ${b.nombre}` : `${a.nombre} y ${b.nombre} tienen el mismo rating`) + `, y el margen de esa diferencia es de \u00b1${m}. `
+      + (dif < m ? "Con estos datos no se puede decir quién es más fuerte. " : dif < 2 * m ? `Es probable que ${a.nombre} sea más fuerte. ` : `Es muy probable que ${a.nombre} sea más fuerte. `) + texto;
+  }
+  n.textContent = texto;
+}
+function dibujar() { lista(); listaTorneos(); tablaTorneo(); if (torneo) return; perfiles(); leyenda(); grafico([...elegidos.keys()]); notaMargen(); entreEllos(); fichas(); }
+const grafico = crearGrafico($("marco"), color, 2);
 $("buscar").addEventListener("input", lista);
 
 // --- Páginas de jugadores y torneos ------------------------------------------
@@ -561,7 +601,13 @@ function paginaJugador(pag, j) {
   for (const p of juegos) { const x = rivales.get(p.rival.id) || {f: p.rival, n: 0, g: 0, e: 0, ultimo: p.t}; x.n++; if (p.g === 1) x.g++; else if (p.g) x.e++; rivales.set(p.rival.id, x); }
   const orden = [...rivales.values()].sort((a, b) => b.n - a.n || (a.ultimo.fecha < b.ultimo.fecha ? 1 : -1)), zona = el("div");
   const verRivales = todos => {
-    zona.replaceChildren(tabla([["Rival"], ["Partidas", 1], ["Ganó", 1], ["Perdió", 1], ["Última vez", 0, "opc"]], (todos ? orden : orden.slice(0, 10)).map(x => [persona(x.f), x.n, x.g, x.n - x.g - x.e, dia(x.ultimo.fecha)])));
+    const verDe = x => { const b = enlace("Ver", () => { const d = b.closest("tr").nextSibling; d.hidden = !d.hidden; b.textContent = d.hidden ? "Ver" : "Ocultar"; b.setAttribute("aria-expanded", !d.hidden); }); b.setAttribute("aria-expanded", "false"); b.setAttribute("aria-label", "Encuentros con " + x.f.nombre); return b; };
+    const vistos = todos ? orden : orden.slice(0, 10), t = tabla([["Rival"], ["Partidas", 1], ["Ganó", 1], ["Perdió", 1], ["Última vez", 0, "opc"], ["Encuentros"]], vistos.map(x => [persona(x.f), x.n, x.g, x.n - x.g - x.e, dia(x.ultimo.fecha), verDe(x)]));
+    [...t.querySelectorAll("tr")].slice(1).forEach((tr, i) => {       // cada encuentro: resultado, evento y fecha
+      const det = el("tr", "partidas"), td = el("td"), ul = el("ul", "encuentros"); det.hidden = true; td.colSpan = 6; td.append(ul); det.append(td); tr.after(det);
+      for (const p of juegos.filter(p => p.rival.id === vistos[i].f.id)) { const li = el("li", p.g === 1 ? "" : "p"), d = el("span"); d.append(ir(rutaTorneo(p.t.id), p.t.nombre), " ", el("span", "pais", dia(p.t.fecha) + (p.h ? `, hándicap ${p.h}` : ""))); li.append(el("b", "", resultado(p.g)), d); ul.append(li); }
+    });
+    t.classList.add("rivales"); zona.replaceChildren(t);
     if (!todos && orden.length > 10) { const b = enlace(`Ver los ${orden.length} rivales`, () => verRivales(true)); b.style.marginTop = "10px"; zona.append(b); }
   };
   verRivales(false);

@@ -113,6 +113,14 @@ Liga de Clubes;2027-01-01;2027-12-31;Liga de Clubes 2027;fechas
   nivel desde su debut. El motivo se muestra en la página.
 - **`distintos.csv`** (`jugador;otro`): dos nombres parecidos que son personas distintas. Así no se vuelve a avisar.
 
+## Imagen al compartir e ícono
+
+Van junto a `pais.json` y son opcionales:
+
+- `compartir.png`: aparece en WhatsApp y redes. Conviene que mida 1200 x 630 píxeles. Necesita `"direccion"` en
+  `pais.json`, con la dirección completa de la página.
+- `icono.png`: el de la pestaña del navegador. Cuadrado, de 192 píxeles o más.
+
 ## Perfiles y fotos
 
 - `perfiles/perfiles.csv`: `jugador;club;descripcion`
