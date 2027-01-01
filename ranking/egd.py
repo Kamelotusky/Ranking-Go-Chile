@@ -18,11 +18,10 @@ from . import rating as rt
 from .models import ErrorRanking, Torneo
 from .motor import Registro, id_torneo, normalizar
 from .pais_codigo import codigo
-from .storage import a_csv, leer_fecha
+from .storage import leer_fecha
 
 RECONSTRUIDAS = "rondas reconstruidas"      # comentario de los archivos que no traen las rondas verdaderas
 EXTENSIONES = {f".h{n}" for n in range(10)}
-COLUMNAS_PARTIDAS = ["torneo", "fecha", "blancas", "negras", "handicap", "ganador", "rango_blancas", "rango_negras"]
 COLUMNAS_POSICIONES = ["torneo", "fecha", "posicion", "jugador", "pais", "puntos", "mms", "sos", "sosos", "rondas"]
 _DATO = re.compile(r"^\s*;\s*([A-Z]{2})\s*\[(.*?)\]\s*$")
 _LINEA = re.compile(r"^\s*(?:(\d+)\s+)?([^\W\d].*?)\s+(\d{1,2}\s*[kdpKDP])(?:\s+(.*))?$")
@@ -268,13 +267,6 @@ def posiciones(a: Archivo) -> list[list]:
         salida.append([a.nombre, a.fecha.isoformat(), f.posicion, f.nombre, f.pais, x.get("nbw") or f"{puntos:g}",
                        x.get("mms", ""), x.get("sos", ""), x.get("sosos", ""), rondas])
     return salida
-
-
-def a_csvs(a: Archivo) -> tuple[str, str]:
-    juegos = partidas(a)
-    if not juegos:
-        raise ErrorRanking(f"'{a.nombre}' no tiene ninguna partida jugada")
-    return a_csv(COLUMNAS_PARTIDAS, juegos, ";"), a_csv(COLUMNAS_POSICIONES, posiciones(a), ";")
 
 
 def ya_cargado(a: Archivo, reg: Registro) -> Torneo | None:

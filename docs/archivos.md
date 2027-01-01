@@ -10,12 +10,14 @@ se comparan sin distinguir tildes ni mayúsculas, pero deben estar completos y s
 | `resultados/` | Posiciones finales | No |
 | `ligas/` y `ligas.csv` | Partidas de ligas, y cómo se agrupan | No |
 | `paises.csv` | Jugadores extranjeros | No |
+| `jugadoras.csv` | Jugadoras, para mostrar el símbolo ♀ | No |
 | `ajustes.csv` | Niveles corregidos a mano | No |
 | `distintos.csv` | Nombres parecidos de personas distintas | No |
 | `perfiles/` | Clubes, descripciones, ciudades y fotos | No |
 | `torneos_9x9/`, `resultados_9x9/` | Torneos 9x9: se muestran, no cuentan | No |
 | `torneos_internacionales/`, `resultados_internacionales/`, `internacionales.csv` | KPMC, WAGC y otros que no cuentan | No |
 | `manuales/` | PDF para descargar desde la página Info | No |
+| `compartir.png`, `icono.png`, `logo.png` | Imagen al compartir, ícono y logo | No |
 | `publicar/`, `reportes/` | Se crean solos. No se editan ni se suben | |
 
 ## `pais.json`

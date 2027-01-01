@@ -1,26 +1,16 @@
-# Ranking nacional de Go
+# Ranking de Go de Chile
 
-Sistema para que un país calcule y publique su ranking de Go (Baduk, Weiqi). Subes los resultados de
-cada torneo y GitHub hace el resto: calcula el rating con la fórmula de la Federación Europea de Go
-(EGF, versión 2021) y publica la página. Sin servidor, sin base de datos y sin instalar nada.
+Calcula y publica el ranking de Go (Baduk, Weiqi) de Chile. Está en
+**[kamelotusky.github.io/Ranking-Go-Chile](https://kamelotusky.github.io/Ranking-Go-Chile/)**.
 
-La página, en español, incluye ranking, progreso de cada jugador, comparación, torneos, ligas, 9x9, otros
+Aquí están los resultados de torneos y ligas desde 2009 y el programa que los procesa. Con cada cambio en `main`, GitHub
+calcula el rating con la fórmula de la Federación Europea de Go (EGF, versión 2021) y publica la página. Sin servidor ni
+base de datos.
+
+La página incluye el ranking, el progreso de cada jugador, comparación, calculadora, torneos, ligas, 9x9, otros
 campeonatos, fotos y descargas en PDF.
 
-El repositorio viene **sin datos**. La carpeta `ejemplo/` tiene un país inventado para probar.
-
-## Ponerlo en marcha en GitHub
-
-1. **Crea tu copia.** En este repositorio, pulsa **Use this template** y luego **Create a new repository**.
-   Elígelo **público**: en uno privado, GitHub Pages requiere un plan de pago.
-2. **Activa la página.** En tu copia: **Settings → Pages → Source → GitHub Actions**.
-3. **Pon los datos de tu país.** Abre `pais.json`, pulsa el lápiz, cambia `codigo`, `pais` y
-   `gentilicio_plural`, y guarda con **Commit changes**.
-4. **Espera un par de minutos.** En la pestaña **Actions** aparece «Calcular y publicar». Con el visto verde, la
-   dirección de la página está en **Settings → Pages**.
-
-> La primera ejecución puede aparecer en rojo, porque ocurre antes del paso 2. No pasa nada: la del paso 3 ya
-> debería salir bien. También puedes repetirla en **Actions → Calcular y publicar → Run workflow**.
+¿Encontraste un error o falta un torneo? Escribe a kamelotusky@gmail.com.
 
 ## Cargar un torneo
 
@@ -56,7 +46,6 @@ En Windows basta con abrir **`actualizar.bat`** con doble clic. En Mac o Linux, 
 
 | Comando | Qué hace |
 |---|---|
-| `python main.py iniciar` | Pregunta los datos del país y los guarda en `pais.json` |
 | `python main.py revisar` | Busca errores sin guardar nada |
 | `python main.py actualizar --abrir` | Calcula todo, arma la página y la abre |
 | `python main.py ranking --nacionales --meses 24` | Muestra el ranking en la terminal |
@@ -65,11 +54,13 @@ En Windows basta con abrir **`actualizar.bat`** con doble clic. En Mac o Linux, 
 | `python main.py renombrar "Ana Roja" "Ana Rojas"` | Cambia un nombre en todos los archivos |
 | `python main.py --carpeta ejemplo actualizar --abrir` | Lo mismo, con el país de ejemplo |
 
-## Antes de empezar
+## Ten en cuenta
 
-- **Todo lo que subes es público**, también los archivos CSV. No escribas documentos de identidad, teléfonos,
+- **Todo lo que se sube es público**, también los archivos CSV. No escribas documentos de identidad, teléfonos,
   correos ni direcciones de jugadores, y publica solo fotos de personas que lo autorizaron.
-- El nivel inicial de cada jugador es el rango que declaró en su primer torneo cargado.
+- El nivel inicial de cada jugador es el rango que declaró en su primer torneo cargado, salvo los corregidos en
+  `ajustes.csv`.
+- La carpeta `ejemplo/` tiene un país inventado. La usan las pruebas automáticas.
 - Para otro alojamiento (Cloudflare Pages, Netlify), ejecuta `actualizar` y sube la carpeta `publicar/`.
 
 ## Documentación
@@ -77,7 +68,7 @@ En Windows basta con abrir **`actualizar.bat`** con doble clic. En Mac o Linux, 
 - [docs/archivos.md](docs/archivos.md): cada archivo, sus columnas y ejemplos.
 - [docs/funcionamiento.md](docs/funcionamiento.md): cómo se calcula, qué torneos cuentan, avisos y problemas frecuentes.
 
-## Origen y licencia
+## Autoría y licencia
 
-Basado en el sistema del Ranking de Go de Chile, creado por Francisco González (Kamelotusky).
-Licencia [MIT](LICENSE): se puede usar, copiar y modificar, conservando el aviso de autoría.
+Creado por Francisco González (Kamelotusky). Licencia [MIT](LICENSE): se puede usar, copiar y modificar, conservando el
+aviso de autoría.
