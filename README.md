@@ -7,6 +7,9 @@ Aquí están los resultados de torneos y ligas desde 2009 y el programa que los 
 calcula el rating con la fórmula de la Federación Europea de Go (EGF, versión 2021) y publica la página. Sin servidor ni
 base de datos.
 
+Hay una copia de la página en [Cloudflare](https://ranking-go-chile-v2.kamelotusky.workers.dev/), que se arma con estos mismos
+archivos.
+
 La página incluye el ranking, el progreso de cada jugador, comparación, calculadora, torneos, ligas, 9x9, otros
 campeonatos, fotos y descargas en PDF.
 
