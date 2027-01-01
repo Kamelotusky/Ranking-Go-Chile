@@ -148,8 +148,9 @@ class Sistema(unittest.TestCase):
         datos = json.loads((self.dir / "pais.json").read_text(encoding="utf-8"))
         self.escribir("pais.json", json.dumps({**datos, "direccion": "https://x.github.io/r"}))
         for x in ("compartir.png", "icono.png", "logo.png"):
-            shutil.copy(RAIZ / x, self.dir)
+            (self.dir / x).write_bytes(b"\x89PNG\r\n\x1a\n\0\0\0\rIHDR" + (1200).to_bytes(4, "big") + (630).to_bytes(4, "big"))
         self.correr("actualizar")
+        self.assertIn('property="og:image:width" content="1200"', pagina())
         self.assertIn('content="https://x.github.io/r/compartir.png?v=', pagina())
         self.assertIn('<strong><img src="logo.png?v=', pagina())
         self.assertIn('rel="icon" type="image/png" href="icono.png?v=', pagina())

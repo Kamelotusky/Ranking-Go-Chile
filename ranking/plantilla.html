@@ -1224,7 +1224,14 @@ bonus    = ln(1 + exp((2300 \u2212 r) / 80)) / 5`),
   const manuales = (D.manuales || []).map(m => { const a = el("a", "enlace", m.titulo); a.href = m.url; a.download = m.titulo + ".pdf"; return [a, m.para, `PDF, ${m.bytes < 1e6 ? Math.ceil(m.bytes / 1e3)+ "\u00a0KB" : (m.bytes / 1e6).toFixed(1).replace(".", ",") + "\u00a0MB"}`]; });
   const guias = manuales.length ? [panel("Manuales para descargar", tabla([["Manual"], ["Para quién es"], ["Archivo", 0, "opc"]], manuales))] : [];
 
-  pag.append(caja("info", titulo("Cómo funciona el ranking"), el("p", "sub", "Cómo se calcula el rating, qué torneos y ligas se usan, y por qué."), ...guias, calculo, reglas, incertidumbre, cuentan, noCuentan));
+  // Quién hizo la aplicación y quién mantiene este ranking (lo segundo sale de pais.json)
+  const creador = "Francisco González (Kamelotusky)", {nombre, desde, correo} = D.autor || {}, propia = nombre === creador, desdeCuando = desde ? " desde " + desde : "";
+  const sobre = panel("Sobre esta aplicación",
+    parrafo("Fue desarrollada por ", el("b", "", creador), " para el Ranking de Go de Chile.", propia ? ` Él también la mantiene${desdeCuando}.` : ""));
+  if (nombre && !propia) sobre.append(parrafo("Este ranking es mantenido por ", el("b", "", nombre), desdeCuando + "."));
+  if (correo) { const a = el("a", "enlace", correo); a.href = "mailto:" + correo; a.style.display = "inline"; sobre.append(parrafo("Para avisar de un error o enviar un torneo, escribe a ", a, ".")); }
+
+  pag.append(caja("info", titulo("Cómo funciona el ranking"), el("p", "sub", "Cómo se calcula el rating, qué torneos y ligas se usan, y por qué."), ...guias, calculo, reglas, incertidumbre, cuentan, noCuentan, sobre));
 }
 function paginaGaleria(pag) {
   const fotos = conFoto().sort((a, b) => plano(a.nombre).localeCompare(plano(b.nombre)));
