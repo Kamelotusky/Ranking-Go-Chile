@@ -73,5 +73,5 @@ En Windows basta con abrir **`actualizar.bat`** con doble clic. En Mac o Linux, 
 
 ## Autoría y licencia
 
-Creado por Francisco González (Kamelotusky). Licencia [MIT](LICENSE): se puede usar, copiar y modificar, conservando el
+Creado por Francisco González. Licencia [MIT](LICENSE): se puede usar, copiar y modificar, conservando el
 aviso de autoría.
